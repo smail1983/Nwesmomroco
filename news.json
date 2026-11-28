@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:47:57.114299+00:00",
+  "updated_at": "2026-11-28T22:27:37.037624+00:00",
   "articles": [
     {
       "category": "sports",
@@ -79,17 +79,6 @@
       "local_url": "/article-e4630ba01d5f.html"
     },
     {
-      "category": "policy",
-      "title": "هل تخسر الرباط حليفها في مدريد؟",
-      "description": "هل تخسر الرباط حليفها في مدريد؟ DW.com",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxNYzB0emctSllJZjFXYVdWSFJFbkdlNEdzX1d4bU9uYmZYeU9jX0c4TFhiTWZNTm15QlRKQWlVc21fbU1xWWxXc0ZKTTB0SkY1RVROZnd4YlFrZHZMQ2w5Rml3N01qYTctUnlDNUsyanc3N1F4ZzdGQU12T01lLW9Xb1EwUjJQWkhVekZnMG53VWNyTV9xUTR1cF81ZndEeThKZUN6Qm5nakNwRWhMb01ta3NsVEhTMEMzQ2RJbmRzRVJobW02VDFxMUYwU2J6ZHo3ajJwR1FGMG9uRFdNb1BHeUpxcGw4Z3NtQUxraXBJbTlKNDlzZ1J6TTV2SjdNVS16ekczMHlmbmZfandROWlEaUY0eWhvb2k4OEtCUTFSQ0k4MXBuS2ZTSGJqaWV2VEd5M3ZVVXJWQVZfQVk?oc=5",
-      "domain": "DW.com",
-      "source_url": "https://www.dw.com",
-      "date": "Sat, 28 Nov 2026 14:34:38 GMT",
-      "local_url": "/article-6c1b3e83e030.html"
-    },
-    {
       "category": "business",
       "title": "أزمة هرمز تعيد رسم خريطة صناعة الأسمدة .. و\"OCP\" تعزز موقع المغرب",
       "description": "أزمة هرمز تعيد رسم خريطة صناعة الأسمدة .. و\"OCP\" تعزز موقع المغرب Hespress",
@@ -101,6 +90,17 @@
       "local_url": "/article-d9c8d618ffbe.html"
     },
     {
+      "category": "policy",
+      "title": "تارودانت.. السيد الهشومي يؤكد على أهمية مواصلة الجهود لتعميم التعليم الأولي",
+      "description": "تارودانت.. السيد الهشومي يؤكد على أهمية مواصلة الجهود لتعميم التعليم الأولي | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxQcjVOcG9oYnpJcWd3dkFCbVZpS2o1SUZieWhvVFU4eG1nQ0Y2Ti03dGlqdWhDdFJTcnE3LXNhYjFleGdEZEJ2UEVpMzVScUxnMF95SEFSRUFFWjJuNE1CMTRDZ1BYUl9OMGdJM0FhUElCSUV1enZHTHpZYUM5bzNjVGtjQ1lNRnFJWF9saklGZEp6cmhnN3laRms2SU96VGp6elphSzYydl9DZERCLU9JWnhVM1UzTnJtQTlVTGlzT3NqbWpHcW9NeXJvTU10QmwzYVdUbFJzT1JaUjJKdFY0NEdQZU04ejV0UVgtWGExNnVtM1ZYd25IcVNCdkphZGNIQ3JkTWlGVFVrdjV5Z2JzN184cmtURTV4TmxfN1V3Z1p5dmZCc1Y2QnpUSjBYem02VVRDSUJwQU1Yd0N3M29wbEdnY1lzeGV4MjFRSVJMYm0wMXNaSlU4UWprLVdMRi1kV1lzYzRrRDJ0WmRIQkJRNHNrOHlEdUk2alhNQUkwd2t1V29YalhJQ1N4bGh5c3dsTUJyLXlBOXNybjMxNXBXSnZLNzd1YjBrZmhrcVR2Y0VtVll4ZGhvTmRaLUFCcDgwd0JDb19FaWZCQ2xFNEJFQlIxeFpHVHRNNTBELWt4VUsycUkwMkZPWDVoMF96eWs1SDJiYzFPX3BZWTZZMFFwMW9oR2xLUHBMVE0tS01kZFZnN2RLYzY5Z0VsNVZEbllNUjFlYVloM1dQRi12anFZMko4S0dwU1VvNjFPbmlRMHRmbXB5UHY4SlNNcWtXdS1INnRHWUZYZnBabHRicFRueGlEQXQ3b0FrN1RFUjRLWXA0QlA5?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Sat, 28 Nov 2026 13:16:41 GMT",
+      "local_url": "/article-9ef2ae491eb5.html"
+    },
+    {
       "category": "sports",
       "title": "تعثر جديد لنصر الدين نابي مع الوداد قبل مواجهة الجيش الملكي",
       "description": "تعثر جديد لنصر الدين نابي مع الوداد قبل مواجهة الجيش الملكي سبورت Le360",
@@ -110,6 +110,28 @@
       "source_url": "https://ar.sport.le360.ma",
       "date": "Sat, 28 Nov 2026 13:12:46 GMT",
       "local_url": "/article-508b6068ce36.html"
+    },
+    {
+      "category": "policy",
+      "title": "نبذة عن السيد سمير بلفقيه، وزير إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة، الناطق الرسمي باسم الحكومة",
+      "description": "نبذة عن السيد سمير بلفقيه، وزير إعداد التراب الوطني والتعمير والإسكان وسياسة المدينة، الناطق الرسمي باسم الحكومة | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxObUtYNHRvbzdfV0JQWFBIRldFMnlZcXY4Rk02R2xFNEFFMmxNd3RFSEdNUmU2YXA4cjNSRVEweTJoeHlCY2JUSkYzamp6Y2s0VjZvTWdQelRnMTNTRW52MTFFUHNCTVplR240NUhwdnI4R01DWVZvQWRHMGlIdHB5RlU4T3RWQkZiWXhpUC0yVGFSbFRZd01uakx5MkhkcGxfdThqS1VIeTNpY1BHYXJtMzZSczVVdnF5Si1EZDN3dnBkQnM1MTFRVTl2aEdCLVNlQXcxSTRWbHRpYzdmQVZmVUNUV3BLZ3NweWJWS3ZOOUdNdHZibDh1cjdwVmw2bGZpSFRDU1hVMkgwbEgyUUdWUzJ0czRxR3cyZTd4X2F4XzZ1WGFFVEtNR0RGWjAteUVNZnRROFVLX1lZU3B4aldaT2lacWpWSmNzMkJpV1lxNC1SVWk0QXBIcUZzdWhwRERiOTQwSTZPTVFzSHRwaFF0OWxOdW01V2ZCeDN0U1V6YzVnQl9MUjR1MjZrcTFTRUYxUVk3U2FaRmxVUnZlS2g4Q3hIZGtlb1BZVVNjTVM5c2N3b09LQWMwR2xFZFhhNFJoWHBsT1VZdGtJZjhwOEtsS3JZUlhodG5BM0ZaZUphZHd3MkpkSDdoQjRkWmltYjFyMlA1aDdoSm5yXzNPWlFrc2l4Q2dFRThoOEtnREFBSEs3YVRFeW1SekE1dWdZVERLQnNSWmstLVFubVIybThiX3R3MFpOVHRaWjNHdW5jMTFSZkYxS0JTVHV6Z0RnQzhsWlJoYWd2UXBsZHV6d1hRMXNVdWNUSVVoMjdzeXhfU1dCWERlbl9CTmlxcWFhS1hQTndLakYzcUtDTTdMRWRZdFJTN1dsS3VNcVR3?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Sat, 28 Nov 2026 12:32:26 GMT",
+      "local_url": "/article-b1f09f519fa4.html"
+    },
+    {
+      "category": "policy",
+      "title": "الرباط.. أمسية احتفالية تخليدا للذكرى الـ70 لإقامة العلاقات الدبلوماسية بين المغرب واليابان",
+      "description": "الرباط.. أمسية احتفالية تخليدا للذكرى الـ70 لإقامة العلاقات الدبلوماسية بين المغرب واليابان | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxPV2EwX3UyeFFjRUJ1VzJ6My1Lejl0R05xaEtRaFB0QW55VnhYYUthRFNvOHdITFRjU2QzZWtOQ2pmQlUwTXp6Z2pPSm9JbjdEUkthZ3Q3WnJnbVpiSVI0dkQ0ajNXaktEdm82S3Mtc2UwZFZCa2NFcjg5THZLVHFVYmRpdVpLdnZScTFEZU1kS19ZdmRfX0FlYVJPZzAzamMxcjhvSWF6b2J1RTJsc04xNmFibll3Ty11Y2sxZWtHSGNxbG9aaEJaNmVCMGxDMXljeTkwdkFQWlhRWWp3MkdoYTRHaHJvVk03NlF6Tm84dFhmM0RwLXVab1JRaXlKV0xlN2xnenhlQzVxdlZSVTJsTGx4ZVB0SF9PYWIwOHdtSjFkcTBjZUZBZVRDTUNEbmlRZWlFb0J3aWVFQ05WbzNvaDQxQkFPa2R0bWs2bXU1a0JmNUFIbEtqclRYLU9TNmwyWXF4bVE0ak5mV3J1YTVNSEZ5UzlUQTVCMlhWSEFLWHlLQU9EY3NLTzlwMGJwTTRHeTdSSjA0TzZWM3JBNHNfUFRNT211ZTI5cVFtaUd3RGVTaXQ1NEM1X0RWclFPQUNHWDBNREJ6TUJIVjVXRWp5OFZITWQ5VmVUbzZvdTA4VENKZHVFTEQ0c2VTLTlYSWlHcVFibmQ3T0htN21zeTE5NkctSGlKakFMTjZzdzR1blZOMEN3SWNseUZZVEJpV3hPTnpKZDJYZkpTbmgzT0xqYk5JVGZxaE1zU0RhU3pFSkNDT19fcHZuN1I4ZTZYVkJHUGx5ZXQ5MGtOeUNPZ21XV3hjanBueTRSa2JZY3AzSi1OSnluT2t4NTljdnI5aTg1c05QYk5GSnZPWV9DSFF2WGt4RWNEWGNxLVpuZ3BZUG11UzQwYXJZ?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Sat, 28 Nov 2026 11:52:11 GMT",
+      "local_url": "/article-27f0d4815fbd.html"
     },
     {
       "category": "business",
@@ -178,6 +200,39 @@
       "local_url": "/article-b3fa484f7326.html"
     },
     {
+      "category": "sports",
+      "title": "وهبي يكشف لائحة اللاعبين المدعوين لمباراتي النيجر",
+      "description": "وهبي يكشف لائحة اللاعبين المدعوين لمباراتي النيجر Assabah",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB1N010bmwyVWs5a2FZSFdKU0wtWmpJZVVGWVNfbS1pak9OYjZnWDJJNGlWZW9PZjktVzhCWlVWWXN0TUhp?oc=5",
+      "domain": "Assabah",
+      "source_url": "https://assabah.ma",
+      "date": "Sat, 28 Nov 2026 03:47:09 GMT",
+      "local_url": "/article-b977d11b6f05.html"
+    },
+    {
+      "category": "sports",
+      "title": "منتخب الفوتسال لأقل من 18 يتوج بالبرونزية في الألعاب الأولمبية للشباب دكار",
+      "description": "منتخب الفوتسال لأقل من 18 يتوج بالبرونزية في الألعاب الأولمبية للشباب دكار Assabah",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9BOUJNRWxHUGhGaHl1UnNpQnJJaTRqVlNFbDFPcmM4TVppZEFtMEtxbThHNGtPNURrM1hIYWhlakZFbHh4?oc=5",
+      "domain": "Assabah",
+      "source_url": "https://assabah.ma",
+      "date": "Sat, 28 Nov 2026 03:25:29 GMT",
+      "local_url": "/article-66b8e5c3da3f.html"
+    },
+    {
+      "category": "sports",
+      "title": "كأس العالم لأقل من 17 سنة (قطر 2026).. المنتخب المغربي يواجه نظيره الشيلي في دور الـ 32",
+      "description": "كأس العالم لأقل من 17 سنة (قطر 2026).. المنتخب المغربي يواجه نظيره الشيلي في دور الـ 32 2M.ma",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxNWDlXcl9BMVFzVFBGQmNkN1lVR1gyNUVnWUJkYjBKV2k5X1hDZnhBdG82NXNuUUJPbWYxbHVSMmF3MTd2RVl4VFh2Tk5ESW5FQmZNb1BOQVlWRDVJX1BwWEdQLVYxVnRoQk5rZ2FBS0I1Ump2UlRVeXBrbUtDc2ZteXowdXFpZW55RUlaQXBBeFJQVGZZNUlwTExpQUFJRnJFYlVOOUZIbUJGaktDb3hmQ1ZCOURzcFNWQU1KTmpXY1BNeFd1bTBrbXprOEtjV1hJLS03ejVvR2MzTHVDcmFXbTBzckxtN2ZhR1dfTWZEWHFKdnpyc1ptaC12eENyUXE1TUJaU08tWFNHYV9kU0gzR3BqNVMyc2FDWTdJbHdaeS1uWDhDR2xVS3hiZnV6c29mXzgzQlZfN1ptcFJoNnhCa1ZmdUJSNTBPdkZQVmEtMnBxak1oVlNJQzR5X29CRW5naktDMU9fa2VRSW1IRFRkWE9GMHoyZDdtRVVEY0pXTkRuYjBnRm9YZHV4Mm95T1NYMnkwT2d5Rm92NjNVVjhmMXB4b0dzZG9wZkRyQ0F0ZVBRcGI5cmI4bV83V1Rub1M5MGxuZA?oc=5",
+      "domain": "2M.ma",
+      "source_url": "https://2m.ma",
+      "date": "Sat, 28 Nov 2026 01:34:00 GMT",
+      "local_url": "/article-f3692fb0a61f.html"
+    },
+    {
       "category": "technology",
       "title": "الشرطة الهندية تنقذ 164 أجنبياً احتجزتهم شبكة احتيال إلكتروني واتجار بالبشر",
       "description": "الشرطة الهندية تنقذ 164 أجنبياً احتجزتهم شبكة احتيال إلكتروني واتجار بالبشر Elaph",
@@ -189,15 +244,15 @@
       "local_url": "/article-319d636f8c5c.html"
     },
     {
-      "category": "sports",
-      "title": "المغرب الفاسي يستهل مشوار مجموعات أبطال إفريقيا بهزيمة أمام بيراميدز",
-      "description": "المغرب الفاسي يستهل مشوار مجموعات أبطال إفريقيا بهزيمة أمام بيراميدز Hespress",
+      "category": "policy",
+      "title": "بإذن من أمير المؤمنين، المجلس العلمي الأعلى يعقد دورته الخريفية العادية الـ38 يومي 20 و21 نونبر الجاري بالرباط",
+      "description": "بإذن من أمير المؤمنين، المجلس العلمي الأعلى يعقد دورته الخريفية العادية الـ38 يومي 20 و21 نونبر الجاري بالرباط | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOVG12SjJlc3VlN3JXbjR2XzYtNndpZjlfSWtMMmJ6eUFXZVpsSHVHdXZTY285cUp0elp2NTVtM3hpcnVXbkdnek1MYk92REZwR1JjdVoxS0VXTXMxODB4REMwcjFTRTJWcG5XSXdjaUVpTkQ3bUo0alpqTWV2ZTJuX2phaHdlN1JiRnhDWjFnWDRjWmNUdDVtQWdDTG5sVmhveUxVbFdzWWQ1RTZDS0FDV1ZmX2tvRm4xTnpNZ1Vjb3RlZl95eHdNNmZVd0daXy10U05SWGVHN3UxR3pfRTMyNkhIel94RVNkR3B1WFhEb0RjVkxHQmJ1VTZJSUN1UTg5aHI0djdaRFpiSkZXM00wLVVGYV9xX3NDUXJyOGlBeFdhdjF1TU9Wd1kwazZac1NpNjR5eVVzX1lFdnNObkRGaU5XcDlxTFR6eFlqTDVhWmswbDNLTkE?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Fri, 27 Nov 2026 21:16:18 GMT",
-      "local_url": "/article-fe97d2db5456.html"
+      "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxPNUYtQWQxMm9UQkVfcl9PQXJIQXY2cDhLX0JiaUhKeVVCek5nRHZFcjRsakdpTEFmWTRhejkzUmhlZUJxdGlWSFhRemR6dDk4SUF0VGVxS2hxRWhFRFNaaElzX01ENjIxWEtUZmxhcTBoMlFoRGVIektUbjk5b1BGeDExMExIVGUydVB6Q2dJSGxMajNiMTkzd29TN0dhanJ5dl9Wd0FJX2lrTVcxcHFfUFhWTkI0dUtuX2RzMWdxUDVKMEI5WG05cThzQVc0bjVMeG5yazJ6WDkzNW1fTGN6MFBJM3U2dXFfUG45UUIySDMzSU5BRl9NYkNPcXdrQldGbWx5UEh0WUR3aWhmd05hT2ViRGd5QnVXTEFDNjdKZ01DOU96amJFWWVveDZCaXBkck1QV2ZuWUltUmJwaXFXSWhUMEUxeXgtZHVwNEJRYzlmMEpJRThjbzRNNTNDdi02a1lwUFBxU0hTZ0IxVWxSaHg3N25neklGTUhpdVFlTU1QeHNDd2stNXl4cU0wa0I4c1lGQm1tOUdDbGxxS3pSb2lxQUNmR2k0WXpKdmxwUzZVOFR0ZU5xenhpR3NONUFXS2ZwNmIyLVRudVJuXzRMTUJQbkVfVE1RbEVSSWJON3hTMm1pS2xKSzdXbDBSRlNFZFBjZ1luRVpfeDljbHU2dlBuT0NwajFTblRRMzFQaExQOUtaTDRSMDhXekpiQjRrMW9mbzRjQV9oLTktaGJJVnlFZW52dE9yN0dxdnprT2thcmExVE9rV2NZRlNvOHB6Q212WHYyaThXaHRiUEFVYWdmYXhuNVBlcHJJX1c0OFYzaGZtekdVY3NmOVhnUWtZSVk4aDNqS29peVRqU0s1NHhUSzlJd3lDSndyWWVoVnFxM3M1X0tqd1pn?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Fri, 27 Nov 2026 22:00:35 GMT",
+      "local_url": "/article-3af62e06d79f.html"
     },
     {
       "category": "business",
@@ -211,7 +266,18 @@
       "local_url": "/article-12d6d1526905.html"
     },
     {
-      "category": "business",
+      "category": "policy",
+      "title": "سفارة المغرب في طوكيو تحتفل بالذكرى السبعين لإقامة العلاقات المغربية اليابانية",
+      "description": "سفارة المغرب في طوكيو تحتفل بالذكرى السبعين لإقامة العلاقات المغربية اليابانية | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMinAVBVV95cUxNSnBwSU9wc2pvLXI4dXhOcFFRamJoOXV1Y3pSUTVuUmFPRjhjenVFa1hZVThYVmRUQTJ3SDZXSEZYTFhlc1IyU0QxbGU3ZkdUVmpDbmI2NlFQc0dkSHp2Q1cyU2xYSEhzTXlNZHVFTmxXUUt4U3BoZ28wWFFDbXVMVDV3dVRHSkpkZF9NeE1oZ1JYNEFiRG9rLXg5LXhONDJITnMtbTdmTFVNeEx1V3R1Y2Q0UHNNdGlUS0hjSlpEVEp5bGFNSWREaXFHS3lZRV8zWkN6TXVyQlRxM1JZX21kRUh6OFNicWhGTlE4ZllMeVFlc3N1bHNzYm5pd21nR19RUzhwMnkxWXFxUEpIcDZfQVpOMnNPTTlLTDBVMVFYQlU5aFlHTjVCUy1Rb3JSdWxvT0E2NEhyeE13VVpDWVNtWVBKc013YjUxYUowRzdrTTNRbDY0UTQ5UkFrOGhCZEZ5aTVaTjlIWlg2RmEzSDJ5dFZFM0tUQ0pmeWRHVThmMTU3cERVZnVqZk5OS1VyQkpPSThpczIwdHZpRGJTcngzaDlTSllYdzRxczM4UE5uaGV6VTU4UG1KajhDX3djZTJ2azNjQjdhdmZyb2U2dTBjY011Q2tFMFFrSkZ5Y1pXV0h2OTBvczZxVmwxQmJEN3hzX1NsbU9PNDNvdUZYVHBMT09GV3NOOGx0clBRaXdQZXdqVDM1N2tMT1NMZXpnS21vYWJrNVp3Z2ZjS2pXekdPMjZjTXBLN082T2tjY0plU0FzUjBraUpZU3ZzdklYamhtczdrRDhOejRubXEtbWhpTVVyNjZUWFhCLUdfYjE4NGpoMGl3NXhSMXJHZ0dJY29pV1dFQ0t0QWVsZGU3R05QWW9VSGFCUnFWRmxZUw?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Fri, 27 Nov 2026 21:02:03 GMT",
+      "local_url": "/article-7c260536c422.html"
+    },
+    {
+      "category": "policy",
       "title": "المعرض الدولي للبناء بالجديدة.. تبادل الخبرات بين المغرب وكينيا في مجال السكن الميسر والتنمية الحضرية",
       "description": "المعرض الدولي للبناء بالجديدة.. تبادل الخبرات بين المغرب وكينيا في مجال السكن الميسر والتنمية الحضرية | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
@@ -234,17 +300,6 @@
     },
     {
       "category": "policy",
-      "title": "ولد الرشيد: العودة للوطن ليست هزيمة",
-      "description": "ولد الرشيد: العودة للوطن ليست هزيمة Assabah",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9HbnlDb2JYUHhVUlpJT3ItMmxCV1JKdEVqa2NvY3NDZjFET1VhRXA5TlRSRk5ORWNzb1lJZ2oycEIwWm02?oc=5",
-      "domain": "Assabah",
-      "source_url": "https://assabah.ma",
-      "date": "Fri, 27 Nov 2026 20:36:43 GMT",
-      "local_url": "/article-92bfb6a1f3c2.html"
-    },
-    {
-      "category": "sports",
       "title": "السنغال تجدد دعم الوحدة الترابية للمغرب",
       "description": "السنغال تجدد دعم الوحدة الترابية للمغرب Hespress",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
@@ -253,17 +308,6 @@
       "source_url": "https://www.hespress.com",
       "date": "Fri, 27 Nov 2026 20:15:46 GMT",
       "local_url": "/article-d5d1fa48b635.html"
-    },
-    {
-      "category": "policy",
-      "title": "المغرب وألمانيا.. تحالف دفاعي جديد؟",
-      "description": "المغرب وألمانيا.. تحالف دفاعي جديد؟ DW.com",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPMUs2TnMtVHh0VW5PR3hSSXdrNlkwOWpwYV8tUE90cDgtTlkwYVZjYVQxUDR6MmZoWkpSdU1acmo0QXlZOHRPdUlzTFVFM0l4cjY0YlJDN0ZBTlppS3FlTHpFZUtGdERkR2Q5ZVN4MGJGUEhlOGRZaXBUeG1QaVdNeXJrNmRHcVRENXRUOFRWNXk1R3ZyaDBuci1MR3hWMDc0c1Jaemtua2hGUllBRVJIZ0x1REtKNjRPLWZEejR6TXNnQXV3N1lkVjhBNk5qREthNFpBSzVTaHE2RkF6R2Rhb2p0QmYtTFlaYWo3amFsVk92ZjNpbUtpcmE3S0lhcDVxc3piQ3pTS25Vb0dNYlZkUEQ4QkdHUkxCQWxGS3E0MlJ2eVVsZ2djaU5UeXctR0l0eVBR?oc=5",
-      "domain": "DW.com",
-      "source_url": "https://amp.dw.com",
-      "date": "Fri, 27 Nov 2026 19:37:09 GMT",
-      "local_url": "/article-4335ecf7f203.html"
     },
     {
       "category": "policy",
@@ -300,14 +344,14 @@
     },
     {
       "category": "policy",
-      "title": "السنغال تجدد تأكيد دعمها الثابت والراسخ للوحدة الترابية للمملكة",
-      "description": "السنغال تجدد تأكيد دعمها الثابت والراسخ للوحدة الترابية للمملكة | MapNews",
+      "title": "السنغال تجدد تأكيد دعمها الثابت والراسخ للوحدة الترابية للمملكة | Page 2 | MAP",
+      "description": "السنغال تجدد تأكيد دعمها الثابت والراسخ للوحدة الترابية للمملكة | Page 2 | MAP | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxPUWJ2N21jU1ZOcVNQYk9Eb3hZX3ZGUDYwaGRhUGJZZUJETmxYXzJ6RXVwbzFySTE3Qk5Oc1BPR2taeXN2WE9iY1hjcEpCdTl1Mnh0Q3NVX3h5X25Yak1LZGpVVElkRzJJWUdBT0V4bngtSkxmMDdRNGQ5NWV4bGdGRDRnNDJEdldFbUUtTEhiSDBreWhVak45Zk03dWphd2xBTG5MNHlKS0RhUmxpT0xFaXBTakRUcXUtaEx6YXdLNWxGUEtBNVlZZWxmUjZRcUhLM3REZ3ZrMU5pSm84Y25vLUFjVG9Mb2E4TndfdVNPU2ZIQnRZNEhLQXFMU2VDd25wNUhIWXVsVFVuMjhENWppckVsa0dBbUtvZFlWNk1xZWVxLVNTRnFhRDJORTBGTDFqdjlINDU4a2tpQ0JGdFRBWUgyc0lEUHo3TWliTzE0c2Z1SmZmeEx0enIwTEE2aTRfQ2xyRzd0Nl9HSUdwVTZ4ZTRHMTRFNGlXSjdtX2pURWV4YkRPY1dKdTVaLUJVQWtGa3UtV3FYaUN1ZURfVmdNQXdYN1ZCZ2VndUsxQk5XczVpVlF5NkRSTFFJaXo2eXpyRjZMeUR6cndxVWVPdVhFZGZtV0l0RnRvRjVwdEp4ZHFqeGM1T3U2YlRsYk1OX1NHbUdwZ0Z4eTczMzZ1eGRNY1hVT1IyLUl0RmphYW9GRmtiamdlc0Nxc3FfNFVZN3I3NkRfWWQ4cEJhZ2hKbWgtYk5vU0tMZl9nUFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQUWgtbWxsUGRYWTRYbzBoQkZlU2syd0RSbzQ3YWZhaVV2U3NEWFVkVXRKV0FxZXczVnltRXNHTHAycDJhenY1bUxJNVFFOHh0ZmhINTFsWjU2YUNOV3pnT2VPWHMzekhLQ21oUUVZRjBnbDFQX3hIZmFaZF9abE5oZmhKaS1rbzcyaUFycWxBc1R6Q05BTnJLSEt6cE1sWUhfVVdFbXBFdUhWTzMxYW9nYmxmOTNOWHpCY2V3Si1peTNFVDljUTZ0V1JxZDNEUkdZckc3Z3hLUFA5MHBTS3VObm5HdEVzUUQwaXFEM1JRLUpQNklvX3lDNWR5cnBPQXdlWDh2T2hMQnN3NHYzcjBaMlItRHFyb0hqMmlPQ05nT0Z4eFdjcVIyT3dNdzFyNDJreUxtd0ZXc0l4RXROdUJac0VWWFJ6d3k5UDVPWUZ0WkFyUk5kc0ZHTU50RnBOWG9JYWdKb19Ob2pUZFhOS3hodUhBOFVVVzAtcGRpaUxwSWxnVG15a2haM243TjZRb2p6dmV4SFRYdmJiU0lYelVWLTlidjN4WmNZb1ZoWFByR1Z6UVY3UjA5NkdEdVh4RzJrdi15OWZmTDh4WFJZY3JiWkhqdVRfbzgwa2pCczdNMnRDNXJrT213NEFRbUlDQkVvakVIbE0tXzN0MDJSUDdibTZSbUJtZzl5bHllbVlHQjNhNE5BeW1HajlNRkVDVVpqS2FWa2tTU3pLbFZER0tDTGlNd3FtTEtDWlJCelhwX1lxRTA?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
       "date": "Fri, 27 Nov 2026 19:12:22 GMT",
-      "local_url": "/article-de4bf869c5d7.html"
+      "local_url": "/article-6a0fed64f12f.html"
     },
     {
       "category": "policy",
@@ -333,14 +377,25 @@
     },
     {
       "category": "policy",
-      "title": "سانت لوسيا تجدد دعمها للوحدة الترابية للمغرب على صحرائه ولمخطط الحكم الذاتي باعتباره الحل الوحيد ذا المصداقية والجاد والواقعي",
-      "description": "سانت لوسيا تجدد دعمها للوحدة الترابية للمغرب على صحرائه ولمخطط الحكم الذاتي باعتباره الحل الوحيد ذا المصداقية والجاد والواقعي | MapNews",
+      "title": "سانت لوسيا تجدد دعمها للوحدة الترابية للمغرب على صحرائه ولمخطط الحكم الذاتي باعتباره الحل الوحيد ذا المصداقية والجاد والواقعي | Page 2 | MAP",
+      "description": "سانت لوسيا تجدد دعمها للوحدة الترابية للمغرب على صحرائه ولمخطط الحكم الذاتي باعتباره الحل الوحيد ذا المصداقية والجاد والواقعي | Page 2 | MAP | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMihgVBVV95cUxQbm4yX3Zrd09yeHROa29OTm9fOUlWN0RBVmZpR19yWS1qYzNmOHB3clFzeTZWYmdwZ3poaUp5d3dWcG9UX0RQR2dxWEdfbkJuZzJrYlgyd3UyXzBWUkpmaWhBUVlNcEF4M082Ynk0R1FvUmlLNTMyMXdUZWU0NTJpamN5VDNXWWF0VDZBbmpXSzhDUW1YdUYxeUZBY1pfS1ozWjZ4QXpLTjNTS1N2UHNnYS1xX2RHRE9OaEh1T3FNOW5WZkR0eUNNaFpPcGhIdENWanJjYXFUaFZOSlVMLXZjcndDdW5lS0lZeWhkTG9EZWVhMTZpSFRXQmhlX2h0WDhFX3BoNnVOREJnR1Y1bnFwT3NlX0RmZ2lVd2lxM2JYVzE5dE9oeEtUS3IwR041UG0wV2YtRlk3QUV3LXE4ZExLMEFsLUpPX3lCRWFwSEhiMUpyVnpYdDUwUDNiSHdoS1FWNU43ODVJLXVGNzJNYWFSYTdCZ3VjUVdva0ZiNDJiSHctWk93N2VLbHpmQ3R5RmJBMXRQdktqS3pIWFVod1Q4cnNQdmhXc2tvN0hjTUpGRmtqYzB4NGhMengtNGZvZlVJNDdDR0pjSHk2T2NncndSdGdnTzBMMTI0bkZkZDd0ZzdlOWV2cWU3d0JUck13RU9pUU9TTUdCVlNfQXFVcnE4SGdFYnRuOEhrNUZ3cDJpNmFHV29VTnpMSkFaY01NczExMlFMLXRVbkRhOTk1SEp0UlR2dzg3dUJKVWVkTFllR1RoOTBxZ09hZ2F6bnpQRnVHMmUyQjFqVkZmeVo2ekEtSm54WUJmejV2RFgtRTFraTRFRE80WXljQ3RrOU0zQWZCSGlhTlZ3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxQQUZ6VDVQY3dQVzcwNXhvS1RKUW9nSUNaLU9XU2tIcUF6clFvWnotVFZ2SHoycm1Jd3BqclFwejBWdVRZRmFOdkgycjYwQ2RQMGJSNmlpa0VJaHM4STl1dzJSZTRRWTJaRTVHZEE3enQ3Z08tQlFLbXJWQ3NLbzNibnJwMF9aTlVzbl9zYW0yOUpQNFdMNHJ0Tk5RLTNJeVM5RDVwZHhPMlZzbUNENGtuOUVoZnliWFprNkplRmhNb1RIN0F0MFhZN2NXS3RHRjJxMmVXcFNUa2R2MWQxYUFsU01RQzc2TW1vYUFDZ2FRME9ySDhTSm4xR1NQRGs0cUNWc0Z3QWJFYWhGQmZBU0d6bTNEZUhGQUdrdkJNdndjLVVsc3JERlpfYUtILUhIcDgyNWlRQmFuUC0wRFI5RW1XNl83dHZFSlhVUHN4X0pWUGEwUjdiR2xSYXFwdzdBcjU3WUU3NUNyUUhtQm1wR1NkX0ljWUgyZVRGWENhWXBTRTlNUm9MRDhIbUU2cC1TNkh2T18zZ21EdWJJdjQzZHBtQUNhYXBwcTZVVEtzN1QxZEh4TDVRU21ha2dsWHUtaWd2YnFyaFJfNzFudEVrNHdiRjU2TW91cGlRYkthWVowQkxPdlN0TlJ0V1N3bG9RejN5QWdiQ0JfNTdrVTIxWTB6OFZFa2txUjdFMzRjbXVKckxGOUtzaXBIeUFkcDBGQzBQZE9wMEZGLXhGTHFGcGNweTR0QmpNUmVyZ055UUVIODNYVHFKUjdCM1J4VmtzQ0NZWEJBUFpjazAtQzNNSnVkU0MwNzZTNWZHd1FhUnZZZHgwTXlKOHRJcnRvTXlKbTBNRmU3Qk8zb2V4OGlweVZr?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
       "date": "Fri, 27 Nov 2026 18:41:18 GMT",
-      "local_url": "/article-7973590f5cdf.html"
+      "local_url": "/article-775545e51686.html"
+    },
+    {
+      "category": "policy",
+      "title": "سانت لوسيا تجدد دعمها للوحدة الترابية للمغرب على صحرائه ولمخطط الحكم الذاتي باعتباره الحل الوحيد ذا المصداقية والجاد والواقعي | Page 4 | MAP",
+      "description": "سانت لوسيا تجدد دعمها للوحدة الترابية للمغرب على صحرائه ولمخطط الحكم الذاتي باعتباره الحل الوحيد ذا المصداقية والجاد والواقعي | Page 4 | MAP | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxQb1BVcWt1NWZNS0Frd0NVUXdYUnh3Mkd0cWY3SEljY01WX0JTSGt6bU1Eb3haQTcwSUQ3S0FVaEUwTWVIZWFiVE00VXk2cGZFbVRheVhEM0lsRi1VWlluVFUyX2RIYjBZYkZsUE5hTnZSemNRTFR4Y2FLVkc1Sm9qdk5nRVZFN3lCTlc5Wk9Yd1p2YnFEeUxIYlN4bGtjMW1RX0hoZ0pFNHdEMUVSSmRnSDZTazZNbC1VWGgxcGE4QmpFLWhNUG4xUVN2bWxNUWh0NmJmcWpxcUp6WHZsNjBJV19JSXlHNVljeGZySUJHeU52Mmwwc3hfRF9Oa3Y2dmpUM1ZDUjRrTnp3UV9vdU9GOHllb3dmaExqZlJfVjM3NDIzOHd6OTNmQjVkQk1MZkZDd3BFMlh3TkNCOFNYdlRBQmdOUnR0b290QVhjcXRfbm5RM0V1aEl2bHpPSW9rbHZGN0VMWHNhYk1BYjdGZHFhRlZUZlBLMzkyUXR5NUFYYzcyTzBIa212SElSZDB0dTh3djhmX0lqUk1KRlc3WmxkQ2VqZU81SW1DVjZUYjZpWlJKLXFxOEU4WkRNVHNLelU5a24yRnVybEw3dFRBbUlXaWFmbjc5QWZzeUY5d0dNNVI3TEdPM2dvM3FsV1ZoczZ4WlJFU25oRkkyakR4RmVta3BGVkUwQm9nakJhY1RvLXMzcVQxS2hwMEV2YWp2UWJPemhDM2g4Mk9GOXdQSTRXUlNqZjY3NzhLRVZIdDlHWkd4clpHdkp2RHBkYnAzZGM5RlJtamlXLVFZUXlfR2lLZDBQZ3prLTRUdE9faGJqVzhVLWR3SVZ3MkFYOTRKenBsdEl2UE9YSjRsOWxReHpz?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Fri, 27 Nov 2026 18:41:18 GMT",
+      "local_url": "/article-9f624eebf190.html"
     },
     {
       "category": "policy",
@@ -387,6 +442,17 @@
       "local_url": "/article-9c942b5cc148.html"
     },
     {
+      "category": "sports",
+      "title": "أسود كرة القدم الشاطئية إلى نصف نهائي كأس العرب مصر 2026",
+      "description": "أسود كرة القدم الشاطئية إلى نصف نهائي كأس العرب مصر 2026 Assabah",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1KbHExSHJqQWhNak0zM013bUlxU2dWQ0syVEt0MlNxNXl2VGRKTm1vU09xeEk2ZnRDRFNDdlVubFFMT25w?oc=5",
+      "domain": "Assabah",
+      "source_url": "https://assabah.ma",
+      "date": "Fri, 27 Nov 2026 16:55:59 GMT",
+      "local_url": "/article-ba0b922f874a.html"
+    },
+    {
       "category": "business",
       "title": "الأسبوع الاقتصادي - رسوم ترامب الجمركية الإضافية.. ضغوط تفاوضية أم بداية مواجهة تجارية جديدة مع الصين وأوروبا؟",
       "description": "الأسبوع الاقتصادي - رسوم ترامب الجمركية الإضافية.. ضغوط تفاوضية أم بداية مواجهة تجارية جديدة مع الصين وأوروبا؟ France 24",
@@ -420,6 +486,17 @@
       "local_url": "/article-684bf81d0262.html"
     },
     {
+      "category": "policy",
+      "title": "سانت فنسنت وغرينادين تشيد بالقيادة المتبصرة والالتزام الراسخ لجلالة الملك لفائدة السلام والتنمية والتعاون بين بلدان الجنوب",
+      "description": "سانت فنسنت وغرينادين تشيد بالقيادة المتبصرة والالتزام الراسخ لجلالة الملك لفائدة السلام والتنمية والتعاون بين بلدان الجنوب | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMitAVBVV95cUxPc2xzdDF4UTk2cERNb0VoNjlEaEZlNldndTVCQjhwRGcxSy02RExyZm1mYnRwdFM3T0dIVW1IbmFERjhUUTkxSXhVQmttemJxS3U0eFYyS01PaUJubUxscHU3OWMzNnE3R3FiTGxpbWFjQ1JnWFhXUDNGazBtUFpSTThiS2NMcG9WZGdDcjdVSG9YZ29xM29UTmtoU3gzb1Z2OWs1OE9xb0NwOFg4aV9OdnhSNHpzcW9IeHJFOUJXR3VPcjctc1RlcXRWaXJ5ajh5QXBmTWhYLXdKQ25yUnFxZUNTRHBMRXJUd1E3MS1XWURiX0o4blRCRzRNRHJBZWszNjIyTDVkaWEwMHFjeVBna1IyNHRIdmJGNy1QNy13TEozbEJ1OEJ4S055R1RXRi1OMHpKOVNVbkpjeW9MY2c1b2RjS1BBSWh4TEE1NTE4TWRldTVTa2w0ajA0SWJ4ck1ESTlta2JKSmMxQjluVjBXOGtBSmhnaUhGTEJhR1hsQmExdlJhU2pxUmQyMk11SzFMSmZlZEEtMnpKWkZWM1dNdTNuMGFVN09kWlh4eUF6Yl9zSW1BdUIyV3otSUhqNFlIX1p0WThpTllCZmdRX2pKRkVCeEktZzBaU1kwZTIxWGRuckxFSWVYb2RpcXFSU3p0YWhOY1kwNktqNDV1RHBwT3lYWkpueDUyUlU3R0taZ2VnUzNQc05hb1ljYmdBeVpQOEZ2ZTJOU3MyM2ZWcWtpLVdoNURTTlU4YVdCUG96dy1MYlFQOG5OODhkN1NHbzFfRURIVmt3aUlUOFNhMkQ4akxGZVhKQTVnc0ZNazFKazJMelM0QUlCdThoU1VmUFVWb1pjRlpDeTRQalpjdUVwS05wTmpSQ1U0eUE1Uy1SWUQyRU96OVEzVGk4d1lSdzd0OHdydw?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Fri, 27 Nov 2026 15:34:08 GMT",
+      "local_url": "/article-5cae5821499e.html"
+    },
+    {
       "category": "business",
       "title": "سانت فنسنت وغرينادين تشيد بالقيادة المتبصرة والالتزام الراسخ لجلالة الملك لفائدة السلام والتنمية والتعاون بين بلدان الجنوب | Page 3 | MAP",
       "description": "سانت فنسنت وغرينادين تشيد بالقيادة المتبصرة والالتزام الراسخ لجلالة الملك لفائدة السلام والتنمية والتعاون بين بلدان الجنوب | Page 3 | MAP | MapNews",
@@ -442,15 +519,15 @@
       "local_url": "/article-e4d454f127cb.html"
     },
     {
-      "category": "general",
-      "title": "سانت فنسنت تؤكد دعم سيادة المغرب",
-      "description": "سانت فنسنت تؤكد دعم سيادة المغرب Hespress",
+      "category": "policy",
+      "title": "سانت فنسنت وغرينادين تجدد دعمها للوحدة الترابية للمغرب على صحرائه وللمخطط المغربي للحكم الذاتي باعتباره الحل الوحيد ذا المصداقية والجاد والواقعي | Page 5 | MAP",
+      "description": "سانت فنسنت وغرينادين تجدد دعمها للوحدة الترابية للمغرب على صحرائه وللمخطط المغربي للحكم الذاتي باعتباره الحل الوحيد ذا المصداقية والجاد والواقعي | Page 5 | MAP | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQMEhpdXU5bktpS2xlSnQ3blI3TjFob3gyUlVZNno4ZEt6bTJIa293RkVPaW1qc3hnQ0NmOTRVd2ZVbGpaMWw4MXRudWlwTFRRUUYydXloX0laSElna2FENTNQMnpGVmIySGpVOUduYXB6M25sdUg3VWVGWHE5V216S19kYlN5Um4ycXZfeFZiRHVTQ3RFOXM2cHpBbGllR2ZIVXNSYXJQZXNQM2FnRDRQM1lTMXhDYVpwVDQyWE9RYkpOeV9JdnUxd1M5SzRWUUtQZVkxX0NicW1yQjhnVmdwd0hVdnNhN2oxT2JPSkZMUWlHWVc1QXo0UlFfbFhtbjMzc19yanZuMXRxTTU2akxaUVcxSjdTdFJGOXk5TlRKVU9oT0QxVHFxbWU1MUZNZw?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Fri, 27 Nov 2026 15:30:16 GMT",
-      "local_url": "/article-7553ef1270b2.html"
+      "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxNei1FN1RFWlZVb29EN0h6NEVYeXBNS2E3d2RibHVvaWVCZEhQT3dxYy1RaW40dVRaZm84SUpUTzV4M3Frd2NRNDV1Q190WGxzcTNraWJqRnRJa0k2WUpQdENaZGJXVnVTTVhqckVVRWZwd3VPWlN3VHRlbFJyTjNiMW9TNTlmWXF4M2tNNEtqZ1pzd2tmMVFPYWRhRlRNRjdLOVpJbUk3bFNDMmlQUWZvQVFENlV5TW5WelVQVXJScklIalV6cE9kWkp3ZS1JNHoteHhuVlhJS1FXMWd0VmFKTmphNUNQR1RrbkVfR0lBQkJfRUFnZ0NqdDhOZmt4MWpWamRyUXhpdmRtaUxFVVpvcEZyN2RCY3JYS3MydXo1WnZQTjFfb2g3YnRocTNYUzdJRXRoQmJHdGpoYTA5Rzc0djNrTzVlb1hiSFFlZ1JZMVdsU2Z2cXhZSHlsZDBzMnhXalFYV0Nsd01FZ043aFd3TnVfdC16SHNCOE9sS2Y2Q3ZkdlNVYk1SLWVQSVllM3ptUXpHQ2tGYU5HWjFObjBqcW1OMk9GWWRjRnBCMkJkbnFWU2lwYmRxcGpKVkpUR2ZMNVNFbVpIX2ZXaEgzLVBHeFQ1UGlBbk0xYkE4VUJYbnpuQ1BCWWt3MU9ZeGFral91RFBrUW9TajVTVTMtdWZ1RF9vdzVnOGd0dDdxMDdRaW5OM29nT3djcnZkUXNibk1BcEc1dkdqdnRqSVFmZDNsd3E1QVExM042T3drbFVJS3dqNzRWZC01NDh2eDJ1RVBDQzlTMHJEQUI0ajRVT0tSbGQweEhxcFJCQi03dEhsTXFNc0pqYk9JeVR1VS1XTGczbWNXUzBBa1ZvQmc0NWtOczV1TkhUdTlZSnk2OWxtb2lLM2xzdEFydHpjNDYtdXdvSTRHSFV4d2FwSUlkRXk4?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Fri, 27 Nov 2026 15:33:02 GMT",
+      "local_url": "/article-152138e2bb4a.html"
     },
     {
       "category": "sports",
@@ -486,17 +563,6 @@
       "local_url": "/article-6129d23b9d79.html"
     },
     {
-      "category": "technology",
-      "title": "المغرب وفرنسا يوقعان إعلان نوايا لتعزيز التعاون القضائي ومكافحة الجريمة المنظمة",
-      "description": "المغرب وفرنسا يوقعان إعلان نوايا لتعزيز التعاون القضائي ومكافحة الجريمة المنظمة Assabah",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9xWlUwaW43ZnZRby1EVkc2Y21UMnBVbkFVQ2lmVXNENld4cjE0eWpla1FfSnFqN3Z1STA5ODRaZWlLVjBW?oc=5",
-      "domain": "Assabah",
-      "source_url": "https://assabah.ma",
-      "date": "Fri, 27 Nov 2026 13:20:20 GMT",
-      "local_url": "/article-6a0b25b22320.html"
-    },
-    {
       "category": "business",
       "title": "المغرب يتجه إلى تحقيق 40 بالمئة من احتياجاته العسكرية والأمنية بتصنيع محلي",
       "description": "المغرب يتجه إلى تحقيق 40 بالمئة من احتياجاته العسكرية والأمنية بتصنيع محلي جريدة القدس العربي | Alquds Alarabi Newspaper",
@@ -530,28 +596,6 @@
       "local_url": "/article-115da2e6f0ee.html"
     },
     {
-      "category": "policy",
-      "title": "المهرجان الدولي للفيلم بمراكش.. الإعلان عن المتوجين بجوائز الدورة التاسعة لورشات الأطلس",
-      "description": "المهرجان الدولي للفيلم بمراكش.. الإعلان عن المتوجين بجوائز الدورة التاسعة لورشات الأطلس | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxOTHlvWWxqNWVpV2J4djJ3SENqZWk4bjBIZkUwTVlLOWljYWRXS1hVOFBlX3YzU19Sem1SMmI2UE1kRmZhNVlyQ0R3WFVoYjhIbHpIOHlrbFZJUnZCTTlIWHJtbk9zTWRBMXExRVhQOEtXOTh3U1VYZ2F3NGFuMFJ2SmsyODJQMk9FN2hIN1hZdFVNbEpPdUNfRTVIYmx5eGlYTEJ6MzJyVkRZZXBRd09QeEtXZWRfWXRPdFJRdmw5WnNTVlhIN1JzczJHRUNER21wYW5scmJBSE9sLXYxVHRfZ09zdWpOVXdIMHRYeDhRdUh6ZFBKcE45RjZIVTdzRFktX2hnVGpnbEdFSnpHUGE0di1rb0FzcEhWUHo0WGFCX1gzdHZNaWx3OVJhWkd1LXhLYlN5NG1UZWI0UHgwaDRkTFBQdy1uNkVTM3Zpd2lVdkVYUlRlNEphaWJNUXdfX2s5dTZrN1FyUXhTUWNMOVJHQVphNVZUQXNPZUVaODNFdmVtbTFKc0FBcDlVM2xJcEp4czJQcjlZZkluVU1GVVdZdGd1MEdKbzJWMUZzSG9aYkQxVVdFR2FpRngzdDRqVXJJY21zTVZpdDFXMWFnVkgybzg4OXM3ZERpWm5ISjNaZ0NaVmtGR04tQ25mV21aNXJhZW5aTDJyS3Q5OUVFZmYxWTF5SVNER3JtMGRWOUhjdmJWRV9aenc0YXJpWklMaVZoNFYwbVE5ZUpzX0VpQTIxOFc1Qjl2dTh2d1ItaENQdEVKbkktM2VEdnctMFlYaEUxSTN1UTNaTWRHaTlSdDB0X1VPTEFacHRSR21ib2F6SDByVk1MQVFGY0RNaXZSX2c5MkQydWdDeVdUWnpONndVQlFiVXlTamVXRUdCRl9zSW9Jb1I0?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Fri, 27 Nov 2026 09:41:41 GMT",
-      "local_url": "/article-f8efd647c94a.html"
-    },
-    {
-      "category": "policy",
-      "title": "وزارة الشباب والثقافة والرياضة تتبنى رؤية تنموية مندمجة لتعزيز النجاعة العمومية (السيد بنسعيد)",
-      "description": "وزارة الشباب والثقافة والرياضة تتبنى رؤية تنموية مندمجة لتعزيز النجاعة العمومية (السيد بنسعيد) | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiugVBVV95cUxNMkhQaHlwZE9FRkNQNU1pQU0xT0xxQkxVNVlEOXZ3dndyaDE2YkhxTlFSdmlUaXJVSGNrTVFhVFpFUHhCS3ZsTVBpSmQ1YkZ2V0Vtb1pjeEdCRXBfUnlUTHltdEsyV1hoMXBhMkFqQXRfVXZUbGJJRE1fNUd4b0V6YXEwa0g5cTVyN2VybHpBVkpZbENJbW1hX1lwLVhsc0JtdldHWUt0RnI1cllzS2V0M2ltcTE2alFYcHFEaVJzUjRWMGVSS2d4Q29HX3ZXSmVndVRXTHV6ODgxMFdrNlpPVUNDREVjQzFQYVV1OVg4eFo1UmxVUDhlcFA2SDhSQ043WGRNa0ZvQ3hNazhDaUZGSTd2QW5tVU93TmRsbVFWSXJCLUhialRQQ0tYTGFpeXBiSXVKQ3dmaVl1RnNQQU9JWXpIbDNBdzdvNlJKWHFQUk51cVRRQjZSX2pVX2o5MnVyRlZVaHpnQWRvclQ4aDUwTTVLbXI0M3p5M3hoY19UcVFITG1UeTBEcWZyaXR3cWFZMDU2dTh4X1gxSGpXZzRJQURNQU1MM3J2bU9oWDlTeUtvczg2Sjg2Z2R5czVsZU9qa3p5a3BVRjU0dmtEcDlsZzR3Y2lSaEpYcTd3NWdaYW5NNVkwa0ZTRGxxeEZBWm9idzVoUFluc1V0V0VJSmJUbkFPbmpEdnFRQjl3dGFmR2s0VXhLaU9ndFZTdUZYa0xQbWpoQmRyaUFsMjVId00tRUxkMjZORU56dEFiLUNsLXRaUTBfT0tWdDFvbS1MSTN6b2EyN2o3bDFFNDVHM1hCMHRJbEx3QzEzczVtbTE2cVFvUk84NU1VU1JvcjlDWWtUVEFBZVctcU84UUs2ZnBrVjIzdVVZOFBwVjVCN0tWQnpWSDRaeDV1c3FvVnFiTGNDWXdyYXYtVzdiUQ?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Fri, 27 Nov 2026 04:05:18 GMT",
-      "local_url": "/article-57a6d9eecebb.html"
-    },
-    {
       "category": "sports",
       "title": "\"فوتسال المغرب\" يلاعب السعودية",
       "description": "\"فوتسال المغرب\" يلاعب السعودية Hespress - هسبريس جريدة إلكترونية مغربية",
@@ -563,28 +607,6 @@
       "local_url": "/article-1e6cc071b6e6.html"
     },
     {
-      "category": "policy",
-      "title": "مؤشر الثقة بالمغرب.. 37 في المائة لا يثقون في نواب الدائرة الانتخابية",
-      "description": "مؤشر الثقة بالمغرب.. 37 في المائة لا يثقون في نواب الدائرة الانتخابية Hespress",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQVEgtNU1ab1BQZ2tLNUEzZ3lRbkt0SlBpZmNYMlBmY3BGZmxfRy13Z25rWVVha2k3bmVmMDJtRGc1MFkwam9NTVllT2JxMjFQQ3pyLVpyT2c2T2xaN2R5b0ExTlJxMUF6Z1NUWVJCc2xuY2o0Vk52ZnpmMldJWF90cXVkQ2x0WDZYcVU3VGdIMTFiemVGTFZNR1VSNW1rcjZFMFFUcGY4c1Z5S2NxZjB5WWRITFgxV3FjWVR0bEVPY1JrTUhmTEpqWEFUYWxQeTZuM3Qxc29fQVV1Wl9GakZVSUZlMFdOTGpOQ3lSTnNxM1E0R3FJVnliWjY3RVlBUTFvNHNGT2RIUUFXYnQyOFVCWVg4SksyX3dkUk9TRGRGeGpDMTF3dGJTZEFPbVlCamt4bWJqSlJqdlFRM2swdVdZV3lMN2hScExybFdMQV9yc0ZzenM?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Fri, 27 Nov 2026 02:03:43 GMT",
-      "local_url": "/article-92e6273e3f6f.html"
-    },
-    {
-      "category": "policy",
-      "title": "الشراكة بين المغرب والسلفادور: السيدة الأولى غابرييلا دي بوكيلي تقيم بالقصر الوطني مأدبة غداء على شرف صاحبة السمو الملكي الأميرة للا أسماء والمملكة المغربية",
-      "description": "الشراكة بين المغرب والسلفادور: السيدة الأولى غابرييلا دي بوكيلي تقيم بالقصر الوطني مأدبة غداء على شرف صاحبة السمو الملكي الأميرة للا أسماء والمملكة المغربية | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPTk8yX243TEV3QkxZckdkSXlkdFBNSHZXQ015WGdEeER4Tl9ScWE0bE1fZmZQb0JPcUVTRnVDZmRoQU41ZTltRjBWSFhoYWtqUVlkenBWRENDdjNyNTlvRjZIdEZtTUZBSmZQc2kyVUJFNHdpbWpoTE4yMzlsaHRQaW02d0p2a0ZRQTJBZ2xlcEJZV24zamE3X0tha0tVblV4d0dzZEVmVjJoY0NJR0d6M2xaSU5UUklVZlA4UnRzWUVmVGhOZnJPWm5kcHhvdWVlNjZ0cUpha1JTOUl6UExLQkM2RGpVOGtPcUJxanV4VjV2UngtVXdzVlNpVURUWXZaYXEyNkl0WHh1MVhITGQwaUE4UllNbU5xakNtTm5EUXVNcjRsN3hRaktQbUdmOGh5eWxPY2ViajRIT0FRV1JweHRJOVJIbGE5cXNhUDhSV2hEQzVwY3NJcURfa2dOZVIzUkExV3VoZnFFcXQtV3VGN05uUDI0ZWVHeXQzWWpGUnJmOHVSVklfVElqSXhUaThkcnl6eGY1NGt2RWpnV1F2dW1FWkVhV0k2TEtsb1pNZThqNGNkMVlMRWF6WDlPaXJiQmxMWktZTkJleGJOM3ZOdkFXUE44VFVqdG9oc2tvUWM1U2V0bnVuOXdTVFZxN0ExcHVleGdCSVlLLUhiVjVZMGpiLTZST0FHLWVvYnhkMUMtLTgwdk1wcV9QRGd3d1FFVktKcUhuaDVPbkdUVkhjalVpM3hJYnJHQXE1U0kzVG9jVHJPTU43Ri1FY2k5TVBiTmZ4T29KTjF4a3owTktxY0d6SEl3T242?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Fri, 27 Nov 2026 00:49:48 GMT",
-      "local_url": "/article-c3df5165c39e.html"
-    },
-    {
       "category": "sports",
       "title": "بمشاركة المغرب... إعادة برمجة مباريات كأس إفريقيا لكرة القدم الشاطئية بالسنغال لهذا السبب",
       "description": "بمشاركة المغرب... إعادة برمجة مباريات كأس إفريقيا لكرة القدم الشاطئية بالسنغال لهذا السبب سبورت Le360",
@@ -594,28 +616,6 @@
       "source_url": "https://ar.sport.le360.ma",
       "date": "Thu, 26 Nov 2026 23:07:09 GMT",
       "local_url": "/article-159cb42209ca.html"
-    },
-    {
-      "category": "sports",
-      "title": "كأس الـ« كاف « : الجيش الملكي والرجاء يدخلان دور المجموعات بحسابات متباينة لكن بطموح مشترك",
-      "description": "كأس الـ« كاف « : الجيش الملكي والرجاء يدخلان دور المجموعات بحسابات متباينة لكن بطموح مشترك سبورت Le360",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBFVXNOUkZidVJfVjJfQkNmTl9rT3ROdWtpMFl2bmRTVk5HX0JZR21ydElvc1FROWRRLTQteUcxRVBubmlQRVEtc0c2ckMyNjdGSDE1V1Q0ZGJPY190V3hVS2dyMG9WdzRBYTVVdUlac1o0cFJPR0ZLRnFlSVI?oc=5",
-      "domain": "سبورت Le360",
-      "source_url": "https://ar.sport.le360.ma",
-      "date": "Thu, 26 Nov 2026 22:07:04 GMT",
-      "local_url": "/article-7bd5fb66e5e9.html"
-    },
-    {
-      "category": "policy",
-      "title": "الشراكة بين المغرب والسلفادور .. صاحبة السمو الملكي الأميرة للا أسماء والسيدة الأولى غابرييلا دي بوكيلي تمنحان بعدا جديدا للتعاون بين البلدين",
-      "description": "الشراكة بين المغرب والسلفادور .. صاحبة السمو الملكي الأميرة للا أسماء والسيدة الأولى غابرييلا دي بوكيلي تمنحان بعدا جديدا للتعاون بين البلدين | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMi6ARBVV95cUxPZWJfdjNIdzlVN3JrQ0djd3ByaVFLQUdYQnV1aXozTU1CS09XQkEzeXhnem5vMzJmMFd1c2ZXWlZ4WnViaFV3WnVNVVc0eXNwMHBRRUxJMHJScWlXc0RPY29BR2l4TjBfR2NwN2x5TnREMGhSVk9TandfVE5QYmNTM05iQmRRRkwwWlluTWxBdjIwZW55YVBoWTM1eDJyRUVZTjdOQWs4bHJiVUtpaWZzaVJ2YkZUOFFDSVJnNEhQTXY5ZmhWUDUxclliQzV4UzVYeFdJUVEwWGU4OF9ZMTlrLVVzSHVxZWFMRGtVX2s0b1RuSkQyclFaajFtUzF3bjRaRXBYbG1tdWcwT2g3NU1vUkJ6WmdSRjdKVndzU0RyZVI0a0dEeTZQT0R6UW1nbURBZGJ5c1JfOFlzaDZmdUp6M0pfRW1kVmp6VzdhMEl3TzlGQm5NTndiLU56VV9CZTNaZHpvbDJKWTRweGJsMFpzQ2ExQXVqcEFtTEdtRTZJRmFGREZXMmxZM2pmejI3c0NqNEdYU3Y1eWJQV2U0T3VQRTU0bUN1UV9qZGNFVVpKcGE5TS1mQWxxUFFtdE1BMnNsa1I2UjhHeEFTR20yMWtPaWN4NEcwclhaSVNhQU9feGQ5dDd4QVVPcE9WVTlMeWxuLXVmVTY4anlTYm9UZGJxZnp2djE4NEtIemVHN2NxMk1ZLWlXRWdoeW1XYVd5ZUdDOUk0ZnpJOTNVdGt2Y1h6VGRHOEpMX3lPUGtrY0VuOUpSVWtGUkppSWdzMVZZbF93b0h3QkRNSFY0Qkw4c3BEdWliUHMyUGt0?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Thu, 26 Nov 2026 22:01:45 GMT",
-      "local_url": "/article-626d8b65ef82.html"
     },
     {
       "category": "general",
