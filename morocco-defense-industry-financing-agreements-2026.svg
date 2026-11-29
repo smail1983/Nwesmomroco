@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+<title id="t">اتفاقيتا تمويل الصناعة الدفاعية بالمغرب</title>
+<desc id="d">رسم توضيحي أصلي يتضمن غلافاً مالياً يقارب 22 مليار درهم وأهدافاً صناعية في أفق 2035.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10243a"/><stop offset="1" stop-color="#1d4b56"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16a085" stop-opacity=".55"/><stop offset="1" stop-color="#16a085" stop-opacity="0"/></linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="170" cy="130" r="250" fill="url(#glow)"/>
+<circle cx="1070" cy="520" r="290" fill="#0b1728" opacity=".35"/>
+<g opacity=".18" stroke="#d9f5ef" fill="none" stroke-width="2">
+  <path d="M0 470H1200M0 510H1200M0 550H1200"/>
+  <path d="M70 0V630M120 0V630M1120 0V630"/>
+</g>
+<g transform="translate(95 210)" stroke="#d7f3eb" stroke-width="7" fill="none" opacity=".9">
+  <path d="M30 210V85L125 25L220 85V210M65 210V120H185V210M95 120V160M155 120V160"/>
+  <path d="M0 210H250M45 85H205"/>
+  <path d="M275 75l45-18 45 18-45 18zM320 57V25M275 75v30M365 75v30M320 93v30"/>
+  <path d="M285 75h70M310 57l10-28 10 28"/>
+</g>
+<g fill="#e8f5f2" font-family="Arial,Tahoma,sans-serif" text-anchor="end">
+  <text x="1080" y="170" font-size="32" opacity=".9">الصناعة الدفاعية والأمنية بالمغرب</text>
+  <text x="1080" y="290" font-size="90" font-weight="700">22 مليار درهم</text>
+  <text x="1080" y="350" font-size="34" fill="#7de0c4">اتفاقيتان لتعبئة التمويل والقطاع الخاص</text>
+  <path d="M565 395H1080" stroke="#7de0c4" stroke-width="4" opacity=".8"/>
+  <text x="1080" y="470" font-size="37" font-weight="700">أهداف صناعية في أفق 2035</text>
+  <text x="1080" y="530" font-size="28" opacity=".9">50 ألف منصب شغل مستهدف • أكثر من 65% صادرات</text>
+</g>
+<text x="105" y="580" fill="#d7f3eb" font-family="Arial,sans-serif" font-size="22" font-weight="700">NewsMorocco</text>
+</svg>
