@@ -1,6 +1,55 @@
 {
-  "updated_at": "2026-12-02T08:57:49.798908+00:00",
+  "updated_at": "2026-12-02T11:42:00.449851+00:00",
   "articles": [
+    {
+      "category": "policy",
+      "title": "الرباط ومدريد.. هل تصبح قضية الصحراء المغربية مفتاح أول زيارة لفييخو؟",
+      "description": "فوز الحزب الشعبي الإسباني يفتح مرحلة سياسية جديدة مع المغرب. فييخو يريد أن تكون الرباط أول وجهة خارج الاتحاد الأوروبي، بينما يظل موقف حكومته المقبلة من الصحراء المغربية محور اختبار العلاقات.",
+      "image": "morocco-spain-feijoo-sahara-2026.jpg",
+      "url": "https://www.reuters.com/world/spains-conservative-leader-feijoo-speak-first-party-meeting-after-election-2026-12-01/",
+      "local_url": "/article-morocco-spain-feijoo-sahara-december-2-2026.html",
+      "domain": "Reuters / El País / Le360 / NewsMorocco",
+      "source_url": "https://www.reuters.com/world/spains-conservative-leader-feijoo-speak-first-party-meeting-after-election-2026-12-01/",
+      "source_urls": [
+        "https://www.reuters.com/world/spains-conservative-leader-feijoo-speak-first-party-meeting-after-election-2026-12-01/",
+        "https://elpais.com/espana/2026-12-02/marruecos-se-toma-tiempo-mientras-guarda-silencio-sobre-el-giro-electoral-en-espana.html",
+        "https://le360-le-360-anglais-prod.web.arc-cdn.net/politics/feijoos-first-trip-to-morocco-will-put-his-sahara-policy-to-the-test_N56JOZZER5HP3CUBGRLLNCRS54/"
+      ],
+      "date": "2026-12-02T11:34:00+00:00"
+    },
+    {
+      "category": "sports",
+      "title": "نتائج القسم الثاني لكرة القدم بالمغرب",
+      "description": "نتائج القسم الثاني لكرة القدم بالمغرب Hespress",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQR1laNTZMcy1Mbk94OFY0ZFQ5c3dVTndGNkhNck9NRjQ0ajlQWGdyV244RGdOUVNQR01ZMkp4TEtUdlY0SUExeVUxZVFRLVNMMHlmVFpjZnFQeEtpUjJLTzFJSDNlOWVELVhwanhOY05pSVRRaHUtWjdzMkM3M1lGMDkzeDhCSVVkc2YxaUFkM1hDTDRoSFU1bC1WalZTRWFjOEhZdkVwcDY5YjhFeVJKOVA3anJxemRzNjBfWUdJd3gybGxjWnNENVVBcUxnQUhUcExzTURCZk50OHlsSUQyMXhrMXhkc2ViYzNkcXBVYVUxOWJjM2I1SUt6ZW5MN2FlSHBPdmV4OWhGWXd2WERMLXEzM2l3cXRZTEIydnBTRVJpdUFjT2VOZjZlemhlbUpDR3FmRl9LLW1LZ3hCZFNYSWd4YnV0TlVCZTlWZkJaaWUxcllFaGlsclVR?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "Wed, 02 Dec 2026 10:10:12 GMT",
+      "local_url": "/article-c63472173d8a.html"
+    },
+    {
+      "category": "sports",
+      "title": "بطولة أمم إفريقيا لكرة اليد .. المنتخب المغربي يستهل المنافسة بمواجهة نظيره الأنغولي",
+      "description": "بطولة أمم إفريقيا لكرة اليد .. المنتخب المغربي يستهل المنافسة بمواجهة نظيره الأنغولي سبورت Le360",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WaGQzRnRvcF9ZaGhmNFY4dGd6cnFod1NFMGFBcVFGc21HZHJFSzNIaHZSQnBNaTVWRjQ4TnF2RmR3ZjNJbHVFZDM4VktKOVYzQm1nVjAzNDQ2QW4zZ1JZRTNuTUluRzQtNHJZYXRvSQ?oc=5",
+      "domain": "سبورت Le360",
+      "source_url": "https://ar.sport.le360.ma",
+      "date": "Wed, 02 Dec 2026 09:21:38 GMT",
+      "local_url": "/article-78d2184c8258.html"
+    },
+    {
+      "category": "sports",
+      "title": "خلافات داخل \"اليونسكو\" تعرقل مساعي الجزائر للسطو على الزليج المغربي",
+      "description": "خلافات داخل \"اليونسكو\" تعرقل مساعي الجزائر للسطو على الزليج المغربي Hespress",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNQnRVZjhXSWxJYm9zS3hCQlU5TEpuTzNMTG0tSU1QWTdIVlZ1a1hTSFVhdFIwS1Q3YUJ0YnROcEY5c1h2ci02SDZzR0prbEFXbmFINFhQV3FiNDF0ZHQ1cUlVR0d1bTBWYkhUd0hDTnJNMUJvRW5FQjF4aXhVYjlvZkZzRk5fd2h5OHNzaFBtNU51bk03d2VxQTlIZ1FLVkRVXzdMTFhCM3ZrdXZ2eWV4dld2Z2ptUEJFNVJBVzhpbTZEWWVJWmlBOXBYeUxjSzJhWThua2NfbUZKbWhkb21MZmpKd0ZyMFFhQ2tqWnVKaDNLeVpIQjJGeF9Jd2pOcDNQUHNacWtHUE80dEg4RlJta1NpYUFpM05xcmkyamZaMnI2enFqUlVyR1phNU5IRzdvMFZ3NlZfbDVxS1V2V2h2REhfSXNZX2VFMzN3a0ZR?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "Wed, 02 Dec 2026 09:05:23 GMT",
+      "local_url": "/article-8749ae1ad48e.html"
+    },
     {
       "category": "sports",
       "title": "جوائز الكاف 2026 اليوم.. موعد الحفل والتوقيت وقائمة المرشحين المغاربة",
@@ -20,35 +69,13 @@
     {
       "category": "general",
       "title": "نقاش هسبريس | صناعة الدفاع بالمغرب",
-      "description": "نقاش هسبريس | صناعة الدفاع بالمغرب Hespress - هسبريس جريدة إلكترونية مغربية",
+      "description": "نقاش هسبريس | صناعة الدفاع بالمغرب Hespress",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
       "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPZmNWLW1zLXRFajcwT3ZuR3g3OTVPTEdUXzdtMmdOQ2t6VVFCWElGck93WHh1MTljNVU3aWdqWU5mc0lpd05ZUGhRZmJDVmN4aGtWaTM1WkN1M3BGTlVIZGpTU1c2bEtXRnFrQmREdHBHS2lJZWx3VlVkQjJKSFl0bGRVMFFVNHVpeTlQbHA2cTZRTW9aTFFFNzVlQzg1azQxTm45X1VUWTlXc0lra2hNZFdVa3BMdGkxSEFkVnE1TUk0cENHVEY3T3NJaE9oTFBUaWFfN29Bak5KRklvVFJ5eG9sTzl0S1F4bmtlUUtRZFpzdG9oZTFheFBSMG41RnNaTWpVRWRRZmpiNjBNRjVfQW9FSDM1b1NadDZjQ2p0MUJvUFdwM3hWQWQyX05nWUFMMkp1Uw?oc=5",
-      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
+      "domain": "Hespress",
       "source_url": "https://www.hespress.com",
       "date": "Wed, 02 Dec 2026 04:04:17 GMT",
       "local_url": "/article-015737a63bdc.html"
-    },
-    {
-      "category": "business",
-      "title": "شائعات “نظام الطيبات” تستهدف سوق البيض و الدجاج",
-      "description": "شائعات “نظام الطيبات” تستهدف سوق البيض و الدجاج Tunisie Telegraph",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQSHBCV0FYcG1qMm9WZktFaVVLRnV0b0RrRUt0Q2tTSm1heVkzbTB5Z0RkT2Y2OVNPeTlQdU5hYVN5cWdWVmtRRlpGTkNrSHRUdThNM0hVUUt3U1RLb2lKZmVZaGNZVnFONzNrUlFFbHFXcEh1VHcwS2xzSzVyNnZSdmdzVkxiejFSOUlITTJaYkIzVU1yWkw1T2N0YXlPTjJWSTR4MUItVGFiOGN1WjBWQjBKam5yOE9GYkRCeG5RZVd5ejg4ZnpScmlTNVFXS2RYay04TFg0WGp1d3V3VlI5Q2dHM2djTmRTM2l2R3p6bEU0TjZuSTQ3c20tTHItSEpVQmpWRElYQmpMSkM5dUlIVjYyTXE5Zm14Y2dDWk9TWi1ubTZDUU9YeVRKTF8wR3hvbndCRzJ5c3hBV1ZQNGw0?oc=5",
-      "domain": "Tunisie Telegraph",
-      "source_url": "https://tunisie-telegraph.com",
-      "date": "Wed, 02 Dec 2026 03:04:30 GMT",
-      "local_url": "/article-de99bf084846.html"
-    },
-    {
-      "category": "international",
-      "title": "Alexandra 'Spicey' Landé تفوز بالجائزة الكبرى في الدورة الـ16 من PRIX DE LA DANSE DE Montréal",
-      "description": "Alexandra 'Spicey' Landé تفوز بالجائزة الكبرى في الدورة الـ16 من PRIX DE LA DANSE DE Montréal BroadwayWorld",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVHBTazVfN2FmNkp0aWNnLVlXZFNvMFVHSG9UeThDcEw3M0pRX2lZdG1wWXJJX09OTC1SNF91V1ctUXp3QWJXaGpzUy1JNzhpV2VpMC00RnZ1bnNYZEZyWkdTc0JMX293b2lMLVN4NWstY1pIcFg1SE1samRWU3RUMXhWdHBQNnN3bGd3TXVDWlBiem54Uk9qM0lTZ2FjTFI4cDB4bHlRQnZveHduQl9PWG52b0dYNmNCYWQ2MGQwTWZOWVU?oc=5",
-      "domain": "BroadwayWorld",
-      "source_url": "https://www.broadwayworld.com",
-      "date": "Wed, 02 Dec 2026 02:02:53 GMT",
-      "local_url": "/article-debe75fae249.html"
     },
     {
       "category": "sports",
@@ -64,46 +91,13 @@
     {
       "category": "policy",
       "title": "الصحراء وسبتة ومليلية .. \"ملفات خلافية\" تختبر الحكومة الإسبانية المقبلة",
-      "description": "الصحراء وسبتة ومليلية .. \"ملفات خلافية\" تختبر الحكومة الإسبانية المقبلة Hespress - هسبريس جريدة إلكترونية مغربية",
+      "description": "الصحراء وسبتة ومليلية .. \"ملفات خلافية\" تختبر الحكومة الإسبانية المقبلة Hespress",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
       "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQcEI4SlVoV25hNUk1ZkhMb1BXTkFXbkNUUzNMYUJHMXM2Q0FBaTVQLU1Gb2VaTDN5aURjYi1ybHV1a0hodmNTdjROc0hNTkwyMzRGdk5lT2Jjd1Vld3l4Zl9WdThjMlA2YlFEcS0xbHdHNXpKdlFwWGxSUjVDQnBCMGthU00yUEQyQUVOb1RCM21zbkwwcktMX3NENXh2WXhsTUpYSjU2S0szZUZDemxLbEJlLXY0bVh2TmlXVXd6aEMydzBGUFJMTFVxSWx0UkNpQ2lXMWtONDlFZDNyejV1LVU0WkJqZUNYXzFYT1dWQUxpYXhoMWxxbVpQSmRIcm01S1FiQzloSWZqZWI0OWFtRnNRVmFndTBUX0VWUkE2RFpSeU5pSEZ1WmV3dWRSNWFOalpNOTBTNzJSWi1TZldIZWdqb29ZVXdYM0ktOVNsR0Z2Tk1CeXc?oc=5",
-      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
+      "domain": "Hespress",
       "source_url": "https://www.hespress.com",
       "date": "Wed, 02 Dec 2026 00:05:38 GMT",
       "local_url": "/article-36f1a16b3cdd.html"
-    },
-    {
-      "category": "international",
-      "title": "بعد إحباط تهريب مخدرات عبر مروحية .. الدرك يوقف شخصين في طنجة",
-      "description": "بعد إحباط تهريب مخدرات عبر مروحية .. الدرك يوقف شخصين في طنجة Hespress",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOclBjMG8yQXJZQ0hYSUpHUW1zYkxIcU9XSUtIOVJIOUtHYUE2UFhSMU9kZ3BfNjUxRVlBbzBISGpLU1ItYlozQWFSRGZmSFNzYnNRMUswcWRjVWxjcUJLTDNSVElyWVZIZHdEWnhkam01bTlBalBEYktVcGZQTGdEODNDekZjcS01Sjc5dDAza2RNcnJqM3pjdWpLMXVTdjAzOHJSbWR6Q3hYSUV6SEVNUGxUWXhmN2NoSHZ4QkJGaDBrdzVVYWNINmc2bFlFY3dfTHZUdnZ6SFp5XzROQ1ZyMDRVWUNhdWNIakVOcFM3eTc3dUdtaktYNFFuUUhvYWtmNmEwWjVTaUxYYWphSnk5UUNFUlJVek5xS3J2X3ExaWtlZ2JQcllGMmZfbTNkWnBIcC1wQTRHS0JNcGJfQkZoTThXcjR6V2lCWEZ0X1lIUQ?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Tue, 01 Dec 2026 23:51:22 GMT",
-      "local_url": "/article-1cbb25fd6355.html"
-    },
-    {
-      "category": "policy",
-      "title": "المغرب وإسبانيا... هل تتغير علاقة الجارين؟",
-      "description": "المغرب وإسبانيا... هل تتغير علاقة الجارين؟ DW.com",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOUGpPNVY2RDltajZTME9ETFlHMHczTHdnT3VVRmdocHFyLXIxSGNscXRBYjJiUTJZcXV0QmZYZE1OdExnYTI1cThlNGxsUEsxaF9qOTYxYi1JZzl6M3lTQU5tV3dnZ2JwNHVJd2owdUxlc0txQVhHaWNZcXYteUJERldwUjVSRFNwYnFUMXhpcTZBMlp3VTlYSVdNQkpLUEhJRmRlMW42MkRLN21KTngyOElHaFB6d3ZsWm1IT3g1U240SjhXdWdBVHZwTmJZUlZyc3VYbFhIZ0JrbnVVcXYtMmxHdGc4SzdzVmpuUi1lWWJSamVJcVVPUkd3a0FNaUxWTVdIOXBZdWN2Vzd0ZmROcUJsbUNnNVdJd2oyUl9kQ2VqUmJVS2JEUHNTcWJlM2RnMnk3by1odkFIalN4R2NYTVgzQ1phZXBEelV1d3F0LVFvZkpncmtlWlRfeld1R2FOeDBQQjJWak9jYkU0cVNGb3M3MkJJVW9VQUgyTDZxVXMza1QtejROcHZtRkducF82dVNESnlhbF8xRUVRNDB3NnA4cC1mMS1BbFlqSzg4aE1KTGdsRFUxakJYNU1wT2NudGFGaFc1LTdCdw?oc=5",
-      "domain": "DW.com",
-      "source_url": "https://www.dw.com",
-      "date": "Tue, 01 Dec 2026 23:32:45 GMT",
-      "local_url": "/article-4e54f787bcc8.html"
-    },
-    {
-      "category": "international",
-      "title": "Scott Schwartz يتنحى عن منصب المدير الفني لـ Bay Street Theater",
-      "description": "Scott Schwartz يتنحى عن منصب المدير الفني لـ Bay Street Theater BroadwayWorld",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRE4tVnphN0VzVUpuRVQ1TUI0TENlT296SjdhRTF4LS1mcFdMZmM5cVQ3dnFUMzVVeWxXdWVFREpBLUNCTS1iNUlWOU1KMjdodHVaanJlM0lJSDY3aXVvNUtNamZYNTl0cUZVX3Q2NVRmSmZFcm9wcWVOSVZaYjVpZk9QcjdIcjF5VzhlTTJuNDJBWWRjVGpPajdCVkQ2WWdxQnNsUWtYUno2Tm5sWXUtWG41MjFDYWtROV91QmYxZw?oc=5",
-      "domain": "BroadwayWorld",
-      "source_url": "https://www.broadwayworld.com",
-      "date": "Tue, 01 Dec 2026 22:27:12 GMT",
-      "local_url": "/article-09276b902f86.html"
     },
     {
       "category": "policy",
@@ -139,18 +133,7 @@
       "local_url": "/article-8bf848dbd611.html"
     },
     {
-      "category": "policy",
-      "title": "نواكشوط.. منتدى إفريقي يبحث التحديات الهيكلية لقطاع البريد والتوزيع وآفاق تطويره",
-      "description": "نواكشوط.. منتدى إفريقي يبحث التحديات الهيكلية لقطاع البريد والتوزيع وآفاق تطويره | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMinAVBVV95cUxPQ2d6NFJ4QXFPVE91bnI3bS13QS1xODctWk1sM1ZDdVZhT1FUUGNxM2wybmVja1NJVG9wTEk5NjFyblNSRzQ3YnNkeUhBa1VzUXZYWFl4czdSckJIaE1ZTjZ0S0lXMEw2Q2s3eXFRMlFYcHdCdllCUG4tWUFKYzZEYVRIeGVpdjJjZlg1eGlRWDIyaG1yaFBVU1dhUjdBSkdGQnJTNTcyOVhiMHVRaExMaU5EclhuUnlJSWpYM1kzZnotekpzUUlrMEVpTVFydDBTVXktN00tYjdVSTRuNHhUd1F4UHhycWNJdHQyR29vUUtpdVYtMW5OWEkzUTAyQTRQNmFyOEpZb1ZyU1JVRTZmU0tSZVdSMy1vQXVES3lia2tybjFIUDMyZFdlRlV4QUs1VjRBMTVXSnJwZEZKYXdNZkVBT0JXLXRRenFjY1huQXJUaVdXZzRHaHM0U2dNMW9VbVF5UHNiZlNncEF1Rk1ycUsyZEN0ZkdFVjVZSlN2dU1ydFVrM01Oekt3eGpRUHBmMjQ4b0VlYVBFMnBZeEJ0WGtUclRoNHAyVVUxS2lyNjF3V3pmRWxHWU5xVldNeVg5WmlreDVOUnBRa1JMZkF6U3Q5Z0hQTHBsOTBrSk9sVVI0X0ttdlhHU2dXQU9oTmpnTXJRMjhKZ3NqdVpncTZvSHFvSVRKQnNqakp0RWtRdHVaYW9odGRMUl9uNVBsd0t3Tnk4d3g0dDdqYWtSQUZlbm9GRVNKNVJGOV9wUzlyOEFWbk9KMUJ1LVJTdDZkdlh4M0tTMUxIeUFrS3RLemFNQjRlaVRZdG9NdFhlUkdUTFZNMzlWN00yR0g2Z0ltSEdXYkJxQWtmQ00tNF9Xenc5NHZkZ0VCVGxZamtvVQ?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 01 Dec 2026 20:40:46 GMT",
-      "local_url": "/article-de3d1d48238d.html"
-    },
-    {
-      "category": "policy",
+      "category": "business",
       "title": "الضمان الاجتماعي.. السيد سفير يؤكد ضرورة التوفيق بين توسيع التغطية والحفاظ على التوازنات المالية",
       "description": "الضمان الاجتماعي.. السيد سفير يؤكد ضرورة التوفيق بين توسيع التغطية والحفاظ على التوازنات المالية | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
@@ -159,50 +142,6 @@
       "source_url": "https://mobile.mapnews.ma",
       "date": "Tue, 01 Dec 2026 20:36:35 GMT",
       "local_url": "/article-b57d41627e09.html"
-    },
-    {
-      "category": "policy",
-      "title": "فتح باب المشاركة في الدورة الحادية والعشرين لجائزة محمد السادس لفن الخط المغربي (وزارة)",
-      "description": "فتح باب المشاركة في الدورة الحادية والعشرين لجائزة محمد السادس لفن الخط المغربي (وزارة) | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxNVUtBaEpDaGVISW1DeWh6VUtPZkplNW5OcHN2a3RxWGk1SzIwdmNsV1k2RjlGeE5KRVQ5QVRldkJ5ZC1nYjlHdGNnZUJYeWMza1FVRDVUV24wYjVvZEtuVmV0X0QtUl80WC1ZR09RaDZpYmVrTTVqVk9ZZmdzTFlpTWVEMHRLR0ZCa3V0SW1NWEdEVmQ2ZjNTNmxxRWZNRzR5WFRWWEgxaTBhUFJoZ18tbjdKUWVJbHlmNGN1aFdPbkFMdTE4ZUR1WWdQWG1UTUZZdllONlRmbnNnMU9zY3k1dk53R1JjQXowOWdyMmV4b1JJSklyMk5CWGJwMGtKcy0tRXZOYTh2RGM1X2ZsTTZ1bHVqVXVSOFpPTVNoTm5tUFNRSjYzaTgwQy03VVhFQWdTVkViRFk5QzZTOEpDMkE3VjVkQ0NMel82c3hoWnBRQ280aTU4M3VGTGtUODc1eUNfN0RLRG1TNGxSMURHb0JJQjhCYV9tX2pRTXRJMnBDRHZISUJidGs0bVFycFBab01rVmRIWWRqNVZ1XzRTdVFSbDFQMk5MMEREYk51dmNna3l4N0kybU1JOXZzT2xXTk5SYmlMMVpVei1PVmJHQlRCQ3JaUFRWckdyeFRSRUNrSGpXeTQ3bjBPNE02YnU3RWk0X3d0Y2ZNU29lbHAtblVYS25qOXdZMHp1UUVBOEN6WlcwUU4zaGRVRURPNEpKRzkxbmVJcEplekhyUlZNZktBT2pSRUxqeDJ3bW5pWE9vOE1aWl9RLVowZGFVcUdVQ3FFemhMdGo4Zkl5V05ZOEdhaFRUWENHc2w2ZTc5b1BKMWhXUEVSQUctdG0zYUVyaFNnbG5Xd3hoczJ1YTV1VHdhVk1la1p0OVk?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 01 Dec 2026 20:32:49 GMT",
-      "local_url": "/article-9c0c1d954ba3.html"
-    },
-    {
-      "category": "policy",
-      "title": "سفير أمريكا: التحالف مع المغرب ديناميكي",
-      "description": "سفير أمريكا: التحالف مع المغرب ديناميكي Hespress - هسبريس جريدة إلكترونية مغربية",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQaUFMQ0tGU3dmYjl2NzJlNkVJWTNISXJTYlRLMG1KQkRwVjJ1TFFreXdkWERJX1lPM1dIUFRmQVpWR2hRak9EQk8xNlRXdUh1Q3JsVXNuSG5NckdIM3U1SkJEUFZPNlRTT19pbEdCRWM0dHFZa1F1aGVzQ3h2cnpSQmhlc0NubXBFSE93bHZFbDZydEtMS3I2TERFeEZvV1U4MlZNSExZR0FkNnZXY0JycFpuOTNjUGcxZjlBdjhtMEtmUk5GLUc3dk9CdURDbnJCb19WVE9hU1dJVXkybW1xMXYxbzlHVzZQaEYxUEY1dUwweThTcTlkbFd3RUMxcjFsZnViMkQ5Rzh5VHBVV0pQcFZIMnBlUl9DT3FDeHhlUnV1ZTRfS0tNYldhZUk4Nkk0U3FHQTYyekVVVEZ6enJnQnk4NG5sdw?oc=5",
-      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
-      "source_url": "https://www.hespress.com",
-      "date": "Tue, 01 Dec 2026 20:23:42 GMT",
-      "local_url": "/article-5c249ea8c427.html"
-    },
-    {
-      "category": "policy",
-      "title": "الداخلة.. خبراء يدعون إلى ترسيخ ثقافة الاستدامة في قطاعي السياحة والسمعي البصري",
-      "description": "الداخلة.. خبراء يدعون إلى ترسيخ ثقافة الاستدامة في قطاعي السياحة والسمعي البصري | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMilgVBVV95cUxQeFlFN2oybTYyeHQyVWpuQURGLVU4M3JZckdyNW1sc3pGVVcxR0F6WGQtNEg3a0xmNnh4clV3ZW9WbXNVVkMxbUhvQWMtNUY1QjlkaW9UR2Y0cm1NOXhYSFZTN2hubWp1NzBqbDJsRnNaYWpvM050TncxRzBSNVhNTV9zUzBzUFdaVmtNb0xaM3JjVUlINTEzakIwNExsN0syOENzRTR4NTZHcjFhM0h4ZEdSWnFhRTVobURXakpoUVl2bVV2UnBrT3JlZ29adTRzSWdBblFzZG12aDdLS3VVRGp2Mkh3T3dOUG9hRzFJUldDNUFNa0hqd1F2aTByVlpWd1gtRnhhZmtwVW1PSGpPR3dvMm1zUjNtZk5uTnBleTNTWnowY3lCb0Z3WGFHbFJOWmplYnBab2o0aGxmb3B4M0RFTHNkSjZKcVlCLWFzakFKRjhyWUdfb1NwU0stYTF6V2dqcWEzZ2FOZVJ6SjRZX3B0ZkJkdVU3UEx4dngwUklmSVZyTTFYVm9KYnM2dlVTZDlZSWp0bWRFTDZwT1htQ2JZU25YbWR6bWFrSkM0M01tZ2tKb25ibjZYUmd1RlBidTNNYWRHdmFBQXRnUmh4Wk9FYm9xQ1UzWVA0S3dibjVZT2RMLW1Hb09ueG9EdFdlS09nOEJFenZISV9DendrVkFPb2lubEtlZl92ckczTTFCNi1oRkt5T1huR3lDTHZhTlhfajdBVWtRd0R0OWhhUEVraEYzbG1fWDU0Yjl1Vk01aXFlOFRDRzZWZ1ZaLUVuT0FaNThnbVpVT1M1d2t2RXhXYmM3NkMtbVdOME5uRHVPUHN4QWNjcUl1ZHRGUjlLR3ZCNmhNVXNtaUx2QXgzTWFjSDh6QQ?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 01 Dec 2026 20:22:16 GMT",
-      "local_url": "/article-8585fbc1190e.html"
-    },
-    {
-      "category": "policy",
-      "title": "الحماية الاجتماعية الشاملة تقتضي إعادة التفكير في آليات تمويل الضمان الاجتماعي (السيد بجيجو)",
-      "description": "الحماية الاجتماعية الشاملة تقتضي إعادة التفكير في آليات تمويل الضمان الاجتماعي (السيد بجيجو) | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxPZTEtMlJRTFBJVkdtNUw0UDZwMUR4dFpaOXVwOTJoR2VHUEstWExTLVNES3I4S05WSDRVb1M0bnhucjBjS0xhNXc3blhSanpRU2JLcVNtRktQRXNmMjQ4OWJ4aHdXZmdNTGVqcXg1eS0wVUxJYnl3cXdQRUZHVmFpLTJ4emlrQmRUaHo5aUwyc3FfWTRNaXctbG1HM2ZTY2VBdTZxOWlja0g1ejNHUTl0czVCR0RzZlRiRm5EcmI5TkRRQ2tDbVBEck5lVGVQcTFKMm1rRUh4ZDZPQWxyeThYSURucU9GNm1KTWVMU1R1WkFXOWx5eG9Wb0xIZVRjVWh6dWRydllMeVM3a09EQlEtVWpZRWJrVGRJNGlLaDY5ZGNjUlBBODB6cS1pNVV1RjYxaHdDd2dhajZHU2Y1Q05ZamlrNEJSMVNCMk01cldVZVNncGlDT3VGTlQ0bWsya3BJd29CcDhfem5qRmlVUHhiamowS2MyQmRybjdYMDBWcWFheVVRODAzanFfOHV1VlVKUDlkRS1haTJzdkVLRXlWaWlVWEtCNW9kMTJ2dTRIZ0hTdHVEY2Uxc1ZxUVItZmJTN1pLeFRnZTNhb3lualF3TG4zRzFoT1JHNC1sMzNPZXJNRk1NeXlLVjRHMloxUzd5QXVFZ1Z3b1ROUnZtQjJVd181R2RGRjM2Vi1ReDBpOXZMWTdDbGZPdU42b3Z2SVlUbF9VVjdBSmlzUVhYYlQ1S1FMTlUxeTBkWThhcnJvOWRPYjV2RTM0RDZVdTBkRlZkMUhranVFZzlQaTBvSWZRS3VfX192SVlfZVZBYm9kMklfaW5HVlBrTERJUkFDODQ3WDZHbm54Z1NTOUI4VWpHaDM3c2hMWFpJVkhUQkNGUmpoR1FlLTVqeVI0ajdnampKUTlMYm9ITlJOeUs0cXU2YUd6SGxtQQ?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 01 Dec 2026 20:20:28 GMT",
-      "local_url": "/article-ca2d9beca6f9.html"
     },
     {
       "category": "policy",
@@ -227,28 +166,6 @@
       "local_url": "/article-8c4238116ed3.html"
     },
     {
-      "category": "international",
-      "title": "فيديو: شاهد فريق GALILEO يتدرّب على «He Gave Us Stars»",
-      "description": "فيديو: شاهد فريق GALILEO يتدرّب على «He Gave Us Stars» BroadwayWorld",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYk0tVVA0UTJCZVhLVmdHaDB3R25va090ajdLRDBBUU1mUFo1UEZTNDUtRHRlMTdmWVZKcWJzY0poR1JfTzA2WUNOdEJBMjZEYjRqOWVWMjNsSlU0aUFINThvRm1BNHhnbFRiN0hIalBScjZPa19Ccm5tWVhGWTNLOG12ZEMzbEJyb0c4UW5OTnNuRF94cXByeGtWaTFweE4wWnRDQWRLbVdCZWVMSEE?oc=5",
-      "domain": "BroadwayWorld",
-      "source_url": "https://www.broadwayworld.com",
-      "date": "Tue, 01 Dec 2026 19:55:14 GMT",
-      "local_url": "/article-fc9d3373e664.html"
-    },
-    {
-      "category": "international",
-      "title": "صور: افتتاح A Kidman Carol خارج برودواي في New World Stages",
-      "description": "صور: افتتاح A Kidman Carol خارج برودواي في New World Stages BroadwayWorld",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSFQ0SHJEZXktNloxM3h2cllZR1BSYUtWSUpMX25KRzRaczhhNTZ0Nk1FOXczZW01ZDlmRm1fX1VxMHYzYmtZN1h5eUJBQmw1eVk1X1NVUlh6LTZqTjlXcWFaU0ZvXzduTFpWM1JVYjFoeWk0LTJ2cjA2d0xGNHdVWFpZSXRib2ZxM2ZfSXhQbEhoaFBvSmlRb3ZXWGN1S3duQV9oOTJQZ01YSVZPU0l1MWJB?oc=5",
-      "domain": "BroadwayWorld",
-      "source_url": "https://www.broadwayworld.com",
-      "date": "Tue, 01 Dec 2026 18:46:57 GMT",
-      "local_url": "/article-33bb2ed73777.html"
-    },
-    {
       "category": "policy",
       "title": "المسرح الملكي بالرباط.. حفل استثنائي للنجم العالمي جيسون ديرولو يوم 4 دجنبر",
       "description": "المسرح الملكي بالرباط.. حفل استثنائي للنجم العالمي جيسون ديرولو يوم 4 دجنبر | MapNews",
@@ -261,47 +178,36 @@
     },
     {
       "category": "policy",
-      "title": "الدورة الـ38 للجوائز العالمية للأفلام السياحية بالداخلة.. مهنيون يناقشون الرهانات الجديدة للترويج السياحي المستدام",
-      "description": "الدورة الـ38 للجوائز العالمية للأفلام السياحية بالداخلة.. مهنيون يناقشون الرهانات الجديدة للترويج السياحي المستدام | MapNews",
+      "title": "تنفيذ نحو 80 في المائة من بنود الاتفاق المتعلق بالنظام الأساسي لموظفي التربية الوطنية (وزير)",
+      "description": "تنفيذ نحو 80 في المائة من بنود الاتفاق المتعلق بالنظام الأساسي لموظفي التربية الوطنية (وزير) | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxNUU9GNUVmR1ZaY1k5RElVY3V1WXNXNVUxcEVRUW9NblBUWFA0amhKMlkwdFFGVnJlLVlxWmlZbi1FQkF6Y3N4c1U2RHNDTzFWRmVTQXZidFdCVnlBM054cEdDMlJkdTVkcXRUY3pZUjIyYldnQ3dTUzA3TlAyN2h4eEw5S3VhQ08zcVhybm9XSVJyS01XVnhJd0ZGWDNvYnhuODhFek1uczFKNUdjWENYQ1NON1RTekZCbFJSMXU0enlXamZuZXg3c0VUdjhjWWpZSElGZVZJcko0ZlVrRXRlNWN2MC1Qdk1UaVltLWVMUGktUnFSalJLUkdHS010bmIzcGZzNlJEUzhVQTBTQm1fV1FjRzZYSk42bldkTHRyV0s4RmVzTHBoSmZIZHp0bFE4d21kOGJBN2N6X2JPOE40NXFOWndaM0lHbzkyaGRsZ2RrZ25MM0w5NTZzSXZtMXNvS0hMa1AyZzRqU1J0UjQ0TVRnT01mMlVTLVE5Zm41RFo4ODVVMkRHc2QzX2RqaVZXUkhrZUtYaEE0aFNRSW43TUQtZXhnYlNGMUZyc3hadnNTeXMyVGJ2WUxhb2dvdUsyWHlKaFRIT1U1OE9pUk5BQlRrdnc5UXhvelRzWFh5eVNDUXNHWTJsNDRzN25HR01hY3V4VUptMEhlamdSdXlYTEhiZFlTWkIwZjBMSUwyT2Uyc1V4UmhuaXJxckRSRzJkbUtPUHpjUXU4d3NWNmM5ZVBNeXlPX3FITUF5eXFuaml0OTNzSHJUYlViSnVrbUVESXZ5YWRxR0tRR3JhS0dDalNHclBOcFRUeVk1cGFWNWFvbFhTWmVhaUlFQUprcWdoSXNwSVRoVE1SOEQ4a2NZd1NMdnZBaVR0TnJLUEt4QThBU2otRkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxQeHk3NTYyZllJazVCamQ2OTcwdS1qYkVMZmdOV1hSZS1rVk91WTFkUTRmN182ZDRpVl9GcWxPSEtER2Yza2ZVQ3NHRGQtMG5rdEdlUFdwNDdkUmlOTHNFaUUzWXlXZHhLRnczME01S3MzLTE1V1puQmRoQ3FyaDdBV3JLYXRkU1lyeTlZNXBpeFhxNjVfS0Zpekotb1dfR3dHd2RTWm51Qkd2V1hxZlpoY3lvdHduaEo4QzExS2c4WmwwNWtOWnp1ZWk2T1dHa2dSYThmdEM5MjFLZW9idktaeWNKV2c2d3kxMmNlZ0FLQk1Lb3Q3Wmo1cE5SeGxvUmw5eFUtYnVuV21zeHBCX01MSFFST1JQOHE3VWlwUzFyaENQdXRBOGVRQTlQTzBTUFlwX2hvWGVYZXNGaGl0Rk1CODVkR2UyX0xCb2NzcjROTTZQQ0J5UnREdnFlM0xlS012czl6bERGbWdtcFlzckQwcEF0bGgxcEpRWS10VmtYQWtXRFdZSHN3UXFyUUdHZjhZSVVCbEFYblBOMk5MMDNqdU9fX045aWktUVI0SlZSSlkzZGhyTzQyMzBrVFk0cWExVUFVRUR6OUI0ZHRjRmRQeDVFcGZ3RHRJUDlxS1hfYk12b3M0b2V4VDZFUmdZVi1IOHVVcThUMm56Y3JrM25MM1ZZVllsa2xmM2RzdjRleFVsQlpUY3ZkTS1WeFo2cHVUTnlTZlZBY3pnTHY3YlBGeHVadWw4bkFPVGpZR1EtNWdaRU1NNG9rT1ZJSk5lTW9UQjlMcmRFU05VT0stWllZdmZlZ1pfcW1nQlFhVXZUQ0lwWkdQTlA0Y0k2VGw1YTNnQlE?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 01 Dec 2026 18:09:59 GMT",
-      "local_url": "/article-f2f7fbb43d8d.html"
+      "date": "Tue, 01 Dec 2026 18:15:36 GMT",
+      "local_url": "/article-d5cf76a4f5db.html"
     },
     {
       "category": "policy",
-      "title": "تيفلت .. دورة تكوينية إقليمية في مجال \"تصنيف السجناء\" بشراكة مع \"مكتب الشؤون الدولية لمكافحة المخدرات وإنفاذ القانون\"",
-      "description": "تيفلت .. دورة تكوينية إقليمية في مجال \"تصنيف السجناء\" بشراكة مع \"مكتب الشؤون الدولية لمكافحة المخدرات وإنفاذ القانون\" | MapNews",
+      "title": "استكمال تعميم مدن المهن والكفاءات على جهات المملكة في يناير المقبل (بنعبد الله)",
+      "description": "استكمال تعميم مدن المهن والكفاءات على جهات المملكة في يناير المقبل (بنعبد الله) | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxPVTlnTk5RYktrbHZKS3RKbERPQ1lVLUtBQ0VhS2U5ZE1HUDBCM2E4QTFzR3diUEdJNDI4T3RBR3dFZGNpNW1OSHNXWkFUbUZJclZibFAwVkQ2b2VjazNOTFB5cnVlUXpYSkN2dDNkMzBEMlJhbVBIUW55UHdRd3RMSWtzNFRUalpRX0dVNVQxb2FIZmNSdW9Ea000RlpzQXZYU01zTlZ5WHROYUloSmpBWldKWnV6NTNqcmM1TGhyZ3BOd1BCbVdCTHRQbmRUSDVPckRGejNtRWU1Z0JxMlJKZGYzT0FwQzhlUm5POFRSLUtVZDBGNDlXazNjQ05hT1BsMkZDTkxVUEotTWZmamZqeDZVMVZaMkNqcVZCd0pIdF9YNVV5dDl3dG5HbGs3ZXBFODM2MXdfNHQ1UElsSXZwallqc1FNRUFpaXhCNkxsRXJvZFVaOHJlRXJtUGctZ3FJdzFVd2N0eTN6MGxSTkZCV2IzWG4zRVdfaUxUMlNzTFE0U2NpcFI0WTctaVQ3cXRsOER5RlVrNjdDS0ttMDl6UFBjbXhMcGdQcFRzay1lZWxUQWRIVE5iR1BILTdSVzZheFBmUUQyT0g3aHRaQ2x5MHQ3RkNOVUx6SHpWU05ZZGdfUXRzSk9SbnFyQlVSVzJNdmw5UHE2X1RBVVlxYzlzOEZ5Zk9LZndYVlU2bHlKcF9PVXIycTBJTG9tbUVJZGtQQk1xUU9vaWdGZ3BtN19vemJYRVVTdTBhSklZOHFxelZuS1N1OVpQU0VrbGtqRHVhalIxU0ZlOWV1czdtUFF0U2VwVkJ2U3VrRThZblNhTkxVLTBaTzRwM2VmSGFQRXA0Qm9Kc2NFOTRHb0ZCLU5j?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxOTFZVaUt0Q1RsUG9HbElOdTgxdUxsdmU4RDA2YVZIckh6WUtZNlNtMENEcjByaEpfb0NIeGhMejhpYjZpSUJ0ZDNlOEpuTWRud1lPbTIwZlo4V19ISEZ4b1REcVM5TVFSenZFdGw5UnRtSzcyZUVyQVFRcWxrcENTQktKdjIxc2VQbUNhWHgzb3IxZndEWG1XU1c3MkY1OWlQdmlBVjFuUmxYUHZGSVl4ZkctcFBQaWxydm01UjA2eWp3bS05dDY5c2hNaGppZXhubFpSQXNienlrLVRDYjh4QUFFUEh4blZDaXY3Y0lRYXBwTUZoamROT0ZCYnhRLTVVU01OYlVXcHdjZlRaUXAzUEpOdHRLYkVobDdJcjJVT25LTTJ2b0U4ME5zNTZhSFdvRXBrVHBHNUl3eUcycFRVc25OMjYwSlNnRmNTamY4dk1RZHdxZG5sdHpFNC1HVGRCYk1EbU9PMnR6YUdiMFYxVG9LaTJxa183OXBIbzhGZkNLd3BGbzdHWlRnQWRHUy0xeVRMRzNpcTY5UEFUWmZ2OTRlUms5cVM0LVV4ekZtdjRHeHZlZjJNaG9hZTZwdnhDaUxCZGZxQWxKQW5RWmcxTnFfUy1wYk5qZ2lJS2FZdURaRGVwTGtvbmlIOEg3b19QREptYkYwUDJjbnl4M0l2akx4dUd0SGR1YVJFYjc1S2ZQUXRPUS1wSDY5R0dUcDFEN0FxeWZueHNPM0owQnFnNndmREVNZ0ptNEdnTDY5S1FhUmMxaHZ0djVTWVRPRks2X3ppRDQ3ZnFuWGlJOG1Rd1ZxYmJvVXNkN2NCSWhFY3RNQ3lJb09NX09WN2l1bVZuc09EdHhLa2EyNWg4bm1Z?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 01 Dec 2026 17:55:42 GMT",
-      "local_url": "/article-bbfeb36640bf.html"
+      "date": "Tue, 01 Dec 2026 18:00:23 GMT",
+      "local_url": "/article-f1cb20b7ca3f.html"
     },
     {
-      "category": "international",
-      "title": "DOLLY: A True Original Musical يطرح تذاكر بقيمة $45 عبر القرعة والبيع المباشر",
-      "description": "DOLLY: A True Original Musical يطرح تذاكر بقيمة $45 عبر القرعة والبيع المباشر BroadwayWorld",
+      "category": "policy",
+      "title": "نبذة عن خالد حاتيمي، وزير الفلاحة والصيد البحري والسيادة الغذائية | Page 2494 | MAP",
+      "description": "نبذة عن خالد حاتيمي، وزير الفلاحة والصيد البحري والسيادة الغذائية | Page 2494 | MAP | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcHl5SnZsRTB3MkJaRDBFX1lKYnBoVzB2dzVTajFQR1ZQYW1RLWJhZWhpSTZjSTBocmhzQ2FSU3FDVTNMdUtzR3IzMzVBcTR5S0RkVkFkMGRnTWVmZnczTzQtdkswemFHZWk5V1dGOVpUTTJjLW5HcFhwZU5ZMk0ta3VUaWZuVzB5T00xX2FCYnFGckNKZjVQRU9uWVFJWmNPLW1zT1R2b0kxRk1tV3hFaDgyWlhHcnhIMjc5MXZxXzg2N2Zi?oc=5",
-      "domain": "BroadwayWorld",
-      "source_url": "https://www.broadwayworld.com",
-      "date": "Tue, 01 Dec 2026 16:09:27 GMT",
-      "local_url": "/article-bcea71d20b6d.html"
-    },
-    {
-      "category": "technology",
-      "title": "أوبن إيه آي وأنثروبيك تدعوان إلى إبطاء سباق الذكاء الاصطناعي.. وتحذيرات من فقدان السيطرة على المستقبل",
-      "description": "أوبن إيه آي وأنثروبيك تدعوان إلى إبطاء سباق الذكاء الاصطناعي.. وتحذيرات من فقدان السيطرة على المستقبل Euronews.com",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTlCQmlGWVVEM09IdEdWazB0UWdjQmItNm1RYVlFY0x6MjFwUXRLSnZ4Qlk0MVhmN1U2dUIyRVlmZ3h1TGFPeDgwbHMwSHpyZUcyZFFMcWZ5TTFodHlzOEtjcVg0QzR1a1NoOUhqMjJSZEpBUFJvanJkNGhKNUJrb3FxaWR3QXhoMjl1dUFmN2lTVFZseUdiNDFfd1N0MXl4?oc=5",
-      "domain": "Euronews.com",
-      "source_url": "https://arabic.euronews.com",
-      "date": "Tue, 01 Dec 2026 16:06:55 GMT",
-      "local_url": "/article-74d5f10baa2b.html"
+      "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxQOUNrbHpTa29Hd3NjNHMzZGNKdWNtWHdVc2lnejlsVlRMc3VzdkR5TXdNZ0YxVEZhLVZ1VXl4MnRjLXIzRjJUaGVHdzlWV282TldwblFMMy1IOXUzalNPN0tuUG84ckcwMHM4bHN6bTdIaGlqWFk0V3BmTmFWQ0R4LWl2ZVZUQ19BRWxBaENGSlZtLUlIemh6VDVFWTljaGV6bGpwUk5SbGZXdFBybWJ6SE5aRWxjcjdGZllER0RTRkZRLXFKOEpJd2V3RVBYMDNPQmFxakI1M1BCZkZuVVNfSUlpWkhrUzN2TklSNXJCMXJPUC1CTzN6TURDUFFxQVlydDlJOGJMdTZaaVlhQ0p5TGFmZ0k5cHBsVk8tdmpxaHBIdC1YTU1iQnVSOUZmYWJ5THB0VjQ4dTFFdHExYzJzZmV3eUUtNUJnblo4R3NBNHZGRXpnQlZxb2lRRDhrcmcwM0lwT1Z4bElfRlFfWGt1dS03WWt2SE01QkVOeW4zZmRKWmdkeTZsZDJERl90WnhGYVJubzN5aW9LUnJBU1ZCd0VQR2JjYVpES0JqZUVrU1BXRDZGbDRUMkZ1UnZ1amhJZ1NOZV9Qc2lvdDRMVGF3TDRVWERiVkx5RlpKeFVoclk3YTl6bUNDaWJhVUFVdldQb1JKa1B3dkl2cy1yUnYwNFNoRE5tOWhsYjBOdzI0TGt0MDZrd3hRenZ5TXROMjJBdUFXREJfaEZWZFhtSi1wZ0J5MENkakM3c2dqbUVaOTFvbEtCRU9DR09ZM1NOcm9l?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Tue, 01 Dec 2026 17:39:19 GMT",
+      "local_url": "/article-4784576248b7.html"
     },
     {
       "category": "sports",
@@ -327,14 +233,14 @@
     },
     {
       "category": "policy",
-      "title": "الرباط.. دورة تكوينية متخصصة لفائدة الوكلاء العامين للملك في تقنيات تدبير العلاقات مع وسائل الإعلام والتدريب الإعلامي",
-      "description": "الرباط.. دورة تكوينية متخصصة لفائدة الوكلاء العامين للملك في تقنيات تدبير العلاقات مع وسائل الإعلام والتدريب الإعلامي | MapNews",
+      "title": "أكرا .. المغرب منخرط بفاعلية في تعزيز التصديق الشامل على اتفاقية الأمم المتحدة لمناهضة التعذيب (سفيرة)",
+      "description": "أكرا .. المغرب منخرط بفاعلية في تعزيز التصديق الشامل على اتفاقية الأمم المتحدة لمناهضة التعذيب (سفيرة) 2M.ma",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMivwVBVV95cUxQVmJpYjBSQ0tsekhvUTcxV21yZHg3ZWNJbkZBd1NwN0p1d2trQ3pMNkFnNjl6eTROMVE5NlktVzM3OU9NZTdyclNQamozRTRxb21EQXFmcXNFd0VETmZwenhFQ01acVlyQXpHbjViR2hEZnhNampUYmduWmxGdVNtb0YtYk0xemF1VmNIaktzN2RSalI5Y3FiZ0lqejdVbThmR191dnM1M3g5cjFPc09hUl9mNWlGeEE0eG9ENXNOV2xzYU9lMkwzNGVkcmVHcU1GQkl1VEItWTlOOEVuYVgyZTFjZU0tNkNkTVF5QW50ekpQV2Nlakp4bHFTYV9pV21CTUlDSVd2Q29QaWwtVV9VdGoyS21Jb0kzWk1VamhRcnZ5Z0xqLWRhc3A0cmVIak40UjRtdERKQ1NZRWc1U1VvOWQ1UnlRd3VvR0JHdUYxMHFScVB6T1V6dHZUc1FKb091Xy1wdTl3aktSelJ3akJPenNJNnZuUHRHTWxaeGxYY3ZJTjFZcUx5M3EwQndUbGQ3UGU3STFHWXVHSC1BWFFmTmQyVjNGM0laVEU1XzZRWGlTUmtYZkJDQ25ISVZWM25WcUU3Um5qUFV2cGEtanYzekFSdnZyVUZ0NUFQdXhjN01EdHo1bVVheWJodmRMa0RqekI2c1RDYXJNYTJwQS0wS2ZLc21MZVBSNG9kNGJmcUtVTWVkRnhIUHlkbVZNVW1LTnI4bkJqNWpFU1Jxd1I4WUN6T28yNi1uc3V3RjMtZ3NFR1BZRG40djN5X21PU19JRlAzNzRSMFlBQnloWGVFQi12Z241YlJRRU9QVjB4OFc1RlpUcVZpZEpUTmk5UmZKZ2psZGdJaFJaT29ZVmJtd3dieW9pQVdLMWVFSU55U1pnS2d1SUtha3V0T1VrQ2pmWW45el8xbW55UklvR2I4?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 01 Dec 2026 13:46:47 GMT",
-      "local_url": "/article-0a8850110529.html"
+      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxPME9iYWhuUFI4SE1nMldRQmlubkdBc0Q2WS1IUG1XSE5NOHFESjB2dzZsOTA3N2lyWnB3T1pzQ2dUVm5QOE1NcVBjZkw3a2Q1RHdvY0k1X0FIRFY0X2pkUXFITmh0Z3NWUHMtSlo5elVjVjJLei0tR29YSW5KMGlGWUNvVGloS0U1VkRJMWJYWXg2T2VlRGk5cURZdmhRdExXYkF0QzFuenR3RVRYQWpUMVJvVEZEODk4VnpXRVFvR19EaEN5VGJMeG9aclpfY1lEZGk2MkVPcmVpM045MENBc1NrYXJRUzY1LWlmZ09ndUp1V1YxOW9FaUV0ZUpqZWlOd2dtVi1JSElaQk5LSkQxN2xnLVU3UldPajZTNXF3a085QWFaQXZRc0piejF1YUpKSVo2enF5OVppdExQTVNlYndhSC0ycjVybmR5S0JOY0RRN05HM1pyMy00d3hQbHlVV0xXZjBTVkFCMlN4SElHWkNPTlBkbW9TSjhjSGl1SnowM2E4WFF6c2M0OWt2RmVER1hUV2EtcmVWWlpod2JEb1ZoU3ExNVFkVkJjRmg0VGZKN0ZzZ19hcUg1c08yRUtyc1V0ZFdYVUZ5dG4xN0xfOTJFUkVxT1NEU0lJSFdRZ1pzXy1weWpUeU5ZMVoyRk9vQ3c?oc=5",
+      "domain": "2M.ma",
+      "source_url": "https://2m.ma",
+      "date": "Tue, 01 Dec 2026 13:27:00 GMT",
+      "local_url": "/article-c6b2b23bba1c.html"
     },
     {
       "category": "policy",
@@ -368,6 +274,17 @@
       "source_url": "https://www.mapnews.ma",
       "date": "Tue, 01 Dec 2026 12:56:26 GMT",
       "local_url": "/article-25a7d8f49e27.html"
+    },
+    {
+      "category": "general",
+      "title": "اليونسكو تعترف بموروث مغربي إسباني",
+      "description": "اليونسكو تعترف بموروث مغربي إسباني Hespress",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNeE9mQXktSFh3cVBWOUx0ekJhN2R3Rms4bzRNWll2enFWT19JQmtFeGlTeTdBQk96ZF9MQmNvNUJmNm8xbktLNVY1STNrN3lranNOT2Z2VFhIeVhyU1piUEp5a2lxc0Nkbld2UGR2SFhYdmRnWVFFYktjUEtBSGxaUFVoazhOaG4ydXpHWkFlMW13V0MtOURVMkxtbEp4ZUlfbWdlb0pLTU53WUI0d1lCX0pOSHMxV0pJa1A5MzJ4M3dWODl0bE5mdDE3dlVMNDhVQ2hGZTVQQjJlSm9mMjM0R1FWVHRYVWp4VXVuOFBPU2JhdUN0QkFRWVZoZ3F5TTdMZTVmMEU2OWMyaU16WHU5UmZ0dHZiZW9SUVZiZzNsb2FYUGwtbURtdU45TGVUUkJNc0RjUUhDaGdSUVcxcHdYY0NMSkY?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "Tue, 01 Dec 2026 12:31:57 GMT",
+      "local_url": "/article-dd681f0cf28e.html"
     },
     {
       "category": "business",
@@ -405,10 +322,10 @@
     {
       "category": "policy",
       "title": "المصالح المشتركة تواجه الخطاب الانتخابي لليمين الإسباني تجاه المغرب",
-      "description": "المصالح المشتركة تواجه الخطاب الانتخابي لليمين الإسباني تجاه المغرب Hespress - هسبريس جريدة إلكترونية مغربية",
+      "description": "المصالح المشتركة تواجه الخطاب الانتخابي لليمين الإسباني تجاه المغرب Hespress",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
       "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPU0lERTZCLXNsOWZUd1o0a21WRy1ybmtNSVZTd1pwQmEycVY0R1pZei04MGZjeUpkMEU2TnRmUWFTZWN1Nl92WTlSYVZyYUVoMEJBY1I5SmEyWWJwZEI0ZFk1ZmJXTjd1YjZXeUgwOEtQVTRla3JlQS1VU2pWcVhBVmwyeW1XeE5aMG52d05OUWRxZkRiZjlzQXJTQ2JTUURkU2pIbHFEdXFaRnhmR0RUTFdOdTBJT3o0R19KWHkzZW9nUWNPcklCTDZsWVpiN082TnNBYXZ3M1JLZUxCYjQ3WHpsSGFxRl90M2oxWUU0eUZQVXN0UTRrWDRHOVJrd3pRSzVnV18zTjBndm1JWjN4TDlTSUltdnhPckR1VHpfYVdaa3JwTFozTmR1ZFVWR2xCTDFuLVdyX1lHRHQxTTdYclBXZ3RKZUlYcmU0Tzh0MVRZbTc4?oc=5",
-      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
+      "domain": "Hespress",
       "source_url": "https://www.hespress.com",
       "date": "Tue, 01 Dec 2026 11:03:40 GMT",
       "local_url": "/article-72668d027fde.html"
@@ -423,6 +340,17 @@
       "source_url": "https://www.hespress.com",
       "date": "Tue, 01 Dec 2026 10:02:08 GMT",
       "local_url": "/article-82073e31605d.html"
+    },
+    {
+      "category": "sports",
+      "title": "البطولة الوطنية الاحترافية \"إنوي\" (الدورة الثامنة).. النتائج",
+      "description": "البطولة الوطنية الاحترافية \"إنوي\" (الدورة الثامنة).. النتائج mapsport.ma",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMigANBVV95cUxPT2lxd0ZmREdqQnJya3F1aTR0LVYxbWVPT0UwVDcyUm0yM0RTa3RZRU5pNEZjWi1hMzZuTno2aEgxUW1vTFBlQnQzczhGbTVoX25ONEtxYzl6MUEwT3Jqd2tqbmFPenRNVU84M3ZLYlNmWUcyRFFnY05ULUlsMUhXZWtlMDNweDFxV1lWV1A2N0ZpY3c5bU1XRTNRMTAwdDVnWElNN1VtYTJjbXFsZHpBeV9QdnBSdDIxc0xBeWlXaThDY0kzSnllRnpfTmJXOXpiRWd4NV9WRU9jUUxtRFFQc0FRcXdXR25oeUkxTy15NjFtXzcyOWdwcWh0YkRFUTlLMkZ0UGNhbjJJWDUzTEhkbUNmcXA0WVNSVjBZYV9EX2VZWWJsMUpvYklpZHE4OUVqMHNaV1ByN05aeUc4Mm44Y3Z6ei1hdktrOFcwV0pzd1RKd0RLbDVza3oxM0RyWEkwakFONVFPU3VXczY2WDhaSWNrMUFTTElXRmhwVms4THg?oc=5",
+      "domain": "mapsport.ma",
+      "source_url": "https://mapsport.ma",
+      "date": "Tue, 01 Dec 2026 10:01:24 GMT",
+      "local_url": "/article-edc1c0316cf9.html"
     },
     {
       "category": "sports",
@@ -470,25 +398,14 @@
     },
     {
       "category": "policy",
-      "title": "الدار البيضاء.. العرض ما قبل الأول لفيلم \"جحيم العابرين\" المقتبس عن إحدى الروايات الأكثر مبيعا للكاتب أسامة المسلم",
-      "description": "الدار البيضاء.. العرض ما قبل الأول لفيلم \"جحيم العابرين\" المقتبس عن إحدى الروايات الأكثر مبيعا للكاتب أسامة المسلم | MapNews",
+      "title": "توقعات أحوال الطقس لليوم الثلاثاء",
+      "description": "توقعات أحوال الطقس لليوم الثلاثاء | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxNWkRqMW90Smc2WGhWLXBwZ3laOTFOeHNvTnowS1h0WUF4QXR1NFBVMUIzMS1kbXMzUXFmZDV2M0hlZm9SVXpncWR2UGtBNkpqVFZZWmhsNEFsd1gzOTNUZ2ZQUEhoYTlmcFlVYWRlZ2NhTEd1TDRhandQN1NDNmlmQ3labnF1ZUpoSXVwSVdDT2F5WGM3QWVmcVNHZThsZGhST2NvZVB0bmpqMFE2cnpHQmRhMHZlcFNYTklaZ1FwYWg3eHJQUFAxTTJ1bUlYTHdpZ2ZpY0kwcHNQQTZZLURhbXgxTFprZU8wMW9fRVotWVd2cTltMTYyUlNoZDJ6TGV2Z2tmb2plWE16Y01ZeU1rMkIyU0hZeWdFTmdGaWtSdUFzSzB6ZXp3VG44M3ZvSUhjeEVUakM2UmxiN3F1cF9qVU4tWjNSc21KRmowWHFTakdZanExVjlTbGFBT2d1T2pxU2RfR25MQ0JBUmxLQXVJbC1henYzYnVCUk9YQjVyUGh6UnlNUjJzMUJGeWlYWGJOZEtDazZmeDg4ZWJ1V0xvaFVJcy1za0lzMTB3UlMzbWktUTktVXhpWFZqUU82TUpQaXJrNkJNc3ZJUVdzUEg0QzNVZFdpN3pkNEtScGdsbDgzc1VUV2tOLUhIdHdQeFpKMU1rSUd3bm1xaDlObFZCYU1nTFVZZnFhQWk1eUxtVFN6N25acmVEZ2U5Q0hjSzRNejAzVS1QS3JnRjlRdTNBSjhSSDRTNDZyZGNUMDdUVTEwaGFxaFJxZ3NGb3hfODhmYU9rSjRyZVFRRzhkcnM2T3pta2pVUnlhcWZuWWt3dW1jSHZuTHpYTzM2enNzbzV2V2IwQUhlNHc5MklTQzM4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOeGZYVzZzU1FvdkllT3lxZTNkem5YbFVQTGpNZ09iUUxQUFJrdDd5dTlOUmlOeHppdnBBTWFyUTRWSEJEbkFVdUVEUk9vakdpUWdOdVR1a1VxTDEzeE5KZEh6QmlMTWNreVF0SnBCWC1yR3pLUDc2UjdWYjVhcW40ZmUxUFBTWFFRNF9LS3BQQ2xhbk1UX1BlclhkYzBMUWdraVJGNUxocHFUa3hJc25MZ1pvSEtfSks0MWRwOGtwbTRXekRWYlN0TkNzTElyNk5OaTVab21sbXJsel9BaWJnYUJKU1d1TEQ2NUF2Z0lvT2p6MjNPc1NCcTBTUlJ0bnpuVkFyWFhqT05hQmNYOEZCOUJhMDJxUWgtbzk1c2NWTy1wdWpuMkstbDhZUzB4TnY2WVFKYmlqR0pVcmgxelhuSXU2Zk40OWJlWnJDZ3VKRHlvbWlQSjNXdHdOMTZxTFZDQ2c1eEl2TzZkZjktQkdMOTJUbnFrRWlKbWxjeGlscEpfdkpFc2VOTkx6UQ?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 01 Dec 2026 09:10:44 GMT",
-      "local_url": "/article-e2a311bc26f4.html"
-    },
-    {
-      "category": "general",
-      "title": "توقعات طقس اليوم الثلاثاء بالمغرب",
-      "description": "توقعات طقس اليوم الثلاثاء بالمغرب Hespress - هسبريس جريدة إلكترونية مغربية",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQZlNYa0xxYkdGMGl3TEk3QlAtcE5UaVJzeVI4WWc3QXAwdGFEU1lMck13NF9oaXBjYUZWWnlrS2JQNnNzUkNZeXFyOU5PRTFVTXZ5MVM4VHhSVWlQUTAzZU1zVk5LNGduSkF5T0FkRFF6LUdCODR1X3F4UUstSUQ4WVZlRzhxQ3ZYeFRESTlIRUJ2RmRBaW9aVXAwR29fZTNyNjVBcFFjTzV5alpRUWxNUnRXaS16TTZHbFFhdlFsb09MVzVXSHBhNXhiMWRweVR5Nk8wcXBzRy1hYWtCazM2SEpVZlZnalBrZXRzaDR2aHhZUlczRTRpWmV5amkteGEyMzg4ZFIxM3RvMkNTNnNBNkdlTE03WDQtREt3UDNMM1RNRTNrV1NGa3o1TW1KSDRxejlXeS1EOFM5cS1QUHltSUFR?oc=5",
-      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
-      "source_url": "https://www.hespress.com",
-      "date": "Tue, 01 Dec 2026 07:12:59 GMT",
-      "local_url": "/article-a29c775b9b25.html"
+      "date": "Tue, 01 Dec 2026 08:07:06 GMT",
+      "local_url": "/article-4a3b851be1e5.html"
     },
     {
       "category": "sports",
@@ -500,6 +417,116 @@
       "source_url": "https://www.hespress.com",
       "date": "Tue, 01 Dec 2026 04:40:17 GMT",
       "local_url": "/article-c77f891b3dd6.html"
+    },
+    {
+      "category": "policy",
+      "title": "استهداف منطقة الريف بالغازات السامة.. جريمة تاريخية تطارد إسبانيا",
+      "description": "استهداف منطقة الريف بالغازات السامة.. جريمة تاريخية تطارد إسبانيا Hespress",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOTF9GU0NaMk9DNGhHNTBmYjg1aDFUMkxfZkxDNS1pU19HX1J2LTllanptSXVkdHFVVC1MVkpDMUd3YUJYWmFSWTdKOEwtRmwwM2l5Zm9OR0F3dmR3TVdwRVItX2Nsai1hV0RHZGc5NHZIRHZXRkJpZGx6dHQxU2h4UU43UHhFcEtsTzczcTBMOHlZejZNUHdWUmdzLTFTR29hbVlzSG1GcFkyWXJPWjI5dGZOc3RZSzN5ZWptel9wdEthaGgzS3dEQUxFWEZkbW5wQ1JGQWRoaVRGU1RQUUE2bllISVFfRUNQMnZfWkwtTXhnQ21uQ3Y4czRTSXVWSUx4LVJBZ1JFdnhOd25kTFJhRFI5Wnh3X0tqTmlmM2l4RzRROTluMWsyaERVbTY0RXVkTzFNeFVURmR3TmlzUy1CT1M2UVZtQmtKTkI2NzhtQjNndnJhWVE?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "Tue, 01 Dec 2026 04:03:04 GMT",
+      "local_url": "/article-2ab964d4bbd0.html"
+    },
+    {
+      "category": "sports",
+      "title": "مديرية التحكيم تعلن عن حكام الجولة 7 من البطولة",
+      "description": "مديرية التحكيم تعلن عن حكام الجولة 7 من البطولة Assabah",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBkU2J2VjdMMWQxS3A2NGthaGNuaVItdkZPWDRJMDhHNTk1c3dCOWtRamZUR0dhYmg1dXYtMm90WkttaVBu?oc=5",
+      "domain": "Assabah",
+      "source_url": "https://assabah.ma",
+      "date": "Tue, 01 Dec 2026 03:42:39 GMT",
+      "local_url": "/article-7ce368a652c5.html"
+    },
+    {
+      "category": "general",
+      "title": "تقرير يرصد تصدر المغرب وجهات استقرار المهاجرين الأوروبيين في إفريقيا",
+      "description": "تقرير يرصد تصدر المغرب وجهات استقرار المهاجرين الأوروبيين في إفريقيا Hespress",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxOQlc3bk9wS1dxcU84MWpWVlhTYmx3d3IzWkhpWEszSldaZENnbmMtS3d0RlkyNFBBV3NoRVZSWk4wX2JNMURuVVhUQ2FIVTZEV2FfdHc4UFhoWTNLQUNDMjhSVmdaQ0tEbjMwMy1QMzY2aUJLS0VUQ1hyZUxTX1V2a08xT3E4cVdxWjhReWZnbEkwWkJjcm02d3pwV05xSkg2Uk1sTlBwQWZsUEROb3o0bXZhNHdMYXRwazd4UFNIOVhvcmU2dXJiM0xINzNJQzJwcFBoMFlkVk5PNFNJcUdLanRsV3BJWnlicEhfaVZsUVJqSElCdlRjak1LSVJmb2tVb2pDdURMUU1wYkZ5blRNbmZXMmtscmVwaC1vcEs1LUJ6cVpmVl9iWFh3M25LMFpmbGg3WUVYWWRDcHBSVS1oNzJfVHhQRFQzdUZ5WEEzcE5wV01PTWhZ?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "Mon, 30 Nov 2026 23:32:46 GMT",
+      "local_url": "/article-477708dc68c5.html"
+    },
+    {
+      "category": "sports",
+      "title": "بوعدي ووزان مرشحان لجائزة أفضل لاعب إفريقي شاب",
+      "description": "بوعدي ووزان مرشحان لجائزة أفضل لاعب إفريقي شاب Assabah",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE95WGt2ZUY5ZEpsTHByTF9RQ004SnhRLXhDVXRqMll4UGYtQmNzWDY0YXQwWXg4RHRBdDJ2SEplc0xicGRT?oc=5",
+      "domain": "Assabah",
+      "source_url": "https://assabah.ma",
+      "date": "Mon, 30 Nov 2026 23:11:57 GMT",
+      "local_url": "/article-34c50f7b8dc8.html"
+    },
+    {
+      "category": "business",
+      "title": "السيد أعمارة يقدم مشروع ميزانية المجلس الاقتصادي والاجتماعي والبيئي برسم سنة 2027 بمجلس المستشارين",
+      "description": "السيد أعمارة يقدم مشروع ميزانية المجلس الاقتصادي والاجتماعي والبيئي برسم سنة 2027 بمجلس المستشارين | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxPOUU2ZUhNVF9zVUNmVWk1Vmh2cUVIa291dzk4Ymt2LXpTWnl1cHNnV3ZMbk04bWpnMTc1V284OFlDLWtDMzFrWTc5RkVnUHBORzJQWHVQQ0l5WmJad2VNajZ0QWlaSUJMYWg3TDhRTHBsN2h0UFA1SUpJeWxpbFJoc2ZSQV90NTZCbmxZb3V1cjlfaF9BM20xd1hxNDNNQkp1VW9VRkhDdW94WHMtMzhCTGw2ODMzMnhwaGFVVmNpdjdOMFZyTE1uR3pnWUNPYTR4Z0hlb0NxOU9ILUJYVk9rZ3dMNERScnlaZDZIZ18xZkQybE00OXpLUzJTQmJBb2ZFaU9RX1ZVcW5iQUdyeV9JOVRUTm5hM3pRRkpPWWllUWZuVjc1S3VBR2dNdEpFM0NhWlhQUVhIOXlxZmdEM01hSWx3Sk5XR2pwNzR0YXNzSFhydGVjV3h5NjBoNDJSc05MMkxjNXNWVjRRRHZZWGtyWE44WVdHTzlEOFlraVhQSVZtXzNhckJCeUs5cVNZaVVoRnRCS29KbjB1NGtoNFFsWWk3WlBObkZyUXB1OEhNV0VGcDlKS3RDblF4Ni1iZXF6T1ZLanl4M0NfeVBIckhUREZIUm5WRUlXN2pTNm0tS2p2ZmRLTC13cnppb0FrdjBCYnlscmNKQ3pFdXZabVBZQ0MxSU1vSXV1WXg4MWszLTBWdkFubW81cVRJTDFFN1BEOU9CUUJQcndNT3JnbGxHMHNYS2JfZnFrV2h1bk44NkJGVkh5a3VnN0NJVkR3QVZXWXRsS0JfUW5RVTVtU0twNzNPMHNla2FQRVBlSUxuUm01X0NFQUZEbEQ2N3ZCaXJGVlpVTkxvVzYtaUI2WTdiMGgyRDdpWjd4Mmw2RXdJVjdDSWM?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Mon, 30 Nov 2026 22:57:54 GMT",
+      "local_url": "/article-1b8461d99104.html"
+    },
+    {
+      "category": "policy",
+      "title": "من الإنتاج إلى الأمن الاستراتيجي .. تطور مرتقب في تدبير السياسة الغذائية",
+      "description": "من الإنتاج إلى الأمن الاستراتيجي .. تطور مرتقب في تدبير السياسة الغذائية Hespress",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNcUlBWEpwQWF4aWxENXJCMmFsS1Q5RW9SRHdGRjVTUEhSOWg4elFzcjlUMjJqU3NZZkZKZExzMGVmQ3QwOGlYRi1qRXNYWnpGbWprbHdLd1ViS19sdDdFb0w2MFRwUnd5c1pheUZtN29BM3dXdWJ5QVhpV0ZyVU1ZTG5PM0NuTWFpQk5TVFN1bWVBZHpVcUFiZE05TzA3Y1U1bzcxLVlidWd5Unh6RTFFbkxSX3I5S3RZRUVSeWF2eGJMWnZYcTRHTnlDVnZPNzNZUkp1cHN4dW1scDBsZmk5TkVTZWxDTUk5TDhqdWRTUEtNRkE1LUk2SFU3dTQ5eE11dE9CdjFGS1JrellEbDhhZjA1V3FsVG5ua3RKUlRETzAwS1NkNE42NjlqMFYzMTYtMmlpT1I2V1VpcktRTVJUaVVuWDNqNXRJMy1PVldYMmpDRUpDYVE?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "Mon, 30 Nov 2026 22:33:20 GMT",
+      "local_url": "/article-e2d710062df2.html"
+    },
+    {
+      "category": "policy",
+      "title": "منظمة المرأة العربية.. المغرب يشارك بالقاهرة في أشغال الدورة الـ24 للمجلس التنفيذي | Page 3 | MAP",
+      "description": "منظمة المرأة العربية.. المغرب يشارك بالقاهرة في أشغال الدورة الـ24 للمجلس التنفيذي | Page 3 | MAP | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxPVVMzbDFZOWo3OEdIWHg0Ml9rU0E1aTk0YlIxSERvNFZmN0RrWXhNTWRlLXdMZWFXZjU3WkgzX3ByVmhvVGJ5N3c1S0ttQjFpZVVCNVNFekZGV0RZLVhnczdYUXYyNHpOU2pkVExpT1JUdThCVS1pTVJqUDR0NGlfb3pQY3NDTFNPaW93aUxGVUEzMmtsTUJ5WTl6aVlTYWI5SnZNM2JleWdoWTFxQWhNSWpaM2FFT3ZnRWVjS3ZEZ1RVRFFtS2J1SmpTNGlRNHdweUVpQld1SU5vdk9FYzYzNkFwLVdTeHllbnFtdldoLWtHN1o5TTlBVWFlUkE2ZU1tb1NVSVpiTUl6ZTRvSl9QbngxUENZU1pmcEE3WXNoczl6UXJ2QnFnOGdId3NQN0JQRmhPVHRVVHAtb0FDTHhqelpSMEJfbEl6UDRDaTJLNG9QUHJOcXFqNEdFTzF0V195ZFJDYUlrd1ZxVVhESGxCR2tPb0VlbWVnYV9UaUVERnZNb3pUOURlRHQ1TTJGTmFJeWVvUC05cnV5S01kZlh4ZXQ4ZTZnWktCb0R2UGJzOFZudm5MRkFWTTB4LUhKdExpYXR5MFdNNFlNRGNBRWhJVElZTWg0V1hwOWZwSVpoVHlnWG5jVUxCM0hHalJyemZUdDNCaWl4YkNUTTY3Q3dOU0NpZnllLTFPemxZeEx5NjdYS0MxQVVrQ3Rna2tOSjFLUnBOYUJfdE1rY0JmZlY0bm9GZWZwSFMwUjVzVHl6MEFtTFJnckJtSVFvRWhCSjJSZG5BaUtYd1BRUWpMb2FLVVItVF9CaUhQMG9SUWxrZ1lwRG5HMllTTDM4NVBYMm1qWU9jZmQwOWxCNkRySDUxV2VydHNVanlzQUtFaVBzNHJ1QQ?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Mon, 30 Nov 2026 21:14:46 GMT",
+      "local_url": "/article-3c35221e2718.html"
+    },
+    {
+      "category": "policy",
+      "title": "منظمة المرأة العربية.. المغرب يشارك بالقاهرة في أشغال الدورة الـ24 للمجلس التنفيذي | Page 2 | MAP",
+      "description": "منظمة المرأة العربية.. المغرب يشارك بالقاهرة في أشغال الدورة الـ24 للمجلس التنفيذي | Page 2 | MAP | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxOOXhYMlU3ajlkMjh2TmRSTDBHNHRPZEdLLTdqb28zMDZjZEM3bU5SNS0ya09XVlRsRW5tZDdhdDZHS3RiVVhFWElDNjBJcVk1VGJVR0RNTXhBSklYZ3VpdFpMYjhlbmhuZVRzSHQ5RDB2RmNmMGpRdUFLRmV2RUYtdDFhWmdtTnFaVURRa0VJbXZ5N1ltVW1zT2ltUGNQQm5vZWZTc1FPdFVfeWdLZ01Rak9uY1BteVFTS0tEOC1uVGZsc3M4V2FSeXBPNU9EamZjYWU0ZXdQdHJfaW1qRG5JblhPMWYtcEhfOERHaV9XbmgyLVpxdWxwM01UYU5PeWhwemFVcklOZmh2VW1jUnZSTlRsTEhhXzZkN3lJcTlucENfZWdheFI5X01MTDJQVDJ1VXJOYWR4OGlfVjR1V2dScXoyV0RyZWpFb3hEbkFsZkNnT25GNlpEb0owMVNPRHVBRi1Yc1doQ29ZdjRzeU9iMTVqLTk5RDR6ajJMeVZSdnNlQlVHSE9HT1JSeFpJX09zQ3NwdkxjeVE0cENJWHBDNEpXSm05aS1iRVFGOWVlTDVzRi1SWW0tbWZyYVpZWjgzTHFRNkpsVE5uLU9ZSWF4OXpjVFpqMU4zM2hmNHQ5bWtXcldRcWJtdFhnVzh3Nlp2Ukpid1BkTzJibDB5UTBtUE9YYVk3RGhNVEoyU0ZhQVFPeW1PWjFscWRBcnhhTS01aTNQaHlnWDhHeEZYNVpnU1NHcE9GOE9fZGtRVzI1RlNndFBXSDFVdm83MlBQZ2hlTlZsbGh6b3J2Z0h5YkR3LVBXcHU0MFN5WkJGNEQtbW1QUGFiRU9tVDFqSkxneDFaUjczQnFxX3hPWFlhcFpKS0p2UkxYMmQ3UWRVQkNIa2ljQQ?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Mon, 30 Nov 2026 21:14:46 GMT",
+      "local_url": "/article-0c36b31c1788.html"
+    },
+    {
+      "category": "policy",
+      "title": "الوكالة المغربية للتعاون الدولي.. إطلاق أسبوع الترويج الاقتصادي لجمهورية مالي بالمغرب | Page 3 | MAP",
+      "description": "الوكالة المغربية للتعاون الدولي.. إطلاق أسبوع الترويج الاقتصادي لجمهورية مالي بالمغرب | Page 3 | MAP | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMipAVBVV95cUxOc3pRR1NZSG1pUHpUdS1kZ3VVV0xzMXAwYnJDeHRxZ3RfRDhkYmtXYmlyWndMQUx5Zmh3TFVncmxBWTlzdlU1MUg0RHRLZUJaaXhZNHN0OVBoS3h3U2cxYlJnR1JVekZEM2pUdTNld0Y5Rk5yYkZxX1laSVluZlB4cjMtbUdMTzNoOGhOS2xhalE3TTFSRGpreTJWOG1OM1YzendaZ3d2X1ZRcmJtUllCT3RPQUVqTTVGaW1pN2tsWFVKTVM0N05uczRIRVVPRHZsbUNKWmRMYzE4NUJ2andUYWRJa0dUM3JqaC16OGJqOFpkdVJEdnhZak5oSGJPMjVGOFNDYTAwaDJpMXNyVUhyMVZlUm9FaDhuZWJGampPZWVXLU92V0xiRmNFemtMNFB1TUZFSFowVW5aTmxfS3NrTGo4Qkx1bEFtN0o3TkZRX1NnZFZSRm9fWjBNRG1WSk5QYkJRMTVBdkJYU1E1QzNSeVE0elFnbDNlMEdJN0RNZlBiRFozbGRucWZ3eEV1eDE4SXR3MGpEdVB5STNNM3dDNmdPcVlpQUNwQkhWdWJ5M243SkVNSkRTWk1JcUtZdkJqQU5jYXVVY3dHX19kNUNpSTRHZ183eEltM3BGSHZkSzJUVHZpdUFKc1lDY2lsQzVKSDVKSkk2Q1hGWFRMRXExbnQ3T3RHOV9kcGtCU0Jtb0RvaGVLcG5pUDVJbjJYWXVDNW9XbzB2RkczM2R1c2NMZkFhNXh2LTNtM2hRSHZjY0VydlZtTEVFRTgzaW9qUFpJWWl0U3pGWVo1cEVISVFlb2p3M1dwYlhIZGh5blV4TGZ4UlJ4ck5EZDdnRmRFQjkzN0VoUy1PT2R3aUlKdmF0R1dSRGRLZkNFWFI4TnZKV2ZjSkxO?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Mon, 30 Nov 2026 21:04:19 GMT",
+      "local_url": "/article-cdf2d4f6f11b.html"
+    },
+    {
+      "category": "policy",
+      "title": "مراكش.. المتحف الوطني للنسيج والزرابي \"دار السي سعيد\" يفتح أبوابه من جديد بعد إعادة تأهيله",
+      "description": "مراكش.. المتحف الوطني للنسيج والزرابي \"دار السي سعيد\" يفتح أبوابه من جديد بعد إعادة تأهيله | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxQdFR3Zlk4QVNTLTBzUHlMN2dDcWhwWXBCTk1tek5na0JnbVJXZFdyc3FKT0s4MlVwNy0zdHFQMnA5UWlLMkN1YV9mZ1FPRFVJWUxRRi1HVDdydndvUFpuQTEtR3IweXdpSDlGYmJUNXpDRlpxUGE3OXRBT25CaWlkMTQybmFKSnZXLXU3MERQSVd5MTZWQzZqZkFpZnZXaVlsbUNKT1VuSmhtVklhdUgzTXpmaWZnQXNWZ0dvUHpaLXFiNGxBa0JCMmoycS1NYzNRWmxGSjdWQW5WbUlMSk43ZUk3bFZWMVNNY2N6Yy1RQVRIZFZ3bjh3M29vV0VSSnN2WkhxUjMzb1FWYm93YTNsZUJhem5PblVOY2p1RmtUU1k4WkJzUFVGc01SRFJEUGE4TERDc1NjMG9za0N3RVZzVXVCN1UyTDZuektPT1dnOG5lbjBpempkd0RWd3J5SE9vT3lsdW50Snowdy1JcDR5SUYwZWFoalFmc2xXdWFhendVbzN1a0gxcWRmTXowanVHWURyLVoyalNLOUo2RVdTRERQVThXcy1pckI0LS1Md2lpTUFiZERteFdEV2t0ZnlsUGM0TzEwbS1nbzRBVUZuWG5sejBSVDV3bDNnN3BORm5ONjZJWkxYNHg0UTIxMWU1QjU0OVdSN1dUWGtNSlE2NHhMT1VCQVRaTEJaeTJqS0c5VHFqNF8zcURTcVBab1BDc1lJSjFvREJGbXE2Y0o1US1LUFVoRVdrWUFjS015Mnl0UGQxcGVFaUtUTEpCTC10dm9qckI2RjhCcmd0R01fcmZ5a1kwd1hobnhqMm1jVU4xMWxvT3JlZktNWkhsRGxaT1ZwUkNiTG1iT2dpWHMxYlFDbklNVkpm?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Mon, 30 Nov 2026 20:46:46 GMT",
+      "local_url": "/article-7ac6fc7b68de.html"
     },
     {
       "category": "general",
@@ -524,15 +551,15 @@
       "local_url": "/article-d9457e87b768.html"
     },
     {
-      "category": "sports",
-      "title": "كأس العالم لأقل من 17 سنة (دور الـ 32).. المنتخب المغربي يتأهل إلى ثمن النهائي بفوزه على نظيره الشيلي (4-1)",
-      "description": "كأس العالم لأقل من 17 سنة (دور الـ 32).. المنتخب المغربي يتأهل إلى ثمن النهائي بفوزه على نظيره الشيلي (4-1) | MapNews",
+      "category": "technology",
+      "title": "المجلس الأعلى للسلطة القضائية يُؤطر الذكاء الاصطناعي في إصدار الأحكام",
+      "description": "المجلس الأعلى للسلطة القضائية يُؤطر الذكاء الاصطناعي في إصدار الأحكام Hespress",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxPUUtLTHhva0xZbUFnRkhwV3ppZVEzUUxvbmdGcFlXa1g3WVNBanVkSlBVaDNlLUtRR3ZWMnU0UWxQRWx0UUNZTHJ0RTF6LVRZaXQ2ZXZhejNwUDB6VFZOMUlZN2FfeTRBRlhMRmVnZy0wbnVaUUduTU0wOEFNYTJwbDRXaVd6bnNKd1FQYndOSXpYWUxKd0Q1TzlnVUN6SnlXWWVpc3hXTXp3anBNSWg5SzB3dV80VWJrZm1YS2Y4cXlZT1dUM0JaTmgzajZlOVViWmRMaVJYWmpIWGE3U00zRUllZDVxOTdYMEptd2Z0RTY5T3dJclE4N2NGcFAwaXpvSUhDeXgwT1o0QThpeEtHMThOYl80SjA4UTZSTkNyM3I5eWJlVUMxLXlldnVERjUydlFxbHhVaTRFV3pmVlYxODJNdDFJb3hIXy1CWG45YmJFTVFINGhnMWt6Yk05azd4ejdvZHZhYXdMdzVrTE8yVHFLRTgyWnBHX0dsRUZGM3FfTVRjMFpvX3RDV1ZqT3BIb2xRbTZMZDVpNUNISVRWU3QydzVodDJpTHFaM24ta0drUFJOeXp5OTJhSHQ4emZieHIxbzV0RlViVnE2cHZoYWZ3NDdyZXhTM0NwUU5oOW5SNkdoRVhPRUFLZk9rbnoxbnY4bjkxMFZ6MkFGZE1MblBTRm12QU1nWElBOU52VnBJOUZlQUNYcElxVkMwNnFGU0RDSWNDcGc4U3VVQXE1VlRGTDJGb20yQzFjY1JlQ05NWEI3dnZ2U0tTVHVzYnhiTVRqUmN4RGQwWnJVQjdLYzZOdG1KUTRvRTk5ajRTeVlhQ1pvLXBjZg?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Mon, 30 Nov 2026 17:50:56 GMT",
-      "local_url": "/article-68f5752ccff2.html"
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPZnZaVTQ0clRzX09KMkMxOEdPeEVOOEttUEtmZ2U0LWhTVlJmOExlOUNtRkFyWXctZmMyMk1tbWpMalRYVGxtejZvaXV3NldNLVdDcmYyNFBLQWZVZnVJUzFaOHdqdjY2VXFLdWZQb3Y0M3RacTZzTjI4NDhfUW81QkVvYkpNa09PQTR0RV9oMTh2SV9sb1U0dTVlbDJ1UUJERy1sNjg4a1poVDNLSHlOc3Q1aXFRUU95MDlMNm1VTU9CXzh2dFM5dWltdDRlUEwtMFFhWFBQWkRiRTVBODloYTV2WUxMY3pVQlVpYnpEcVJWbC1ORXhnb1JzS0puQ21idEF2cnl2dk1SVzBNOFBaS3hMNWM0YXpOSnZLdDN3TnlHSjU2U0JVZmlLdlJvWDU1TkxydE9saU9YU1BXdUVnbGlFbVhIME1INnoyNGxxZEM0VVZORmc?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "Mon, 30 Nov 2026 17:26:44 GMT",
+      "local_url": "/article-417f95454e03.html"
     },
     {
       "category": "technology",
@@ -548,10 +575,10 @@
     {
       "category": "general",
       "title": "انخفاض جديد للمحروقات بالمغرب.. الغازوال يتراجع بدرهم والبنزين بـ50 سنتيماً",
-      "description": "انخفاض جديد للمحروقات بالمغرب.. الغازوال يتراجع بدرهم والبنزين بـ50 سنتيماً Hespress - هسبريس جريدة إلكترونية مغربية",
+      "description": "انخفاض جديد للمحروقات بالمغرب.. الغازوال يتراجع بدرهم والبنزين بـ50 سنتيماً Hespress",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
       "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQbzFkWHpqZTdMVTNlWkxENGcxVWdWSm92VVhGSldNODdkbmdQaU9qMTdnSzVERHMtcjR4Yk1oaGp4NjVPVXZhR0ZtWERDVm9sMURZak43Qmc2cjVtbGpSSkpCRmtTOGVhSk5jQ0V2YU1Cemw1dGhBdFpoTTFzYjFuVkxOam5OaFRZSTBqMmxvbGtLLTA4dnZva0VCTmNWdFVSNlRMRlk5SUdDWDRFaTVzRmZKZnRhSWh6ZEs4V1dscHhRRkpma3dqamMxODJzSWZGVGo0dk9PcG1WQjlHSEt6MHpuS0RQZEZ3RVNUYU05VHZZcmlBei1mbHBiR3JFck1IajdiLTB5VEpoa1dva2JxY2FiYVpGYVpVVEYwVFlmY1Q4YWZqeFdrODR3em9VOHRuLU80VVJPUm5meUhMemlrOU1BTTQ1dEFncHliZ2VfdWZKUDdu?oc=5",
-      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
+      "domain": "Hespress",
       "source_url": "https://www.hespress.com",
       "date": "Mon, 30 Nov 2026 16:20:51 GMT",
       "local_url": "/article-23479b320a0b.html"
@@ -566,28 +593,6 @@
       "source_url": "https://ar.sport.le360.ma",
       "date": "Mon, 30 Nov 2026 15:03:56 GMT",
       "local_url": "/article-8b82b9fb5ab4.html"
-    },
-    {
-      "category": "business",
-      "title": "إسبانيا: فوز اليمين في الانتخابات.. ما مصير أزمة السكن؟ - الاقتصاد اليوم",
-      "description": "إسبانيا: فوز اليمين في الانتخابات.. ما مصير أزمة السكن؟ - الاقتصاد اليوم France 24",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxOUkdBT1VyNEdVWWVLOU5hYVR0cm1GaFRURW11WTJHZ0hIYzlNUzFNTHdOMVBrM3BkaGdqbExrNHB0QzhfWmM1TkoyUjhvRmRJcDBFUDlxdXEtT1p3MFpZU1hidGRocWVkeXZESlYwTFhNcGtIVUJCamtyMkJFUWlJNUdpSlo5b1NmRW9Ebmhna01LRkF5VTcydThrbDg5LUFST1B6Vnd5cmU0dEcxN2Qxa3J4S0FvZWZoeW9GRFB1RzY4M3ZJSTZ5OUI3LVRtaWFZWTdERFkxM2lsLVdLQ0IyVWNkZ3M2U3p0Mzl4QXlvdjJEQ1NtckVVOE56bFBDel9rMDBmbjlFM0lZOHdRVjRUeHJBWnB6Tk9SaGdYaW9NMjI3cGRlQzlDZE81Um15MlUtN2lfUWFUcHNJQW51ZjNPUDNOWFJJWVJEenNNQ01hR1hKQnBLa0xmOVplTUdrcXFVbGdmNy1BYmVyR0JkSHhFdDh5WWhNUGtpMFdzV09ZT1RJeUtHdmd1R3FvajFjM3pVaFQwdzV5MGZWbDhWRGpmc3lvSGF6X3NtU21rRjhSUDExRjhCTDZUMUJmT2YzZ0ZmZFUzYTljbmJ6WDE2YkowWXpYSlFPSEl2cE44UTRad2lNWXNDbC1wNnhPZ3FUZDl4a2ZpMk5vM2pIamtHcHZvOWNpVV9FTFFEUTVpV0JNOWVQdGNGSmJkMHdDbWdmNGRFRERoNEFERjlCVVlwTHdkcU4tbmJ3akhZM0NQMTN3RlBUVVN2?oc=5",
-      "domain": "France 24",
-      "source_url": "https://www.france24.com",
-      "date": "Mon, 30 Nov 2026 10:46:20 GMT",
-      "local_url": "/article-bce8cbb13dd3.html"
-    },
-    {
-      "category": "sports",
-      "title": "البطولة الوطنية الاحترافية \"إنوي\" (الدورة الثامنة).. النتائج وبرنامج باقي المباريات",
-      "description": "البطولة الوطنية الاحترافية \"إنوي\" (الدورة الثامنة).. النتائج وبرنامج باقي المباريات MAP SPORT",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxNWmdpbjJ0YXNPTFNtaFN6aW5wcUNMVEw4VTdyRTBNWlhSVnlDc2NaMldkRGVSVzZQQnZoYUxYUl9UUGFhT2dQOGU2RjQ3Tm53eGRIaUtlc0NxaHRFV3phNjBxajYyNm9IbmFHWnA0UGJIMVJidkxSRVBkTE5GVF9jaXN1QWdCb0F4RWlpdjI2YlVvQnh1anNiWmQwVmw2dE0zbmhrYm5UTXE2WXRoNWtGMlA0Z3d3XzdSZ0x0dEtXNkxacHdnYTZSSkotal9FMzJmb3A3OUNMX19EcDB1NEtpT29mZ2xGaEdFYnRRcGFQSnRNYUxXMkxVaVpzeUVaamxGT2xZVHgtT2REcERfUHhyenBJY2wxcldPQjlFZVRuMk9HRVM5UjNaNjkyTkVGZHhlcTFULVhrc0JSbkZGTWlndkdmOVZDc2NmS3FPZW1VMENSWE9KT0dlbUNUUHR5WGxQc0YxODNxZjR2ckpZNUowbjcyQ0ptbTlINHZ4Q2loVl8yU1ZtOGVNajhXcGd1RTdZVmdycHRQNDg?oc=5",
-      "domain": "MAP SPORT",
-      "source_url": "https://mapsport.ma",
-      "date": "Mon, 30 Nov 2026 10:46:10 GMT",
-      "local_url": "/article-1f2912c5a5fe.html"
     },
     {
       "category": "business",
