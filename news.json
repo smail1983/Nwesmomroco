@@ -1,6 +1,55 @@
 {
-  "updated_at": "2026-12-02T02:13:53.016228+00:00",
+  "updated_at": "2026-12-02T08:57:49.798908+00:00",
   "articles": [
+    {
+      "category": "sports",
+      "title": "جوائز الكاف 2026 اليوم.. موعد الحفل والتوقيت وقائمة المرشحين المغاربة",
+      "description": "يقام حفل جوائز الكاف 2026 اليوم الأربعاء 2 دجنبر في لاغوس عند الساعة 18:00 بتوقيت المغرب. تعرف على أبرز المرشحين المغاربة في الفئات الفردية والجماعية.",
+      "image": "caf-awards-morocco-2026.svg",
+      "url": "https://www.cafonline.com/news/caf-awards-2026-all-you-need-to-know/",
+      "local_url": "/article-caf-awards-morocco-december-2-2026.html",
+      "domain": "الاتحاد الإفريقي لكرة القدم / The Guardian Nigeria / Egyptian Gazette / NewsMorocco",
+      "source_url": "https://www.cafonline.com/news/caf-awards-2026-all-you-need-to-know/",
+      "source_urls": [
+        "https://www.cafonline.com/news/caf-awards-2026-all-you-need-to-know/",
+        "https://guardian.ng/sport/2026-caf-awards-who-wins-the-crown/",
+        "https://egyptian-gazette.com/sports/caf-awards-2026-what-you-need-to-know/"
+      ],
+      "date": "Wed, 02 Dec 2026 08:55:00 GMT"
+    },
+    {
+      "category": "general",
+      "title": "نقاش هسبريس | صناعة الدفاع بالمغرب",
+      "description": "نقاش هسبريس | صناعة الدفاع بالمغرب Hespress - هسبريس جريدة إلكترونية مغربية",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPZmNWLW1zLXRFajcwT3ZuR3g3OTVPTEdUXzdtMmdOQ2t6VVFCWElGck93WHh1MTljNVU3aWdqWU5mc0lpd05ZUGhRZmJDVmN4aGtWaTM1WkN1M3BGTlVIZGpTU1c2bEtXRnFrQmREdHBHS2lJZWx3VlVkQjJKSFl0bGRVMFFVNHVpeTlQbHA2cTZRTW9aTFFFNzVlQzg1azQxTm45X1VUWTlXc0lra2hNZFdVa3BMdGkxSEFkVnE1TUk0cENHVEY3T3NJaE9oTFBUaWFfN29Bak5KRklvVFJ5eG9sTzl0S1F4bmtlUUtRZFpzdG9oZTFheFBSMG41RnNaTWpVRWRRZmpiNjBNRjVfQW9FSDM1b1NadDZjQ2p0MUJvUFdwM3hWQWQyX05nWUFMMkp1Uw?oc=5",
+      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
+      "source_url": "https://www.hespress.com",
+      "date": "Wed, 02 Dec 2026 04:04:17 GMT",
+      "local_url": "/article-015737a63bdc.html"
+    },
+    {
+      "category": "business",
+      "title": "شائعات “نظام الطيبات” تستهدف سوق البيض و الدجاج",
+      "description": "شائعات “نظام الطيبات” تستهدف سوق البيض و الدجاج Tunisie Telegraph",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQSHBCV0FYcG1qMm9WZktFaVVLRnV0b0RrRUt0Q2tTSm1heVkzbTB5Z0RkT2Y2OVNPeTlQdU5hYVN5cWdWVmtRRlpGTkNrSHRUdThNM0hVUUt3U1RLb2lKZmVZaGNZVnFONzNrUlFFbHFXcEh1VHcwS2xzSzVyNnZSdmdzVkxiejFSOUlITTJaYkIzVU1yWkw1T2N0YXlPTjJWSTR4MUItVGFiOGN1WjBWQjBKam5yOE9GYkRCeG5RZVd5ejg4ZnpScmlTNVFXS2RYay04TFg0WGp1d3V3VlI5Q2dHM2djTmRTM2l2R3p6bEU0TjZuSTQ3c20tTHItSEpVQmpWRElYQmpMSkM5dUlIVjYyTXE5Zm14Y2dDWk9TWi1ubTZDUU9YeVRKTF8wR3hvbndCRzJ5c3hBV1ZQNGw0?oc=5",
+      "domain": "Tunisie Telegraph",
+      "source_url": "https://tunisie-telegraph.com",
+      "date": "Wed, 02 Dec 2026 03:04:30 GMT",
+      "local_url": "/article-de99bf084846.html"
+    },
+    {
+      "category": "international",
+      "title": "Alexandra 'Spicey' Landé تفوز بالجائزة الكبرى في الدورة الـ16 من PRIX DE LA DANSE DE Montréal",
+      "description": "Alexandra 'Spicey' Landé تفوز بالجائزة الكبرى في الدورة الـ16 من PRIX DE LA DANSE DE Montréal BroadwayWorld",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVHBTazVfN2FmNkp0aWNnLVlXZFNvMFVHSG9UeThDcEw3M0pRX2lZdG1wWXJJX09OTC1SNF91V1ctUXp3QWJXaGpzUy1JNzhpV2VpMC00RnZ1bnNYZEZyWkdTc0JMX293b2lMLVN4NWstY1pIcFg1SE1samRWU3RUMXhWdHBQNnN3bGd3TXVDWlBiem54Uk9qM0lTZ2FjTFI4cDB4bHlRQnZveHduQl9PWG52b0dYNmNCYWQ2MGQwTWZOWVU?oc=5",
+      "domain": "BroadwayWorld",
+      "source_url": "https://www.broadwayworld.com",
+      "date": "Wed, 02 Dec 2026 02:02:53 GMT",
+      "local_url": "/article-debe75fae249.html"
+    },
     {
       "category": "sports",
       "title": "تعثر جديد لنصر الدين نابي مع الوداد قبل مواجهة الجيش الملكي",
@@ -24,6 +73,39 @@
       "local_url": "/article-36f1a16b3cdd.html"
     },
     {
+      "category": "international",
+      "title": "بعد إحباط تهريب مخدرات عبر مروحية .. الدرك يوقف شخصين في طنجة",
+      "description": "بعد إحباط تهريب مخدرات عبر مروحية .. الدرك يوقف شخصين في طنجة Hespress",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOclBjMG8yQXJZQ0hYSUpHUW1zYkxIcU9XSUtIOVJIOUtHYUE2UFhSMU9kZ3BfNjUxRVlBbzBISGpLU1ItYlozQWFSRGZmSFNzYnNRMUswcWRjVWxjcUJLTDNSVElyWVZIZHdEWnhkam01bTlBalBEYktVcGZQTGdEODNDekZjcS01Sjc5dDAza2RNcnJqM3pjdWpLMXVTdjAzOHJSbWR6Q3hYSUV6SEVNUGxUWXhmN2NoSHZ4QkJGaDBrdzVVYWNINmc2bFlFY3dfTHZUdnZ6SFp5XzROQ1ZyMDRVWUNhdWNIakVOcFM3eTc3dUdtaktYNFFuUUhvYWtmNmEwWjVTaUxYYWphSnk5UUNFUlJVek5xS3J2X3ExaWtlZ2JQcllGMmZfbTNkWnBIcC1wQTRHS0JNcGJfQkZoTThXcjR6V2lCWEZ0X1lIUQ?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "Tue, 01 Dec 2026 23:51:22 GMT",
+      "local_url": "/article-1cbb25fd6355.html"
+    },
+    {
+      "category": "policy",
+      "title": "المغرب وإسبانيا... هل تتغير علاقة الجارين؟",
+      "description": "المغرب وإسبانيا... هل تتغير علاقة الجارين؟ DW.com",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOUGpPNVY2RDltajZTME9ETFlHMHczTHdnT3VVRmdocHFyLXIxSGNscXRBYjJiUTJZcXV0QmZYZE1OdExnYTI1cThlNGxsUEsxaF9qOTYxYi1JZzl6M3lTQU5tV3dnZ2JwNHVJd2owdUxlc0txQVhHaWNZcXYteUJERldwUjVSRFNwYnFUMXhpcTZBMlp3VTlYSVdNQkpLUEhJRmRlMW42MkRLN21KTngyOElHaFB6d3ZsWm1IT3g1U240SjhXdWdBVHZwTmJZUlZyc3VYbFhIZ0JrbnVVcXYtMmxHdGc4SzdzVmpuUi1lWWJSamVJcVVPUkd3a0FNaUxWTVdIOXBZdWN2Vzd0ZmROcUJsbUNnNVdJd2oyUl9kQ2VqUmJVS2JEUHNTcWJlM2RnMnk3by1odkFIalN4R2NYTVgzQ1phZXBEelV1d3F0LVFvZkpncmtlWlRfeld1R2FOeDBQQjJWak9jYkU0cVNGb3M3MkJJVW9VQUgyTDZxVXMza1QtejROcHZtRkducF82dVNESnlhbF8xRUVRNDB3NnA4cC1mMS1BbFlqSzg4aE1KTGdsRFUxakJYNU1wT2NudGFGaFc1LTdCdw?oc=5",
+      "domain": "DW.com",
+      "source_url": "https://www.dw.com",
+      "date": "Tue, 01 Dec 2026 23:32:45 GMT",
+      "local_url": "/article-4e54f787bcc8.html"
+    },
+    {
+      "category": "international",
+      "title": "Scott Schwartz يتنحى عن منصب المدير الفني لـ Bay Street Theater",
+      "description": "Scott Schwartz يتنحى عن منصب المدير الفني لـ Bay Street Theater BroadwayWorld",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRE4tVnphN0VzVUpuRVQ1TUI0TENlT296SjdhRTF4LS1mcFdMZmM5cVQ3dnFUMzVVeWxXdWVFREpBLUNCTS1iNUlWOU1KMjdodHVaanJlM0lJSDY3aXVvNUtNamZYNTl0cUZVX3Q2NVRmSmZFcm9wcWVOSVZaYjVpZk9QcjdIcjF5VzhlTTJuNDJBWWRjVGpPajdCVkQ2WWdxQnNsUWtYUno2Tm5sWXUtWG41MjFDYWtROV91QmYxZw?oc=5",
+      "domain": "BroadwayWorld",
+      "source_url": "https://www.broadwayworld.com",
+      "date": "Tue, 01 Dec 2026 22:27:12 GMT",
+      "local_url": "/article-09276b902f86.html"
+    },
+    {
       "category": "policy",
       "title": "التعاون اللامركزي الفرنسي-المغربي نحو دينامية جديدة للشراكة",
       "description": "التعاون اللامركزي الفرنسي-المغربي نحو دينامية جديدة للشراكة | MapNews",
@@ -35,12 +117,23 @@
       "local_url": "/article-f450be23717e.html"
     },
     {
+      "category": "technology",
+      "title": "نيويورك تايمز: العلم لا يزال قادراً على إنقاذ البشرية",
+      "description": "نيويورك تايمز: العلم لا يزال قادراً على إنقاذ البشرية Elaph",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wRkFCdWtobnZGak5mQTZUY2V6YlR4Rm1jZUlhRmpEb1J1UmM3QWlibUJlVFc3ejJtQjI4QWM0bWN3ZWMzSjdtMDRmQUxOS0pnYVBHX1ZheVptenc?oc=5",
+      "domain": "Elaph",
+      "source_url": "https://elaph.com",
+      "date": "Tue, 01 Dec 2026 21:00:00 GMT",
+      "local_url": "/article-377b96f0c917.html"
+    },
+    {
       "category": "business",
       "title": "لقجع يوافق على خفض ضريبة المشروبات الكحولية ورفع \"رسوم الهواتف\"",
-      "description": "لقجع يوافق على خفض ضريبة المشروبات الكحولية ورفع \"رسوم الهواتف\" Hespress - هسبريس جريدة إلكترونية مغربية",
+      "description": "لقجع يوافق على خفض ضريبة المشروبات الكحولية ورفع \"رسوم الهواتف\" Hespress",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
       "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxNLVViRkdXR1FQenAzcWo4bFlvT05nYmVwMUJ2R19obmdyamthVlMySGJWYVFFN3RqSTFVZHRrZDNhZW5yOUhEUHZYazRxVThDU1p6MU1VemJEQlR6bXc2eDhQdkZhakF1emJwcEtFeHJVNUQ1T29udEdHa0hHV1NtVDN2OFVESFQ3VnBiUmM5RDR6SU5FSm9Gb2tnRExpTzFTZV9pY0kxb1N0OHJDcG83dVVxMnI5V0VEZ0paWTdxYVFfNy1SZWcxcDFWTlNyU0UzeElDanRRRkhBckdJVzEzclpuSURuZkFqM0JCeDJSZ05BVmJnUmhobWhGSEI0TlRmQWZsRWhoX2syN3NoMThJWjV1LU5YcnA4d0dxSEp3NGR5SkdYSjhwU2xQNF9kYzFDbktvZ2VpS3Z2dTNneGZCU1BwbGZVbXdPbFVNQTBuRmdBajdyU3F3?oc=5",
-      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
+      "domain": "Hespress",
       "source_url": "https://www.hespress.com",
       "date": "Tue, 01 Dec 2026 20:49:46 GMT",
       "local_url": "/article-8bf848dbd611.html"
@@ -123,6 +216,39 @@
       "local_url": "/article-fbd6534fc935.html"
     },
     {
+      "category": "general",
+      "title": "Tunisie Telegraph المغرب يسرّع إعادة نسائه من سوريا… فيما لا يزال مصير عشرات التونسيات والأطفال غامضاً",
+      "description": "Tunisie Telegraph المغرب يسرّع إعادة نسائه من سوريا… فيما لا يزال مصير عشرات التونسيات والأطفال غامضاً Tunisie Telegraph",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPTE9sMEo1NXNXa1NlXzEwMkc1OC1JeWRMS2huS2pkNGYwX2MxdTZ6NThBS0phbWdHVlhzbTkyT2lPV042VmFkR0ZvZlhTWWtkUWdMTUNzOGVFb2dIV2hGTUdpZThsQW5mUTJPNkNfUHhrX3laakhUMndmODN5YkNFWW1oZDR4dUhlYlgxNUN4blpsLUtSUnFWTkVHR2lsT3U2dThfMk5wMXd6U0hsck8wajFnQ0t6dkdJNE9TWXZBRkkxS2dBaUtneENiVlM4WTBqcllvd3B1NUV5eFJXZW1idklGVzM0SHpnRUhDbk1QNnV5Y3BKalRSbVFBa2J6Y3FtYV92dzlBX0ZMQm5VbHh0aGczTzFoRVZxMDZKSU9zbUlTeWx0TGNFeGJzczByeFRvZjFzLXVSLWZSUFJINThHeXRhNHd4bUNH?oc=5",
+      "domain": "Tunisie Telegraph",
+      "source_url": "https://tunisie-telegraph.com",
+      "date": "Tue, 01 Dec 2026 20:10:18 GMT",
+      "local_url": "/article-8c4238116ed3.html"
+    },
+    {
+      "category": "international",
+      "title": "فيديو: شاهد فريق GALILEO يتدرّب على «He Gave Us Stars»",
+      "description": "فيديو: شاهد فريق GALILEO يتدرّب على «He Gave Us Stars» BroadwayWorld",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYk0tVVA0UTJCZVhLVmdHaDB3R25va090ajdLRDBBUU1mUFo1UEZTNDUtRHRlMTdmWVZKcWJzY0poR1JfTzA2WUNOdEJBMjZEYjRqOWVWMjNsSlU0aUFINThvRm1BNHhnbFRiN0hIalBScjZPa19Ccm5tWVhGWTNLOG12ZEMzbEJyb0c4UW5OTnNuRF94cXByeGtWaTFweE4wWnRDQWRLbVdCZWVMSEE?oc=5",
+      "domain": "BroadwayWorld",
+      "source_url": "https://www.broadwayworld.com",
+      "date": "Tue, 01 Dec 2026 19:55:14 GMT",
+      "local_url": "/article-fc9d3373e664.html"
+    },
+    {
+      "category": "international",
+      "title": "صور: افتتاح A Kidman Carol خارج برودواي في New World Stages",
+      "description": "صور: افتتاح A Kidman Carol خارج برودواي في New World Stages BroadwayWorld",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSFQ0SHJEZXktNloxM3h2cllZR1BSYUtWSUpMX25KRzRaczhhNTZ0Nk1FOXczZW01ZDlmRm1fX1VxMHYzYmtZN1h5eUJBQmw1eVk1X1NVUlh6LTZqTjlXcWFaU0ZvXzduTFpWM1JVYjFoeWk0LTJ2cjA2d0xGNHdVWFpZSXRib2ZxM2ZfSXhQbEhoaFBvSmlRb3ZXWGN1S3duQV9oOTJQZ01YSVZPU0l1MWJB?oc=5",
+      "domain": "BroadwayWorld",
+      "source_url": "https://www.broadwayworld.com",
+      "date": "Tue, 01 Dec 2026 18:46:57 GMT",
+      "local_url": "/article-33bb2ed73777.html"
+    },
+    {
       "category": "policy",
       "title": "المسرح الملكي بالرباط.. حفل استثنائي للنجم العالمي جيسون ديرولو يوم 4 دجنبر",
       "description": "المسرح الملكي بالرباط.. حفل استثنائي للنجم العالمي جيسون ديرولو يوم 4 دجنبر | MapNews",
@@ -146,17 +272,6 @@
     },
     {
       "category": "policy",
-      "title": "المغرب وإسبانيا... هل تتغير علاقة الجارين؟",
-      "description": "المغرب وإسبانيا... هل تتغير علاقة الجارين؟ DW.com",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOUGpPNVY2RDltajZTME9ETFlHMHczTHdnT3VVRmdocHFyLXIxSGNscXRBYjJiUTJZcXV0QmZYZE1OdExnYTI1cThlNGxsUEsxaF9qOTYxYi1JZzl6M3lTQU5tV3dnZ2JwNHVJd2owdUxlc0txQVhHaWNZcXYteUJERldwUjVSRFNwYnFUMXhpcTZBMlp3VTlYSVdNQkpLUEhJRmRlMW42MkRLN21KTngyOElHaFB6d3ZsWm1IT3g1U240SjhXdWdBVHZwTmJZUlZyc3VYbFhIZ0JrbnVVcXYtMmxHdGc4SzdzVmpuUi1lWWJSamVJcVVPUkd3a0FNaUxWTVdIOXBZdWN2Vzd0ZmROcUJsbUNnNVdJd2oyUl9kQ2VqUmJVS2JEUHNTcWJlM2RnMnk3by1odkFIalN4R2NYTVgzQ1phZXBEelV1d3F0LVFvZkpncmtlWlRfeld1R2FOeDBQQjJWak9jYkU0cVNGb3M3MkJJVW9VQUgyTDZxVXMza1QtejROcHZtRkducF82dVNESnlhbF8xRUVRNDB3NnA4cC1mMS1BbFlqSzg4aE1KTGdsRFUxakJYNU1wT2NudGFGaFc1LTdCdw?oc=5",
-      "domain": "DW.com",
-      "source_url": "https://www.dw.com",
-      "date": "Tue, 01 Dec 2026 18:06:52 GMT",
-      "local_url": "/article-4e54f787bcc8.html"
-    },
-    {
-      "category": "policy",
       "title": "تيفلت .. دورة تكوينية إقليمية في مجال \"تصنيف السجناء\" بشراكة مع \"مكتب الشؤون الدولية لمكافحة المخدرات وإنفاذ القانون\"",
       "description": "تيفلت .. دورة تكوينية إقليمية في مجال \"تصنيف السجناء\" بشراكة مع \"مكتب الشؤون الدولية لمكافحة المخدرات وإنفاذ القانون\" | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
@@ -165,6 +280,17 @@
       "source_url": "https://www.mapnews.ma",
       "date": "Tue, 01 Dec 2026 17:55:42 GMT",
       "local_url": "/article-bbfeb36640bf.html"
+    },
+    {
+      "category": "international",
+      "title": "DOLLY: A True Original Musical يطرح تذاكر بقيمة $45 عبر القرعة والبيع المباشر",
+      "description": "DOLLY: A True Original Musical يطرح تذاكر بقيمة $45 عبر القرعة والبيع المباشر BroadwayWorld",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQcHl5SnZsRTB3MkJaRDBFX1lKYnBoVzB2dzVTajFQR1ZQYW1RLWJhZWhpSTZjSTBocmhzQ2FSU3FDVTNMdUtzR3IzMzVBcTR5S0RkVkFkMGRnTWVmZnczTzQtdkswemFHZWk5V1dGOVpUTTJjLW5HcFhwZU5ZMk0ta3VUaWZuVzB5T00xX2FCYnFGckNKZjVQRU9uWVFJWmNPLW1zT1R2b0kxRk1tV3hFaDgyWlhHcnhIMjc5MXZxXzg2N2Zi?oc=5",
+      "domain": "BroadwayWorld",
+      "source_url": "https://www.broadwayworld.com",
+      "date": "Tue, 01 Dec 2026 16:09:27 GMT",
+      "local_url": "/article-bcea71d20b6d.html"
     },
     {
       "category": "technology",
@@ -178,26 +304,15 @@
       "local_url": "/article-74d5f10baa2b.html"
     },
     {
-      "category": "technology",
-      "title": "عاجل: هوانغ ينفي تسريب معلومات «إنفيديا» إلى الصين.. ويؤكد التزام الشركة بضوابط التصدير الأميركية",
-      "description": "عاجل: هوانغ ينفي تسريب معلومات «إنفيديا» إلى الصين.. ويؤكد التزام الشركة بضوابط التصدير الأميركية CNN الاقتصادية",
+      "category": "sports",
+      "title": "كأس «الكاف».. الجيش الملكي يحسم موعد سفره لمواجهة أهلي بنغازي",
+      "description": "كأس «الكاف».. الجيش الملكي يحسم موعد سفره لمواجهة أهلي بنغازي سبورت Le360",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMi7gVBVV95cUxNRTJwRXM1aU5zS1Y2aWRkWk40TmxUX0RGei1xbnRPNFhTUFd6NHFmMzFWLXp2N2ZDZUl2eE0yb1BwNW1aVHBNQjBhTVNvQkVjRlpGMDN1aFZuc0s2ZHVMT2dZTTBmclpfeWZDTkpOQUgtdGRTN2lfNUNqNVc3UmFJRjBUTldqcGtoWVhPcy04eFlDNVVjWXloOU9FR2VtZ0VUWTdNTzBqOC1HV01Qb0h6LTJXeVBuU1hEWkhmNHM5TngwZm0zUWNKVElrSTlPbHllOTZhQkxrV2FlZWR5OFZWaThlVlNlU1owVGVtVWxTQnE4SDlDNG5QZzRfUGh6SG54bHlWclBteHpUSkUwbEJvMFlVVktjNVQ2OG95Y1huVHo4R1RGWEhSZmlFaVhqWk81MUxYaHZ0QTdKY3JEV1hsa2ZkOHVua1djRUxnemZUSEFFeHBIRWh2SEpRdXpHZ2FVTUhTZGJkWU9mNGlyc28xaVFlTVRTc1RtX1dNZWMxWXVXYmFJazBNdEU3dFJ0c0JJUlFGcWx4amJxVzYzR1VFUXRTR3VEMTZhTXFwMWlSN1BtV0lrWjNkRnNLNDJQcDkwdWd0d2VsZ3pVa0VFWndOVklYaTlGM01wOWE5eTdYSHFnZDRRMThlaE5DXy1HUV85V1loc01pT0NIR0otd0dld1pJTURuT0hnUWNaUlRZLXFOVjdNUXhTN0xQcFcwNWZRN0xKRGFmQlIyYU5NdmdPOHdOTjE3ZU9iTF9nQXQ1UWtxaEdfUHM2c2pHSFBPdW9ZNEtKNFF4WDBlM3VmeFI3MXBFNENGSnJJZ2JtWWVkWWl5ZGgyWWZwbURDZ2EtRklhT1dEVG9DQ3NqLUExcHNHYjQ1YjZDdUl0WmxrX3VHbGR0UzdQNEdmalk2QUdRV0hkZDRYRDhCc1BGeFpucXZBbkNsRkFFSXBydmJfWS1sMUxLM2V4STdOT25qekd3Y3NRa1B6SW1lVm1FNm8yZVE?oc=5",
-      "domain": "CNN الاقتصادية",
-      "source_url": "https://cnnbusinessarabic.com",
-      "date": "Tue, 01 Dec 2026 15:39:04 GMT",
-      "local_url": "/article-aae15e8bac7f.html"
-    },
-    {
-      "category": "international",
-      "title": "مراجعة: UN BALLO IN MASCHERA، Royal Ballet and Opera",
-      "description": "مراجعة: UN BALLO IN MASCHERA، Royal Ballet and Opera BroadwayWorld",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeHppX1BGRk1KdG5WYmk3MU5KZDZ3ZW5CNDJtRHgyRDlMRTBUYW9QZzBjTy1oZTkzN3dQdHVzNFVNdGphU1cyOTV0aU5Na29GSVlkN0hQM2p6aXRER0Y5cjVDcV8tUF96QXc3cHJISnVOak05SUJwOWlYSDh2ZE5WWG9qdFpwVHNtTzA4X0k0ZFNYMGFsd3ZQU3dCVlZLVmxMSUVzZw?oc=5",
-      "domain": "BroadwayWorld",
-      "source_url": "https://www.broadwayworld.com",
-      "date": "Tue, 01 Dec 2026 14:15:46 GMT",
-      "local_url": "/article-fef8b063412e.html"
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oWUVSSGt4VW5EaW5rM09NTUFIV1JoN09UUlN0N1lSVTN4NXQyc3c1VkI2VWNDMG45NDZ1VVJab0pIbjRIalhLYkQtN0d1dkdfZXZnMFhjRzhrVWJ0ZlZPLWVibjRINzBtbHhmMVpQY0ZyTGFBeF9NZQ?oc=5",
+      "domain": "سبورت Le360",
+      "source_url": "https://ar.sport.le360.ma",
+      "date": "Tue, 01 Dec 2026 16:05:50 GMT",
+      "local_url": "/article-cae9ad372b8a.html"
     },
     {
       "category": "policy",
@@ -220,28 +335,6 @@
       "source_url": "https://www.mapnews.ma",
       "date": "Tue, 01 Dec 2026 13:46:47 GMT",
       "local_url": "/article-0a8850110529.html"
-    },
-    {
-      "category": "sports",
-      "title": "تابع البث المباشر للمبارة القوية والنارية لأسود الشاطئية أمام أنغولا بحثا عن الانتصار الثاني في «الكان",
-      "description": "تابع البث المباشر للمبارة القوية والنارية لأسود الشاطئية أمام أنغولا بحثا عن الانتصار الثاني في «الكان سبورت Le360",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5PRmdmRnNUeVAwR0x5OHdwVENrRF9sRVBacE0zMVAzOThPck9WM2paNERDVmlKZE5ybEhQbE1yN2NrTDlHMGRYUTRFMm5CVHljMjEzaEp1M0hPbmlGX2k5RHNpUGY5aVpQQ3ltdERrcHA4Szdh?oc=5",
-      "domain": "سبورت Le360",
-      "source_url": "https://ar.sport.le360.ma",
-      "date": "Tue, 01 Dec 2026 13:35:47 GMT",
-      "local_url": "/article-84442ecba163.html"
-    },
-    {
-      "category": "international",
-      "title": "Alfred Enoch يتصدر العرض العالمي الأول لمسرحية SHOOTERS في Royal Exchange Theatre",
-      "description": "Alfred Enoch يتصدر العرض العالمي الأول لمسرحية SHOOTERS في Royal Exchange Theatre BroadwayWorld",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaENqXzlqTEhQaHZYaWZ3ckhkeEZoLW5mdU0tUnkxYjJzWUpxZVJ3MWRuM0NnZE9hbC1UQW14U3U3R1hHRDVCUDV2WFY0NHR1T0JHaDN1bmVNaXpVaGl6ZFhHT1ZXY2xQWEJ6QU1oNDgyXzc3RmxsYVFINDJaR3RjamtVOU1uOUIyQkQwZGllSFpsMVZudlUtVU1WelVmRmVvb194bHM4QUIxSEVHRHRzcnpiaHF6NDVsNW9va3NWVjNmUzBqU2c?oc=5",
-      "domain": "BroadwayWorld",
-      "source_url": "https://www.broadwayworld.com",
-      "date": "Tue, 01 Dec 2026 13:27:30 GMT",
-      "local_url": "/article-2f102d8ce9f2.html"
     },
     {
       "category": "policy",
@@ -275,17 +368,6 @@
       "source_url": "https://www.mapnews.ma",
       "date": "Tue, 01 Dec 2026 12:56:26 GMT",
       "local_url": "/article-25a7d8f49e27.html"
-    },
-    {
-      "category": "general",
-      "title": "اليونسكو تعترف بموروث مغربي إسباني",
-      "description": "اليونسكو تعترف بموروث مغربي إسباني Hespress - هسبريس جريدة إلكترونية مغربية",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNeE9mQXktSFh3cVBWOUx0ekJhN2R3Rms4bzRNWll2enFWT19JQmtFeGlTeTdBQk96ZF9MQmNvNUJmNm8xbktLNVY1STNrN3lranNOT2Z2VFhIeVhyU1piUEp5a2lxc0Nkbld2UGR2SFhYdmRnWVFFYktjUEtBSGxaUFVoazhOaG4ydXpHWkFlMW13V0MtOURVMkxtbEp4ZUlfbWdlb0pLTU53WUI0d1lCX0pOSHMxV0pJa1A5MzJ4M3dWODl0bE5mdDE3dlVMNDhVQ2hGZTVQQjJlSm9mMjM0R1FWVHRYVWp4VXVuOFBPU2JhdUN0QkFRWVZoZ3F5TTdMZTVmMEU2OWMyaU16WHU5UmZ0dHZiZW9SUVZiZzNsb2FYUGwtbURtdU45TGVUUkJNc0RjUUhDaGdSUVcxcHdYY0NMSkY?oc=5",
-      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
-      "source_url": "https://www.hespress.com",
-      "date": "Tue, 01 Dec 2026 12:31:57 GMT",
-      "local_url": "/article-dd681f0cf28e.html"
     },
     {
       "category": "business",
@@ -365,6 +447,17 @@
       "local_url": "/article-037e2571b1de.html"
     },
     {
+      "category": "sports",
+      "title": "مواجهة قوية ونارية لأسود الشاطئية أمام أنغولا بحثا عن الانتصار الثاني في «الكان»",
+      "description": "مواجهة قوية ونارية لأسود الشاطئية أمام أنغولا بحثا عن الانتصار الثاني في «الكان» سبورت Le360",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE84YVU1MFZieDNNNkpmbTAxZlh2OUJCRWVIUnZWODc5NlhTcVIzNmhSb2RqbHJ4WHhZUkVsQ2d6cEFzeXdPcVRUU21TRldSQ1RCZUpvb2Jvcm1SQmdZTFVDMF9YYmJjZDFuYmZhMllibw?oc=5",
+      "domain": "سبورت Le360",
+      "source_url": "https://ar.sport.le360.ma",
+      "date": "Tue, 01 Dec 2026 09:45:32 GMT",
+      "local_url": "/article-a4ce5f2af8c4.html"
+    },
+    {
       "category": "technology",
       "title": "ذكاء أنثروبيك الاصطناعي يكشف طريقة نظرية لكسر تشفير معقّد بلا تهديد فوري",
       "description": "ذكاء أنثروبيك الاصطناعي يكشف طريقة نظرية لكسر تشفير معقّد بلا تهديد فوري Euronews.com",
@@ -376,37 +469,15 @@
       "local_url": "/article-fe0381189ea9.html"
     },
     {
-      "category": "general",
-      "title": "التراث غير المادي..إدراج حرفة الحلفاء المغربية-الإسبانية ضمن قائمة الصون العاجل لليونسكو",
-      "description": "التراث غير المادي..إدراج حرفة الحلفاء المغربية-الإسبانية ضمن قائمة الصون العاجل لليونسكو 2M.ma",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMikgRBVV95cUxQQTJEQU1XdzVTeEllZjI5ZEh2M05QRVppLVZhVVV6LS1mcXh2SnJSa1AxN2duaTZCRHo3UlhKQXM0WHItbTdScUkwUkU2bUNSYzB1NHN0WmVkYW84M0pKN3p2V0lvdFYxUDRFamw0TGF4cEpibUZfWWRzM2FFcFFQSTd3cnJzbFhMWkU2MENnUFFoZkJVUkJRRWZBLV9HWU9aNkx1Rkw2UGtUWExOZTVBZldFYkhrXzl0RV9BMXQtS0ZBWmtZS0R3OUxOSVdBTEZDaFF5YWRfTGdWeDgwcUxVZXI0MFRwTE9GdkhWdENhbnE5NGY1YUJlU2Y3Y1E2MXJZMFJmUnk1SE0tTndpMTlCMm9sWFFYeXBXcmZ2NDVYbzdZYzJrazAybXgwLUlmY2dSRWlUUVpBRXdOT1lBRzFLbEd3dTF5MmdhdGhGd2VmM09qaGEtM2g3NDhuaUZoNjIzVG4wX0lhUVJwdkFDTUtWcHdWS1ZrMUpRdldQd3FGWTAzR0RDWTc4MU1kYkkwYTE4eHR0MUNXOGdCeUtWMzFteXl2VURPZ3c1VVFEOFpBNW54TFlmcks3WEQxbm15a2phQktWa2g4ck50c0lBNUp0UGtyakdjRHpmQ0swZmVvaGFfZ0t3Tmw3WlhvM2U0bFJOWGE0YkxHVHgxMFREc1kzWUZ0TF9pdVhUdXJqZG9tVUkwZw?oc=5",
-      "domain": "2M.ma",
-      "source_url": "https://2m.ma",
-      "date": "Tue, 01 Dec 2026 08:40:00 GMT",
-      "local_url": "/article-9cf09fd86b21.html"
-    },
-    {
       "category": "policy",
-      "title": "توقعات أحوال الطقس لليوم الثلاثاء",
-      "description": "توقعات أحوال الطقس لليوم الثلاثاء | MapNews",
+      "title": "الدار البيضاء.. العرض ما قبل الأول لفيلم \"جحيم العابرين\" المقتبس عن إحدى الروايات الأكثر مبيعا للكاتب أسامة المسلم",
+      "description": "الدار البيضاء.. العرض ما قبل الأول لفيلم \"جحيم العابرين\" المقتبس عن إحدى الروايات الأكثر مبيعا للكاتب أسامة المسلم | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOeGZYVzZzU1FvdkllT3lxZTNkem5YbFVQTGpNZ09iUUxQUFJrdDd5dTlOUmlOeHppdnBBTWFyUTRWSEJEbkFVdUVEUk9vakdpUWdOdVR1a1VxTDEzeE5KZEh6QmlMTWNreVF0SnBCWC1yR3pLUDc2UjdWYjVhcW40ZmUxUFBTWFFRNF9LS3BQQ2xhbk1UX1BlclhkYzBMUWdraVJGNUxocHFUa3hJc25MZ1pvSEtfSks0MWRwOGtwbTRXekRWYlN0TkNzTElyNk5OaTVab21sbXJsel9BaWJnYUJKU1d1TEQ2NUF2Z0lvT2p6MjNPc1NCcTBTUlJ0bnpuVkFyWFhqT05hQmNYOEZCOUJhMDJxUWgtbzk1c2NWTy1wdWpuMkstbDhZUzB4TnY2WVFKYmlqR0pVcmgxelhuSXU2Zk40OWJlWnJDZ3VKRHlvbWlQSjNXdHdOMTZxTFZDQ2c1eEl2TzZkZjktQkdMOTJUbnFrRWlKbWxjeGlscEpfdkpFc2VOTkx6UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxNWkRqMW90Smc2WGhWLXBwZ3laOTFOeHNvTnowS1h0WUF4QXR1NFBVMUIzMS1kbXMzUXFmZDV2M0hlZm9SVXpncWR2UGtBNkpqVFZZWmhsNEFsd1gzOTNUZ2ZQUEhoYTlmcFlVYWRlZ2NhTEd1TDRhandQN1NDNmlmQ3labnF1ZUpoSXVwSVdDT2F5WGM3QWVmcVNHZThsZGhST2NvZVB0bmpqMFE2cnpHQmRhMHZlcFNYTklaZ1FwYWg3eHJQUFAxTTJ1bUlYTHdpZ2ZpY0kwcHNQQTZZLURhbXgxTFprZU8wMW9fRVotWVd2cTltMTYyUlNoZDJ6TGV2Z2tmb2plWE16Y01ZeU1rMkIyU0hZeWdFTmdGaWtSdUFzSzB6ZXp3VG44M3ZvSUhjeEVUakM2UmxiN3F1cF9qVU4tWjNSc21KRmowWHFTakdZanExVjlTbGFBT2d1T2pxU2RfR25MQ0JBUmxLQXVJbC1henYzYnVCUk9YQjVyUGh6UnlNUjJzMUJGeWlYWGJOZEtDazZmeDg4ZWJ1V0xvaFVJcy1za0lzMTB3UlMzbWktUTktVXhpWFZqUU82TUpQaXJrNkJNc3ZJUVdzUEg0QzNVZFdpN3pkNEtScGdsbDgzc1VUV2tOLUhIdHdQeFpKMU1rSUd3bm1xaDlObFZCYU1nTFVZZnFhQWk1eUxtVFN6N25acmVEZ2U5Q0hjSzRNejAzVS1QS3JnRjlRdTNBSjhSSDRTNDZyZGNUMDdUVTEwaGFxaFJxZ3NGb3hfODhmYU9rSjRyZVFRRzhkcnM2T3pta2pVUnlhcWZuWWt3dW1jSHZuTHpYTzM2enNzbzV2V2IwQUhlNHc5MklTQzM4?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 01 Dec 2026 08:07:06 GMT",
-      "local_url": "/article-4a3b851be1e5.html"
-    },
-    {
-      "category": "international",
-      "title": "تقصي الحقيقة: فيديو لحريق في مصفاة بالكويت وليس لمنشآت نفطية سعودية إثر هجوم حوثي",
-      "description": "تقصي الحقيقة: فيديو لحريق في مصفاة بالكويت وليس لمنشآت نفطية سعودية إثر هجوم حوثي Reuters",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNenlyS2pOS3VNQnFCRTF1aVlWWDBodE5rUk9GU3pCeHQtUkhwZXdBa244SE9ZSlNuRXIwZnNpVjRtazR2NUFHQzVMbDJCcWoySThKanRmNE1mS1FpV2ZoQlgxRVo1YnlscXVETnhSVklORU94X1N0VERjNGVpekFScExB?oc=5",
-      "domain": "Reuters",
-      "source_url": "https://www.reuters.com",
-      "date": "Tue, 01 Dec 2026 07:47:00 GMT",
-      "local_url": "/article-a2e4289dab95.html"
+      "date": "Tue, 01 Dec 2026 09:10:44 GMT",
+      "local_url": "/article-e2a311bc26f4.html"
     },
     {
       "category": "general",
@@ -420,37 +491,26 @@
       "local_url": "/article-a29c775b9b25.html"
     },
     {
-      "category": "international",
-      "title": "Strut & Fret تقدم THE SCHOOL FOR SCANDAL في Theatre at the Tabard في يناير",
-      "description": "Strut & Fret تقدم THE SCHOOL FOR SCANDAL في Theatre at the Tabard في يناير BroadwayWorld",
+      "category": "sports",
+      "title": "كأس العالم لكرة القدم 2026.. وهبي يستدعي 28 لاعباً لمعسكر إعدادي",
+      "description": "كأس العالم لكرة القدم 2026.. وهبي يستدعي 28 لاعباً لمعسكر إعدادي Hespress - هسبريس جريدة إلكترونية مغربية",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZzlCQUdaTC1HV2Z6ZWhxR0tQVXhmUUlVMi1CaWtocTNkRm1DV3JCT1o5b3duZFhOZGhPWTBxcWdQOG04V2pVeHp3UUlGUnNMLVB0M2ZLcjN4UVg2Qjhid3hIY1ZIYndod253Q0RWLTZqMndvMm1MaFI2NnJWajVPZy1hOVlZeG4zRktuNms0WHhORm9hTWNlUHFkemV5UmZkbFNMVW5TVmk4S2ZrUFQ5NGlnR0kzVVlpTTgwZUQzdVNuWXZBMUUtLVYxN3M4SXg4b0tB?oc=5",
-      "domain": "BroadwayWorld",
-      "source_url": "https://www.broadwayworld.com",
-      "date": "Tue, 01 Dec 2026 03:33:59 GMT",
-      "local_url": "/article-a032b5adb689.html"
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQYjIyS2xBMk02Y0NyTEJfdXJsLWtfanVYY0VqMUFtc2tMSUhLWU9RS1JUaTNnN0dWRzNZRmtNWVd4SjRHVmxOd2FvcFNnYU9WcDVKVzNYZGVWOWlleElqRUM1M2NSLWpKdkV0SF9idWt6Nml1NWVqOFFqU21mbUk3UW8tdDdMamtjR3hqd2tYU01VZzdFWnFaVTRCS3hKWC1MU293SUsySW5BWC1sckwzYWl2ZjFqUHRaRlJRd2ttaFJjUC11WlNZODBrOGZSSHVmU1BuLUNYaEM3ZkZOM3RhTFNvRW5uQ3pRSUQ3aW9UVGVra2tHaU5OZHV2a053NURyX0NLakFWeWUyMHMtelF0YndObXlsVHljdGhCMXRFcEVDTnhPSFJObDFXU3lOV3o2MUE?oc=5",
+      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
+      "source_url": "https://www.hespress.com",
+      "date": "Tue, 01 Dec 2026 04:40:17 GMT",
+      "local_url": "/article-c77f891b3dd6.html"
     },
     {
-      "category": "international",
-      "title": "فيديو: «Step in Time» من MARY POPPINS في Paper Mill Playhouse",
-      "description": "فيديو: «Step in Time» من MARY POPPINS في Paper Mill Playhouse BroadwayWorld",
+      "category": "general",
+      "title": "وفد هام من وزارة الدفاع الإسرائيلية بقيادة أمير برعام في المغرب …الأسباب",
+      "description": "وفد هام من وزارة الدفاع الإسرائيلية بقيادة أمير برعام في المغرب …الأسباب Tunisie Telegraph",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZEJBUUlvVVB1dXVQd1U2ZVYzS0hYVXE1WkZzWURwQnZFdEtOOVJQOWJRYTY3TTY4SUpjUHo4eUNxU2VtdlNkMVNFWWd4ZmV3aUZ5WXlGcVNldW85VXJHN2F4Tm9GcGFRdE9tLW11LXJyRWtiTDBueDZublRfaTN0RU12VVNQRG9kZEFEel8zRl9nMzBBRVNLdE9uaXBRWXVxYk9GLTlmZWdxM09GUXVnQkJR?oc=5",
-      "domain": "BroadwayWorld",
-      "source_url": "https://www.broadwayworld.com",
-      "date": "Tue, 01 Dec 2026 01:55:12 GMT",
-      "local_url": "/article-f5314bf9d89f.html"
-    },
-    {
-      "category": "international",
-      "title": "Much Ado About Nothing وDOLLY وأعمال أخرى ضمن قائمة NextList 2027 من J.P. Morgan",
-      "description": "Much Ado About Nothing وDOLLY وأعمال أخرى ضمن قائمة NextList 2027 من J.P. Morgan BroadwayWorld",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa0Q2YmF1WTMxUm5Od196MmhXU0NLdE9ZMGQ2ZTlzRndNV3RzQkN1THcycE9hZnhscmhQQ3ZFMjFNWFFzcVNORFV5eHRCeGc0VDlFcFpUanBBS3BHeGcxZGloWjZFODMtRlBMYVNxczM2Z0h5cnNSMXd3SDNjN1ZmaXQ2U2dlVkRZVXZ2a19iSnl2d19neVpVVFZaZ1FKLS12dmcta1BMWFVBVnBpdDJZbXNhNkstRS1Yd29xUXRzVTJjVlFK?oc=5",
-      "domain": "BroadwayWorld",
-      "source_url": "https://www.broadwayworld.com",
-      "date": "Mon, 30 Nov 2026 20:28:00 GMT",
-      "local_url": "/article-d2e7d806237a.html"
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPYzRQa2ZHRC1Lakc1Ni05aUt6R0pWR1o5TkxwS0FObnBYbUN4YWwxRHBOeDN3dDM0ek0teHY1LUh6cWR3QUVaWmRZSVpHbjhfc2w0aUgzMjFNdXh3TmszQmRuWEgwdkNOeUVHWThCOXMyc1N1MDB6Z3V1eWRyTWFyakxpVDBSd1FlOTFfTXNMbks3XzZXcEFVWVRkYWtzLVpfQzRnMlVpeFU3TTlnN1V6OWh3S3YySDl1LUZWaGhoSU9ZYmpXbU1rLXBxRjE5TGlOWTBiTFdlOVlaaFhxOFFFQ09BbHFCNlpSS01xY01DYkdzdFgzN3I0dkg2TjFRV2M4VWx4OTRjWUU4NGp0Rk9mdzRhU2pvRFVjeU9WLXhFbjRhcEgwY2xYbHBXNGUxSlZ3amhPc2ZZVGFaSEhfNlNVWDJTMVVNUUowTlljZ1didFhfQ1Bsa2V1TA?oc=5",
+      "domain": "Tunisie Telegraph",
+      "source_url": "https://tunisie-telegraph.com",
+      "date": "Mon, 30 Nov 2026 20:29:48 GMT",
+      "local_url": "/article-9161c24cc716.html"
     },
     {
       "category": "sports",
@@ -468,7 +528,7 @@
       "title": "كأس العالم لأقل من 17 سنة (دور الـ 32).. المنتخب المغربي يتأهل إلى ثمن النهائي بفوزه على نظيره الشيلي (4-1)",
       "description": "كأس العالم لأقل من 17 سنة (دور الـ 32).. المنتخب المغربي يتأهل إلى ثمن النهائي بفوزه على نظيره الشيلي (4-1) | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxNU2NwUG5fMlV6RTl0ZHRmQ1pONG1RcFRDNk9FOXZMbHIxUzA3YVVkNnNRSXBjeXRPaXpvQ3B5WVF0VFRDSlBiVWk1RnBfVDBTeUhPLTc1eGp6Nlc0SzRKbFpuUWRTbkVfTHRJa1dhQzBsbEhpbjFPMXRoNTJ5UWk2Sm1YSFFYMlNtdDlOTHhHc3lWRTZlYmVlOXpaVFh2ZUhYazF6Z0lENTY1MjJLREZtSmdIM25fVHlnMWJHQ21acnAwblRwVElPVjdXRm9ZVUk5emtSNWkxTnlwNVptWGhBalVKV1J5MlVzQ1pmaVJFdldPZkgtZnhPSlZsQW9IN3RTSV9QanJEV043NU84eFhqeW5ZSkdjQnZsVzF2bU5Jc2wtd1lkbmgzWVRWT0JSMDNmbkN2TWtnR3pTcEFHOS1WaDNIXy1kUzZ1bVE5TW5yLTdBRm8yTDJzcmJ0RUZfWEcwb05ENU83clgyYl9vYVJsVE9FNDFHclB4UkluMy1Rb2ktQ3J6N2lubDllQVdzVHkzZVdkRF9jRTFKQzc1Tlhxc25rX3pvaTNmd2ZTRFZsd3J4THE2Snc1UzllUHdMZ1ZEWUxseEVzcTJBT3RabkxzdU53S0k0THZDcGN4WlNfTzB4UTZoQ3Z4YUVBQmhYbDl6Y2FnYjJDaWFRSURPRElyQW9SdzBjci1NbUlBckItdmJkY2N6d3lvTVRWZExiNG5pV3cwaUFLWFp5c19nTzllLXVXbVk3Q1BOd3RoZlhwSzFiNXpfdV9SQk05aE1RUE1zUEtDNVVWQjN5VW5iR2lnYjBZS3pZMVhUOEhhMGV3NExJUnRHT2xpWHdjcjJYdEpIZ2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxPUUtLTHhva0xZbUFnRkhwV3ppZVEzUUxvbmdGcFlXa1g3WVNBanVkSlBVaDNlLUtRR3ZWMnU0UWxQRWx0UUNZTHJ0RTF6LVRZaXQ2ZXZhejNwUDB6VFZOMUlZN2FfeTRBRlhMRmVnZy0wbnVaUUduTU0wOEFNYTJwbDRXaVd6bnNKd1FQYndOSXpYWUxKd0Q1TzlnVUN6SnlXWWVpc3hXTXp3anBNSWg5SzB3dV80VWJrZm1YS2Y4cXlZT1dUM0JaTmgzajZlOVViWmRMaVJYWmpIWGE3U00zRUllZDVxOTdYMEptd2Z0RTY5T3dJclE4N2NGcFAwaXpvSUhDeXgwT1o0QThpeEtHMThOYl80SjA4UTZSTkNyM3I5eWJlVUMxLXlldnVERjUydlFxbHhVaTRFV3pmVlYxODJNdDFJb3hIXy1CWG45YmJFTVFINGhnMWt6Yk05azd4ejdvZHZhYXdMdzVrTE8yVHFLRTgyWnBHX0dsRUZGM3FfTVRjMFpvX3RDV1ZqT3BIb2xRbTZMZDVpNUNISVRWU3QydzVodDJpTHFaM24ta0drUFJOeXp5OTJhSHQ4emZieHIxbzV0RlViVnE2cHZoYWZ3NDdyZXhTM0NwUU5oOW5SNkdoRVhPRUFLZk9rbnoxbnY4bjkxMFZ6MkFGZE1MblBTRm12QU1nWElBOU52VnBJOUZlQUNYcElxVkMwNnFGU0RDSWNDcGc4U3VVQXE1VlRGTDJGb20yQzFjY1JlQ05NWEI3dnZ2U0tTVHVzYnhiTVRqUmN4RGQwWnJVQjdLYzZOdG1KUTRvRTk5ajRTeVlhQ1pvLXBjZg?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
       "date": "Mon, 30 Nov 2026 17:50:56 GMT",
@@ -476,17 +536,17 @@
     },
     {
       "category": "technology",
-      "title": "المجلس الأعلى للسلطة القضائية يُؤطر الذكاء الاصطناعي في إصدار الأحكام",
-      "description": "المجلس الأعلى للسلطة القضائية يُؤطر الذكاء الاصطناعي في إصدار الأحكام Hespress - هسبريس جريدة إلكترونية مغربية",
+      "title": "بيرنهام يتهم الذكاء الاصطناعي",
+      "description": "بيرنهام يتهم الذكاء الاصطناعي Elaph",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPZnZaVTQ0clRzX09KMkMxOEdPeEVOOEttUEtmZ2U0LWhTVlJmOExlOUNtRkFyWXctZmMyMk1tbWpMalRYVGxtejZvaXV3NldNLVdDcmYyNFBLQWZVZnVJUzFaOHdqdjY2VXFLdWZQb3Y0M3RacTZzTjI4NDhfUW81QkVvYkpNa09PQTR0RV9oMTh2SV9sb1U0dTVlbDJ1UUJERy1sNjg4a1poVDNLSHlOc3Q1aXFRUU95MDlMNm1VTU9CXzh2dFM5dWltdDRlUEwtMFFhWFBQWkRiRTVBODloYTV2WUxMY3pVQlVpYnpEcVJWbC1ORXhnb1JzS0puQ21idEF2cnl2dk1SVzBNOFBaS3hMNWM0YXpOSnZLdDN3TnlHSjU2U0JVZmlLdlJvWDU1TkxydE9saU9YU1BXdUVnbGlFbVhIME1INnoyNGxxZEM0VVZORmc?oc=5",
-      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
-      "source_url": "https://www.hespress.com",
-      "date": "Mon, 30 Nov 2026 17:26:44 GMT",
-      "local_url": "/article-417f95454e03.html"
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsZ0dvWHdFWFE3OTZDU1NFeVRHZ2xGUk5CakN5d2poZE9lTThKTjdFckRNdDRtY2w0ZW1xczg5UFhiWG1sYkEwak1IYkcxZDFNZkRZN3hXRzhnTjA?oc=5",
+      "domain": "Elaph",
+      "source_url": "https://elaph.com",
+      "date": "Mon, 30 Nov 2026 16:30:56 GMT",
+      "local_url": "/article-96d2a4da6c06.html"
     },
     {
-      "category": "business",
+      "category": "general",
       "title": "انخفاض جديد للمحروقات بالمغرب.. الغازوال يتراجع بدرهم والبنزين بـ50 سنتيماً",
       "description": "انخفاض جديد للمحروقات بالمغرب.. الغازوال يتراجع بدرهم والبنزين بـ50 سنتيماً Hespress - هسبريس جريدة إلكترونية مغربية",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
@@ -495,17 +555,6 @@
       "source_url": "https://www.hespress.com",
       "date": "Mon, 30 Nov 2026 16:20:51 GMT",
       "local_url": "/article-23479b320a0b.html"
-    },
-    {
-      "category": "sports",
-      "title": "منتخب الفوتسال لأقل من 18 يتوج بالبرونزية في الألعاب الأولمبية للشباب دكار",
-      "description": "منتخب الفوتسال لأقل من 18 يتوج بالبرونزية في الألعاب الأولمبية للشباب دكار Assabah",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9BOUJNRWxHUGhGaHl1UnNpQnJJaTRqVlNFbDFPcmM4TVppZEFtMEtxbThHNGtPNURrM1hIYWhlakZFbHh4?oc=5",
-      "domain": "Assabah",
-      "source_url": "https://assabah.ma",
-      "date": "Mon, 30 Nov 2026 16:08:16 GMT",
-      "local_url": "/article-66b8e5c3da3f.html"
     },
     {
       "category": "sports",
@@ -542,17 +591,6 @@
     },
     {
       "category": "business",
-      "title": "مجموعة OCP تعزز التموقع العالمي رغم اضطرابات أسواق الأسمدة",
-      "description": "مجموعة OCP تعزز التموقع العالمي رغم اضطرابات أسواق الأسمدة Hespress - هسبريس جريدة إلكترونية مغربية",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOelVhRFY4dkwtU25hdVhfMGN1b05fQ3daNnRHNW5mcXBqNzJQQTd0VFRGdDNtSldLSUdwRC1JUVlGMGNyTWRHQWh5VHhZaWVnNkpnYzdCN2xOdUZEcnlGMVhQeW9OejVPd3g3RGpIcXVDcEJoQlRwY1ZDbFZpbWNQcTdCNlFZS2ZMc2lKMldJZzF3Z09QUi01Y2V2MDFfT3lwV2RKM1pXUGdHZndBWUZfWXJRbkRLY3JHNmZRblBKWDlDZFJ1cEtySFZnWVBmWnh0NTI4SGhLN3ljUzVoNVE4MEViR3MxUDFyekVNRkVVMWp1a251TEU5Y1hKMTEtY1hHU1BJS042b1FXZ0NYX0tHRXlPb1FNYm8yN29YY1l2Ukt4dko5Y1NLR0N4VHhwRHJvQTNnc1NQUU5nMlN6MGRSYjBtZFo2bmlwY2RNb0w1ZG4yUlE?oc=5",
-      "domain": "Hespress - هسبريس جريدة إلكترونية مغربية",
-      "source_url": "https://www.hespress.com",
-      "date": "Mon, 30 Nov 2026 08:32:52 GMT",
-      "local_url": "/article-099c456e4a7d.html"
-    },
-    {
-      "category": "business",
       "title": "مباريات التوظيف بالمغرب 2026.. 48 منصباً آخر أجل اليوم 30 نونبر",
       "description": "آخر أجل للترشيح اليوم 30 نونبر 2026 على 16:30 في 48 منصباً تشمل بنك المغرب و30 منصباً لدى Atlas On Line ومباريات بإقليم بولمان والداخلة.",
       "image": "news-morocco-recruitment-deadline-november-30-2026.svg",
@@ -570,39 +608,6 @@
         "https://www.emploi-public.ma/fr/concours/details/7a067110-eb46-4c15-b12f-bfff189a431c"
       ],
       "date": "2026-11-30T08:30:54+00:00"
-    },
-    {
-      "category": "sports",
-      "title": "وهبي يكشف لائحة اللاعبين المدعوين لمباراتي النيجر",
-      "description": "وهبي يكشف لائحة اللاعبين المدعوين لمباراتي النيجر Assabah",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB1N010bmwyVWs5a2FZSFdKU0wtWmpJZVVGWVNfbS1pak9OYjZnWDJJNGlWZW9PZjktVzhCWlVWWXN0TUhp?oc=5",
-      "domain": "Assabah",
-      "source_url": "https://assabah.ma",
-      "date": "Mon, 30 Nov 2026 06:58:54 GMT",
-      "local_url": "/article-b977d11b6f05.html"
-    },
-    {
-      "category": "technology",
-      "title": "المغرب يغير معادلة التسلح",
-      "description": "المغرب يغير معادلة التسلح Assabah",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE4xVURiZzg4Ukd3c3N5TmY2X3VJUVFxXzd6emVQUjl3QW5Mem9pVmV2S1lzOWJUajQweVhSV0w1X1JfbDZN?oc=5",
-      "domain": "Assabah",
-      "source_url": "https://assabah.ma",
-      "date": "Mon, 30 Nov 2026 06:41:35 GMT",
-      "local_url": "/article-1401f025e426.html"
-    },
-    {
-      "category": "sports",
-      "title": "\"فوتسال المغرب\" يلاعب السعودية",
-      "description": "\"فوتسال المغرب\" يلاعب السعودية Hespress",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPNDF5RGM2dUlhdkpVNC1RVl9XMC1WM1FtNlE2WmE5SFQ5cVdVVTgtZFJudVByVWR2MHV3QmZLX3I2YjVVeW0wWTBDQ19Tb3ZPeWV2ZGNBV3RMOWNOdVdMdGlCeUk1MnE3TGNOUVUteTBDSEJnNDZmcE5oSEJVQWdSMjNCRHFkd2c2ZTl2VjhNQTRjQ3cwR3J0MkNjcGRGa3M2R3h0cnI5MTE5UUNIamJMREhjSXJIWFhCQnRTV0RyTUkybEZGRTJNNnFtT2gyVjVSSE9GRk9jeGw2QU93TENxN2pBTTdaR29pTmg5aFEwSDFyTnViVUJUeWRYNEkxV0VLTzF0YmZYdTZwUUJGajZkYUZ2c1NKQnpVSFpV?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Mon, 30 Nov 2026 05:50:27 GMT",
-      "local_url": "/article-1e6cc071b6e6.html"
     },
     {
       "category": "general",
