@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T11:42:00.449851+00:00",
+  "updated_at": "2026-12-02T19:45:00+00:00",
   "articles": [
     {
       "category": "policy",
@@ -40,15 +40,20 @@
       "local_url": "/article-78d2184c8258.html"
     },
     {
-      "category": "sports",
-      "title": "خلافات داخل \"اليونسكو\" تعرقل مساعي الجزائر للسطو على الزليج المغربي",
-      "description": "خلافات داخل \"اليونسكو\" تعرقل مساعي الجزائر للسطو على الزليج المغربي Hespress",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNQnRVZjhXSWxJYm9zS3hCQlU5TEpuTzNMTG0tSU1QWTdIVlZ1a1hTSFVhdFIwS1Q3YUJ0YnROcEY5c1h2ci02SDZzR0prbEFXbmFINFhQV3FiNDF0ZHQ1cUlVR0d1bTBWYkhUd0hDTnJNMUJvRW5FQjF4aXhVYjlvZkZzRk5fd2h5OHNzaFBtNU51bk03d2VxQTlIZ1FLVkRVXzdMTFhCM3ZrdXZ2eWV4dld2Z2ptUEJFNVJBVzhpbTZEWWVJWmlBOXBYeUxjSzJhWThua2NfbUZKbWhkb21MZmpKd0ZyMFFhQ2tqWnVKaDNLeVpIQjJGeF9Jd2pOcDNQUHNacWtHUE80dEg4RlJta1NpYUFpM05xcmkyamZaMnI2enFqUlVyR1phNU5IRzdvMFZ3NlZfbDVxS1V2V2h2REhfSXNZX2VFMzN3a0ZR?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Wed, 02 Dec 2026 09:05:23 GMT",
-      "local_url": "/article-8749ae1ad48e.html"
+      "category": "policy",
+      "title": "اليونسكو تؤجل البت في ملف الزليج الجزائري بعد اعتراضات واسعة",
+      "description": "قررت لجنة التراث الثقافي غير المادي باليونسكو تأجيل البت في الترشيح الجزائري المتعلق بفن الزليج إلى الخميس 3 دجنبر 2026، بعد نقاشات واعتراضات ومراسلات دبلوماسية، فيما تحرك المغرب للدفاع عن تراثه الحرفي.",
+      "image": "https://e2.hespress.com/wp-content/uploads/2026/11/Zellige.webp",
+      "url": "https://en.hespress.com/150363-unesco-delays-algerias-bid-to-register-moroccan-zellige-amid-growing-objections.html",
+      "domain": "هسبريس / Le360 / اليونسكو",
+      "source_url": "https://en.hespress.com/150363-unesco-delays-algerias-bid-to-register-moroccan-zellige-amid-growing-objections.html",
+      "date": "2026-12-02T14:59:00+00:00",
+      "local_url": "/article-8749ae1ad48e.html",
+      "source_urls": [
+        "https://en.hespress.com/150363-unesco-delays-algerias-bid-to-register-moroccan-zellige-amid-growing-objections.html",
+        "https://le360-le-360-anglais-prod.web.arc-cdn.net/culture/zellige-unesco-defers-decision-on-algerias-bid-amid-deep-divisions_JMXLP2KSNJHSNNKGTWCUWIB2C4/",
+        "https://www.unesco.org/en/intangible-cultural-heritage/committee-2026"
+      ]
     },
     {
       "category": "sports",
