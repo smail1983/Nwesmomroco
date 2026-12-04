@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#102b46"/><stop offset="1" stop-color="#087f5b"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#bg)"/><circle cx="600" cy="280" r="170" fill="#fff" opacity=".08"/>
+<path d="M260 150h150v330H260z" fill="#c1272d"/><path d="M790 150h150v330H790z" fill="#de2910"/>
+<path d="M335 255l22 68-57-42h70l-57 42z" fill="#006233"/><path d="M865 255l22 68-57-42h70l-57 42z" fill="#ffde00"/>
+<rect x="455" y="170" width="290" height="290" rx="28" fill="#fff" opacity=".12" stroke="#fff" stroke-width="4"/>
+<path d="M520 240h160v38H520zm20 55h120v100H540z" fill="#fff" opacity=".9"/><path d="M495 400h210v18H495z" fill="#fff"/>
+<text x="600" y="525" fill="#fff" font-size="42" text-anchor="middle" font-family="Arial">المغرب والصين</text>
+<text x="600" y="575" fill="#e7f5ee" font-size="28" text-anchor="middle" font-family="Arial">تعاون أمني وتقني</text></svg>
