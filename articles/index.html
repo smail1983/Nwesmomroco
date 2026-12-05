@@ -62,7 +62,7 @@ function dedupeByUrl(items){
 function render(cat='all'){
   const items=cat==='all'?all:all.filter(a=>categoryOf(a)===cat);
   if(!items.length){box.innerHTML='<div class="status">لا توجد مقالات في هذا التصنيف.</div>';return;}
-  box.innerHTML=items.map(a=>`<article class="card"><img src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy"><div class="card-body"><span class="tag">${esc(labels[categoryOf(a)])}</span><h2>${esc(a.title)}</h2><p>${esc(a.description||'')}</p><div class="date">${esc(a.date||'')}</div><a class="read" href="${esc(urlFor(a.url||a.local_url))}">اقرأ المقال ←</a></div></article>`).join('');
+  box.innerHTML=items.map(a=>`<article class="card">${a.image?`<img src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy">`:``}<div class="card-body"><span class="tag">${esc(labels[categoryOf(a)])}</span><h2>${esc(a.title)}</h2><p>${esc(a.description||'')}</p><div class="date">${esc(a.date||'')}</div><a class="read" href="${esc(urlFor(a.url||a.local_url))}">اقرأ المقال ←</a></div></article>`).join('');
 }
 async function load(){
   try{
