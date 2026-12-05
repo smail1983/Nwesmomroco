@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-05T07:38:35.963697+00:00",
+  "updated_at": "2026-12-05T08:17:05.505977+00:00",
   "articles": [
+    {
+      "category": "business",
+      "title": "مباراة NARSA 2026.. 103 مناصب للتقنيين والمهندسين والمتصرفين",
+      "description": "أعلنت الوكالة الوطنية للسلامة الطرقية عن ثلاث مباريات توظيف تضم 103 مناصب: 87 تقنياً و8 مهندسين و8 متصرفين. آخر أجل للترشيح 11 دجنبر 2026 على الساعة 16:30، والاختبارات الكتابية يوم 20 دجنبر.",
+      "image": "narsa-103-jobs-december-2026.svg",
+      "url": "https://www.emploi-public.ma/fr/concours/details/0d716556-17a8-4074-95ba-961ba8c6749c",
+      "local_url": "/article-narsa-103-jobs-december-2026.html",
+      "domain": "بوابة التشغيل العمومي / BonMaroc / NewsMorocco",
+      "source_url": "https://www.emploi-public.ma/fr/concours/details/0d716556-17a8-4074-95ba-961ba8c6749c",
+      "source_urls": [
+        "https://www.emploi-public.ma/fr/concours/details/0d716556-17a8-4074-95ba-961ba8c6749c",
+        "https://www.emploi-public.ma/fr/concours/details/e70e4e8c-881d-4be3-92b2-88f427700bab",
+        "https://www.emploi-public.ma/fr/concours/details/47766705-425e-4a10-a1bd-406204830b2c",
+        "https://bonmaroc.com/concours-narsa-103-postes/"
+      ],
+      "date": "2026-12-05T08:15:00+00:00"
+    },
     {
       "category": "policy",
       "title": "انعقاد الدورة الثانية لمؤتمر \"AI:Casablanca\" يوم 16 دجنبر حول مستقبل العمل في عصر الذكاء الاصطناعي",
@@ -24,7 +41,7 @@
       "local_url": "/article-dfe12d3e0f02.html"
     },
     {
-      "category": "policy",
+      "category": "international",
       "title": "نحو مائة دبلوماسي معتمد بالمغرب في زيارة للمستشفى الجامعي الدولي محمد السادس بالرباط",
       "description": "نحو مائة دبلوماسي معتمد بالمغرب في زيارة للمستشفى الجامعي الدولي محمد السادس بالرباط | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
@@ -200,17 +217,6 @@
       "local_url": "/article-d6c47dc036da.html"
     },
     {
-      "category": "policy",
-      "title": "الدار البيضاء.. المهرجان الدولي لفن الفيديو يختتم دورته الـ32 على إيقاع الابتكار والإبداع الرقمي",
-      "description": "الدار البيضاء.. المهرجان الدولي لفن الفيديو يختتم دورته الـ32 على إيقاع الابتكار والإبداع الرقمي | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMimAVBVV95cUxPbzRzZ1pZRDhsMmY3Y21YSld6WktGSUhhT19EUm9jLWVOeUtHN3hTRVVKb0NJYV9hTmFtbkExYWpTbkRfaFpzcWRpMXJaWVNxcFEzaHRpZllPa255VGZ5T3JGOEFXcjRYeXplLTVJNXpZejYxZm5UOWFVNDc1X3U2VXJVTC1qT2g2SC1lRl96ektYdkxFOUgtamw5S2w4TnloX0lnczNUYVFxOHRQZkhFMmFVV0piUEVSU0RiSm5wM1M1RkZiS3NNLTE3TVFwV09qMUVPMDNJSkJwTEZURHhFbDBQYWdBRjBxOXhsWi0wNTh4bGFKX3psVWNHRGRrdlF5MzVMdFpYSnBkTUl4RFpld1JlSHJicXgyMWo0Z1QycDJnNmZIVV91LWNiSmFxbVhTMUJXYlJNZ3lWWjlzclV0eDVhRmNDc2RxR2ptdGpIc01Qc1paLXBsc2hENXkyeXFNbW5WWjNnSVU3eW54RDBLLTU4b1IwUEdKTEtOV1RWWGd0SzUtN0hqYXpIc1JOdTU0elg5amUzMWh1QVpaZ2lhdEFURE5YY05FVUliaG1Da2ZJTmdFeTRXd0RZZTBTWHg4OHFJTVFCVmdLa1QzVmp1d1dXUVZPOW1aRUVBVVlBQUdRYUdSRHE0WG1UQXlKVl9JYmpTd1dZSDc2SHYzLUxEWWpyaXJ2TlUzc1cyVkdQRFd4WFJGdFRGcnZ1ZGphR2dPbWxwclFfNFVmQ3dJbkJITklnNU83bnRnTFdqZzcyTGFrb1ZxWnZKd3NrcWRWdDUtLURYeXBqdkJzVVZDd1NxUmRWVjNQcFFiOXhGd2MwV1VLX1J5U09YcTdBeXg4YUlXYkJ0Tmpkb2dLLWZxaFdiZUs0R0NmVHZ5?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://mapnews.ma",
-      "date": "Fri, 04 Dec 2026 14:25:53 GMT",
-      "local_url": "/article-a24d0adaa525.html"
-    },
-    {
       "category": "general",
       "title": "البرد يرافق المغاربة خلال الأسبوع المقبل",
       "description": "البرد يرافق المغاربة خلال الأسبوع المقبل Hespress - هسبريس جريدة إلكترونية مغربية",
@@ -255,7 +261,7 @@
       "local_url": "/article-647759ed1fbd.html"
     },
     {
-      "category": "sports",
+      "category": "policy",
       "title": "الطفرة الكروية بالمغرب ثمرة رؤية ملكية استشرافية انطلقت منذ 15 عاما (عبد السلام وادو)",
       "description": "الطفرة الكروية بالمغرب ثمرة رؤية ملكية استشرافية انطلقت منذ 15 عاما (عبد السلام وادو) | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
@@ -297,6 +303,17 @@
       "source_url": "https://www.mapnews.ma",
       "date": "Fri, 04 Dec 2026 11:06:43 GMT",
       "local_url": "/article-468238ef8beb.html"
+    },
+    {
+      "category": "general",
+      "title": "تابعوا على المباشر مراسم تكريم ضحايا الهجوم العنصري الذي وقع في مدينة تراب غرب باريس",
+      "description": "تابعوا على المباشر مراسم تكريم ضحايا الهجوم العنصري الذي وقع في مدينة تراب غرب باريس France 24",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiygZBVV95cUxQcmJFdkozVXdPVldyMzJ0R1VxMnFRYWJUVEs2elZ2cnRsU2lrQU5ZME5ldUtEdXdpZjU5RkFldmlWampIWFhEQkxXRkNlaUZjQ1BUeHk0SlBFNFVpZXVnQWEwdk1RSVB4NHF1U1B6Qmh0Y3h0VHJpVXRYOVpoNHJIOE5KNkROcHJ3UVBtaDNqc1FQazd5b01FbURZVGFDSks3dUVPYnpsMmQ1ektLT3NhS05PR3R4RVpxdDFMVFdDRzhpRTFoS3pfSFdIRlFLUnM0RkVLejFXaXlsUWdCYlRXTGwwWk1MbzhuSE1xVnZTS1JNOEZCYnV3R2prdDJ4Vkl4aGpEWG9sYTIwUGdBUXhidUVOXzJvem81RXk3Z1M3NjZLUEUzeHkzN3pKWmpTRGtjU2laMHJ1QS1CNW42TmJnWEVtcjdTU3diUHVQNHhpYnhJSVRUTlZCTXZybDZGdGRZLTRReUxsSVFJYVl5bHRPZ1lhN3hIajVxMmdpTXMyeFBkUGtjTDV5dVlwSVh4cW1OUHNFT3E3d0d4dkNWOXktSHhkd0NsR2xScG16bDFCdlpjWU5UZnlZSUFBZUNGWUp2S2dhMW9LaXc0WWpyNWs3Z1NXWjk1eHRoNFFrZEVwSzIzTU83cW11dUhFekw0bktkdDU0WDZDTTZfdUp1Z2M3TldPdnlQV1ZhMlMyc3JzQUF5SlBYMEJYSDhJa1NwcmFJaWRBZTl5NjNhc1VHYi1zNndYaHhKRzh3alJ2cmQtb2xQVG9xOWdCMnlPVHlQalZYQWZQdkxIcEY3cHJDdXpWb2JOSHNiWXhsTVlRdHpiMGMyZVlUWVc0TjBXdHZPQWcxVU94TEVLczdsTVNiLUs4OFhzamhLYklKbno3ZWhydGJsMVdLNWQ1QzZ2eVJTXzRuZDhQbGxXTzlvckFfdUNjZTIyVXREcW1TaWk4dW1GTFlvNWFyYVlLVzFfNmJSV3F1SXQzalg3VXM3cXl5UUVrcDRBVlYzeTNZdVpwYlJBX2ZxeTcxcW8wSHlzekQxWi14NlNYU0pBblBtdzMyblREVDkzeVM0Rl94MVFoWkNPa2dYVFNrVVEyck53TjI1NjV2RW4xODlraDdtZw?oc=5",
+      "domain": "France 24",
+      "source_url": "https://www.france24.com",
+      "date": "Fri, 04 Dec 2026 09:27:55 GMT",
+      "local_url": "/article-0d394cf856ae.html"
     },
     {
       "category": "policy",
@@ -393,6 +410,17 @@
       "local_url": "/article-5333fca31673.html"
     },
     {
+      "category": "policy",
+      "title": "مجلس المستشارين يصادق بالأغلبية على مشروع قانون المالية لسنة 2027 | Page 2 | MAP",
+      "description": "مجلس المستشارين يصادق بالأغلبية على مشروع قانون المالية لسنة 2027 | Page 2 | MAP | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMisgRBVV95cUxPemc0aVIwdERKY2hQTVkwZGRXc3J0T1NjeDgtOXpMMjZHd3B4RXFoRW9KWGR2LTZic1pUM2FKVUJvVWg4RTVGWG5NS0RqdGM5SWtXNG5SZmxjY1pkU1c3UXVsNVNTMjZsdHRZMXJTQy00eGZTcFFwM3FiNFJuT0t4NGVYcXktZDdNVVIyN09QMGZ0QWFCYzByOWJqaVZkVE40SnhEYUZnTnZ2RkNsRFhtOWtrNDNZVG5BNjVPVUVGRU00ZmNQLUJiaGNwa2MwUDFEUHpZdVpfdFQwZDR6M0FwYUVTRHdXa2F1dDRISlhZLVIwN0tJSjFSbFV0OUI2U3hqMi1LLXhGWEQ0LVBOdFA4Y2tGdDF0SmxkeUo3Ulp5VlZWMkd3ZGM5ZldrT0w1VW1GNjVWSzd3RGU0WHNMYkF0UFhicUhvSnJZMlFaWEo0ZW03VVZIcXlNeG5teGt2dHBkQ0tyMDJUc2FsTzQ4WFBud2piUWI0VkR2d0VQWVJnZHVKT3l0d3g0LXp6ZFA0eFBXNE9XeS1vRUViMjZrd25sLUczZjg3OWlSb0x3M0RjLWwwRHdzMUVrZ2YyVG94d05CcUgzOUgyQVpWS3l5bFg3QzFvSVg5WXFyd045SzBpX3M1UVRkb01NZWhyMWl5R3ZYeHJVemVVQjNqYzZvOUpzVlBEZi1jc0cwRmxDeTVmUEVfTlAzUHVOWXNPVEMtcHJ5YXNvel91OFgyQ0QyUXh4d1FB?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Thu, 03 Dec 2026 23:49:31 GMT",
+      "local_url": "/article-712a7f9a3d7b.html"
+    },
+    {
       "category": "sports",
       "title": "مونديال 2030: تفاصيل يوم ماراثوني للفيفا بالدار البيضاء",
       "description": "مونديال 2030: تفاصيل يوم ماراثوني للفيفا بالدار البيضاء سبورت Le360",
@@ -446,28 +474,6 @@
       "source_url": "https://www.hespress.com",
       "date": "Thu, 03 Dec 2026 20:32:07 GMT",
       "local_url": "/article-1e6cc071b6e6.html"
-    },
-    {
-      "category": "technology",
-      "title": "Sommet \"Adopt AI\" à Paris : M. Rahhou présente la stratégie et l’offre du Maroc en matière d’Intelligence artificielle",
-      "description": "Sommet \"Adopt AI\" à Paris : M. Rahhou présente la stratégie et l’offre du Maroc en matière d’Intelligence artificielle 2M.ma",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX1c1Q2lBUTJZVm14QUlDQU5oNFlyQ3JPVVdlZDE3dDAybzU3WVR0RTNyMHFvdkM0Mng3LUt5MjRsamstQlRjRUdrdmtYLU9YUGRHY3lMQ0tYLUFvRVROSXcyZnNFZDFycjZYWjRLU3I0bFVxR2M2N1dwa1NpN1lhS3UtaTFHQWN4bDlUS2lObUlyZ0ROVGRwVWlDYmlLZ210N1F1Rlk0SDJyMFVTS1Q0Zg?oc=5",
-      "domain": "2M.ma",
-      "source_url": "https://2m.ma",
-      "date": "Thu, 03 Dec 2026 19:45:10 GMT",
-      "local_url": "/article-35cb055c5738.html"
-    },
-    {
-      "category": "technology",
-      "title": "بقيادة جلالة الملك، المغرب يعمل على النهوض بطب رفيع المستوى، متاح للجميع ومنفتح على إفريقيا (البروفيسور بليمني)",
-      "description": "بقيادة جلالة الملك، المغرب يعمل على النهوض بطب رفيع المستوى، متاح للجميع ومنفتح على إفريقيا (البروفيسور بليمني) | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMiwgVBVV95cUxPUUpBSE82azUxWnhhRFR5TlpaZEYyY05sZVN3dlZIUmo4dlpvTk9ZcnBsWGVKQ2xZS2xxektUTDZGR1RjalZlYXFhSXRUa3JUc2dlLVNqeXpSMHBRS0dkdUdURC1ESVdfSVp6S1Nrdm1uLTNYcDZIbkZCX2NMNm1DRU1WTXJpc0V5RXhRUWdtOUh0alpBQll3SmlXRWloQ2R2c0poZ3MzNW5tMjBzNVBoUHIyT1lFQ25jd3pDSXFfUFBCWEZaM0x3bkNaRFBVaEhOLVZhX01jNGx6bGhWcHptcDdxcDlodzNWbmpPM3Nubk5KSHFPRVdTZXN2cWRyaTlRVDAwbFhRUXRKdWszUTJUWk5zNGlPRExQQlNILWdVcV9jT3BSQnJPTUFPczJlNDRlTmZxdThKMDJrZkRRLXg4WjhaNnM1cE9xSEFIaDBRZVg4LU1QZnNyVi1GNmZiVHNPUFhTUDdOMGYxeUJiVHdRWUs4cnpCYWdQYWxBaU5xQ2xnNzBKTk5xVVZpSElUeXR1WkRtYkRiRlRpZThTYnhWT0ZYX3VYLWJEdjNGYUNyRWdoUHVxRWc5WVA1VkdnMHhheXNVSDhrWTBUZ0R3RmJ2OW9ybFpQZ3VrNG9MREhzaE1CRUx6S0VLNTZWWC1mZS1TdGtIM21WQzZ3cG9KS2xvZ05GX3NYVEpxRmE3MTZRUy1GdFBmU3pfVEV5SFpQaWNIYzUxbEpRRHVWUGxhZFFUZGVleEVNcGtoV2FZenlXX3JEcE0zcnJPSVJZOE42d3FKeV82ajN2Qk5Bc0FNV0pnazdmQ2RwYnhqbHNFSHFNUmlNc0ZWd2d0RWIxbkdycUU1Q3ZXazlnUXFYTHNzQnRTZWxIUS1uSjRGT2lHN3N1ZTJsOXUzRkstenlyZlJEcDNCNkE1VXF0VXRvdXY0MmFBbEJ3?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Thu, 03 Dec 2026 19:25:49 GMT",
-      "local_url": "/article-20b1fcaf1182.html"
     },
     {
       "category": "general",
@@ -525,17 +531,6 @@
       "local_url": "/article-095e0be76b9a.html"
     },
     {
-      "category": "technology",
-      "title": "السيد رحو يستعرض بباريس استراتيجية وعرض المغرب في مجال الذكاء الاصطناعي",
-      "description": "السيد رحو يستعرض بباريس استراتيجية وعرض المغرب في مجال الذكاء الاصطناعي 2M.ma",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOby12Rk9HWDViU25OZU82emFOci1SdDhXN1c1T29Xa093d256YzZfS25JX0lrMlNISDhSRTVTeWtqdVVYLUhtQl9USFdGZTkwb2wyMGNKSGhNT2tyZmk3LW1KR01sdS1WdHZsMVdMSHVMZzZnUDhlaUZJenRSOUViTk1HNkNsX215VUxpNzcwbTg3d3VnQkJOTnBmUmhQdlRCVHBGb0N5NWt6bXdQUElmYml4clFoelBTaTl3VHh4b3l1Zng2M2M5aGpaZjhkazlMeUpiVjVlV0pxTzl1aDM4dTBLNXktdzZmSTRrXzc5ekoxY2RxT2YzczE5UkNqZVNnLUFzbXNXb1AwX1hEbDJkM2ViZm15aDhxaFhLZGhody16cUx6T0x5UmZrbTk1UFJNVzRKdUkzdzJOZWhXU1dYSFhLSUJMcUI4RThJalBNZzd2TXZ1ZGJsVzhXa3BTQmV3Q3ZKMGp6eHprcHBkdGFDcVNKZEM2VmtwRE1IdHh5eTllSEZ2bkU2RmJwOVAxODllVFA5aENNQ21PbHJSYm5aRnZ1eVZRQ3hvaFFIUG9meTlrRHRJV3RKLWhhNmVlbE5vWTBVRHcwNUxINk9wcmF5M0FNME1Rem10d0xuUzVIaW9MNnpaRmhaUTR5cndGcEFKcmc?oc=5",
-      "domain": "2M.ma",
-      "source_url": "https://2m.ma",
-      "date": "Thu, 03 Dec 2026 14:15:00 GMT",
-      "local_url": "/article-a12ec0e8fc5a.html"
-    },
-    {
       "category": "business",
       "title": "بعد 100 يوم من عملية \"المنبوذ الاقتصادي\".. إيران بين الحصار الأمريكي والاختناق المعيشي",
       "description": "بعد 100 يوم من عملية \"المنبوذ الاقتصادي\".. إيران بين الحصار الأمريكي والاختناق المعيشي France 24",
@@ -567,6 +562,17 @@
       "source_url": "https://mapnews.ma",
       "date": "Thu, 03 Dec 2026 09:28:34 GMT",
       "local_url": "/article-3a89f586bef6.html"
+    },
+    {
+      "category": "business",
+      "title": "الاتحاد العام لمقاولات المغرب يطلق مباحثات ببروكسيل حول مستقبل الشراكة الاقتصادية مع الاتحاد الأوروبي",
+      "description": "الاتحاد العام لمقاولات المغرب يطلق مباحثات ببروكسيل حول مستقبل الشراكة الاقتصادية مع الاتحاد الأوروبي 2M.ma",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMigARBVV95cUxOa3Q2QlktcTBBemNFNkM0T0NXWDhtQzZuUHVZNF9hdDBSWTdiTmY3NWF1WnBiSnBmWExZWk1ScGJMZGNieXFVcGxrTHFUOGRGVEFsUW5oVzZ2cHRlR0ZFZ3M2VDBXdHVOVkNhZGhXWDhMb1lCUjJtOExRVjVfT3BBQkNXWld1cUY0aWRfakgyaDM4OW9vU3FXT0thNUM3WUk4QTA3aDk5SGRCNENQcEYtQWtleG5HVFpVT3NMU0syNzlrcXhyUEd0dll5aWJ1dmZ5UWo2ajJrV2hYbHZOeHNHQ1ZidVJ1SExWQVNnWUluWlFNX1lTZGo3S0J5Z21vWF9HNjFzS01YTjAxWXFLWUIxSmEzUnBFUDZtbEc3bW5RTUtTbzV0MUd2SEMwWFNTUnNTTGU2WHZEaGNQTTBITTRic0hyY3FvZnFGTENqWl95MENJMWVJSWI4UHVrNUxnekhWeTJiSUFKY1ZqRmw1eUhILWNwUUFRelBVNC0yalN3dURROVZFV3dOcmE2d0lOdnJ2clRvN0ZhVEdBYjcwbWFxTDZYNkZ5dEVaRnpMN2xLMmppS09yaVprbGRUVlMwUmVnTkduT3Q5eWhGMnBvemE3NFlyb3Fxck1xcnhPWWZuMHlURU5TRHJlNVVwbm5TODUxbEticUJJb1NkWG1oS1lFdA?oc=5",
+      "domain": "2M.ma",
+      "source_url": "https://2m.ma",
+      "date": "Thu, 03 Dec 2026 09:00:00 GMT",
+      "local_url": "/article-812eccfa6dac.html"
     },
     {
       "category": "policy",
