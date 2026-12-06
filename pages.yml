@@ -1,0 +1,93 @@
+name: Update NewsMorocco Feed
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+  schedule:
+    # Refresh Moroccan news 4 times every day.
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-feed
+  cancel-in-progress: false
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Fetch latest Moroccan breaking news
+        run: python fetch-news.py
+
+      - name: Build permanent article archive
+        run: python build-archive.py
+
+      - name: Repair SEO metadata and rebuild canonical sitemap
+        run: python seo_maintenance.py
+
+      - name: Validate scripts and generated sitemaps
+        run: |
+          python -m py_compile fetch-news.py build-archive.py seo_maintenance.py
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          for name in ("sitemap.xml", "sitemap-news.xml"):
+              ET.parse(name)
+              print(f"Valid XML: {name}")
+          PY
+
+      - name: Normalize canonical hostname
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          old = "https://nwesmomroco.com"
+          new = "https://www.nwesmomroco.com"
+          files = [p for pattern in ("*.html", "**/*.html", "*.json", "*.xml") for p in Path(".").glob(pattern) if ".git" not in p.parts]
+          changed = 0
+          for path in files:
+              if not path.exists():
+                  continue
+              text = path.read_text(encoding="utf-8", errors="ignore")
+              updated = text.replace(old, new)
+              if updated != text:
+                  path.write_text(updated, encoding="utf-8")
+                  changed += 1
+          print(f"Normalized canonical hostname in {changed} files.")
+          PY
+
+      - name: Install Monetag Light tag
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          old_tag = "<script>(function(s){s.dataset.zone='12159035',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>"
+          tag = "<script>(function(s){s.dataset.zone='12159034',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>"
+          changed = 0
+          for path in Path('.').rglob('*.html'):
+              if '.git' in path.parts:
+                  continue
+              text = path.read_text(encoding='utf-8', errors='ignore')
+              updated = text.replace(old_tag, tag)
+              if tag not in updated and '</head>' in updated:
+                  updated = updated.replace('</head>', tag + '\n</head>', 1)
+              if updated != text:
+                  path.write_text(updated, encoding='utf-8')
+                  changed += 1
+          print(f"Installed Monetag Light tag in {changed} HTML files.")
+          PY
+
+      - name: Save generated news feed, article pages, archive and sitemap
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- '*.html' news.json articles-index.json sitemap.xml sitemap-news.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh NewsMorocco feed, archive and sitemaps"
+            git push
+          else
+            echo "No canonical, news feed, or Monetag changes."
+          fi

@@ -193,7 +193,8 @@ def write_article_page(article):
             parsed = parsed.replace(tzinfo=timezone.utc)
         published = parsed.astimezone(timezone.utc).isoformat()
     except Exception:
-        published = datetime.now(timezone.utc).isoformat()
+        # Never invent a publication date when the source feed date is invalid.
+        published = ""
 
     # Short RSS-only pages should remain discoverable through links, but not enter
     # Google's index until an editor adds meaningful original reporting.
@@ -207,7 +208,7 @@ def write_article_page(article):
         "headline": title,
         "description": description[:300],
         "image": [image],
-        "datePublished": published,
+        **({"datePublished": published} if published else {}),
         "dateModified": modified,
         "inLanguage": "ar",
         "articleSection": article.get("category", "أخبار"),
@@ -231,7 +232,7 @@ def write_article_page(article):
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description[:200] or title)}">
 <meta property="og:image" content="{esc(image)}">
-<meta property="article:published_time" content="{esc(published)}">
+{f'<meta property="article:published_time" content="{esc(published)}">' if published else ''}
 <meta property="article:modified_time" content="{esc(modified)}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{esc(title)}">
