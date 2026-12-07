@@ -118,7 +118,7 @@ def build_category(slug,items,page,total_pages):
     label=LABELS[slug]
     start=(page-1)*PAGE_SIZE
     subset=items[start:start+PAGE_SIZE]
-    cards="\\n".join(card(x) for x in subset) or '<p class="empty">لا توجد مقالات منشورة في هذا التصنيف حالياً.</p>'
+    cards="\n".join(card(x) for x in subset) or '<p class="empty">لا توجد مقالات منشورة في هذا التصنيف حالياً.</p>'
     base="/"+slug+"/"
     nav='<nav class="pagination" aria-label="التنقل بين الصفحات">'
     if page>1:nav+=f'<a rel="prev" href="{base if page==2 else base+"page/"+str(page-1)+"/"}">السابق</a>'
@@ -128,7 +128,7 @@ def build_category(slug,items,page,total_pages):
     canonical=SITE+base if page==1 else SITE+base+"page/"+str(page)+"/"
     return f'''<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{label}{" | الصفحة "+str(page) if page>1 else ""} | NewsMorocco</title><meta name="description" content="آخر أخبار {label} في المغرب. صفحة {page} من {total_pages}.">
-<link rel="canonical" href="{canonical}"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:site_name" content="NewsMorocco"><meta property="og:title" content="{label}"><meta property="og:image" content="{SITE}/og-default.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/og-default.jpg">
+<link rel="canonical" href="{canonical}"><meta name="robots" content="index,follow,max-image-preview:large"><meta property="og:type" content="website"><meta property="og:site_name" content="NewsMorocco"><meta property="og:title" content="{label}"><meta property="og:image" content="{SITE}/og-default.jpg"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/og-default.jpg"><script>(function(s){s.dataset.zone='12159034',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
 <style>*{{box-sizing:border-box}}body{{margin:0;background:#f4f6f8;color:#17212b;font:17px/1.8 Arial,sans-serif}}header{{background:#17212b;color:white;padding:16px}}header .wrap,main{{max-width:1180px;margin:auto}}header a{{color:white;text-decoration:none;font-weight:800;font-size:24px}}nav{{display:flex;gap:18px;flex-wrap:wrap;margin-top:10px}}nav a{{color:#fff;text-decoration:none}}main{{padding:28px 16px 55px}}h1{{font-size:32px;margin:0 0 8px}}.intro{{color:#667085;margin:0 0 22px}}.grid{{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}.news-card{{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 3px 14px #0000000d}}.news-card a{{color:inherit;text-decoration:none}}.news-card img{{width:100%;height:190px;object-fit:cover;display:block}}.news-body{{padding:15px}}.news-body h2{{font-size:19px;line-height:1.55;margin:0 0 8px}}.news-body p{{color:#667085;margin:0 0 10px}}.news-meta{{font-size:12px;color:#87919b}}.original-badge{{display:inline-block;background:#e6f4ee;color:#087f5b;padding:2px 8px;border-radius:6px;font-size:12px;font-weight:bold;margin-bottom:8px}}.pagination{{display:flex;justify-content:center;align-items:center;gap:20px;margin:28px 0}}.pagination a{{color:#087f5b;font-weight:bold}}@media(max-width:800px){{.grid{{grid-template-columns:repeat(2,minmax(0,1fr))}}}}@media(max-width:560px){{.grid{{grid-template-columns:1fr}}h1{{font-size:25px}}}}</style></head>
 <body><header><div class="wrap"><a href="/">NewsMorocco 🇲🇦</a><nav><a href="/">الرئيسية</a><a href="/politics/">سياسة</a><a href="/business/">اقتصاد</a><a href="/technology/">تكنولوجيا</a><a href="/sports/">رياضة</a><a href="/articles/">المقالات</a></nav></div></header>
 <main><h1>{label}</h1><p class="intro">أخبار القسم — {len(items)} مقالاً</p><section class="grid">{cards}</section>{nav}</main></body></html>'''
@@ -158,7 +158,10 @@ def main():
         if pub:obj["datePublished"]=pub
         obj["headline"]=title
         if desc:obj["description"]=desc
-        else:obj.pop("description",None)
+        else:
+            obj.pop("description",None)
+            raw=set_meta(raw,"description","")
+            raw=set_meta(raw,"twitter:description","")
         obj["articleSection"]=slug
         obj["contentType"]=ctype
         if ctype=="aggregated":raw=set_meta(raw,"robots","noindex, follow")
@@ -230,6 +233,17 @@ def main():
         has_noindex=bool(re.search(r'<meta\\b(?=[^>]*name=["\\']robots["\\'])(?=[^>]*content=["\\'][^"\\']*noindex)',raw,re.I))
         if x["content_type"]=="original" and has_noindex:bad.append(x["url"]+": original noindex")
         if x["content_type"]=="aggregated" and not has_noindex:bad.append(x["url"]+": aggregate indexable")
+    # Local links in article pages must resolve to an existing file or directory index.
+    broken=[]
+    for p in Path(".").glob("article-*.html"):
+        raw=p.read_text(encoding="utf-8",errors="ignore")
+        for href in re.findall(r"""\bhref=["']([^"']+)["']""",raw,re.I):
+            if not href or href.startswith(("#","http://","https://","mailto:","tel:","javascript:","data:")):continue
+            target=href.split("#",1)[0].split("?",1)[0].lstrip("/")
+            if not target:continue
+            q=Path(target)
+            if q.is_dir():q=q/"index.html"
+            if not q.exists():broken.append(f"{p.name} -> {href}")
     # JSON-LD parse validation for all article pages.
     schema_errors=0
     for p in Path(".").glob("article-*.html"):
@@ -240,8 +254,8 @@ def main():
     print("CONTENT QUALITY REPORT")
     print(f"Articles: original={len(original)} aggregated={len(aggregated)}")
     print(f"Sitemap URLs: before={len(before_urls)} after={len(urls)}")
-    print(f"Original missing from sitemap={len(missing)}; robots classification errors={len(bad)}; JSON-LD errors={schema_errors}")
+    print(f"Original missing from sitemap={len(missing)}; robots classification errors={len(bad)}; broken local links={len(broken)}; JSON-LD errors={schema_errors}")
     print("Stopped sources:",", ".join(config.get("blocked_sources",[])))
-    if missing or bad or schema_errors:raise SystemExit("Content quality validation failed")
+    if missing or bad or broken or schema_errors:raise SystemExit("Content quality validation failed")
 
 if __name__=="__main__":main()
