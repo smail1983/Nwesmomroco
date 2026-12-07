@@ -3,7 +3,6 @@ name: Build NewsMorocco SEO pages
 on:
   push:
     branches:
-      - main
       - seo/newsroom-technical-seo-2026-12
   workflow_dispatch:
 
