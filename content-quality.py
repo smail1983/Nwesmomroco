@@ -145,10 +145,10 @@ def main():
     for path in sorted(Path(".").glob("article-*.html")):
         raw=path.read_text(encoding="utf-8",errors="ignore")
         obj=schema_for(raw)
-        hm=re.search(r"<h1\\b[^>]*>(.*?)</h1>",raw,re.I|re.S)
-        tm=re.search(r"<title\\b[^>]*>(.*?)</title>",raw,re.I|re.S)
+        hm=re.search(r"<h1\b[^>]*>(.*?)</h1>",raw,re.I|re.S)
+        tm=re.search(r"<title\b[^>]*>(.*?)</title>",raw,re.I|re.S)
         title=clean_title(hm.group(1) if hm else (tm.group(1) if tm else path.stem))
-        title=re.sub(r"\\s*\\|\\s*NewsMorocco\\s*$","",title,flags=re.I)
+        title=re.sub(r"\s*\|\s*NewsMorocco\s*$","",title,flags=re.I)
         desc=meta_value(raw,"description") or str(obj.get("description",""))
         if clean(title).casefold()==clean(desc).casefold():desc=""
         source=source_from(raw,obj)
@@ -169,19 +169,19 @@ def main():
             robots=meta_value(raw,"robots")
             if "noindex" in robots.lower():raw=set_meta(raw,"robots","index, follow, max-image-preview:large")
         # Display title cleanup; body paragraphs remain untouched.
-        raw=re.sub(r"(<h1\\b[^>]*>).*?(</h1>)",lambda m:m.group(1)+html.escape(title)+m.group(2),raw,count=1,flags=re.I|re.S)
-        raw=re.sub(r"(<title\\b[^>]*>).*?(</title>)",lambda m:m.group(1)+html.escape(title+" | NewsMorocco")+m.group(2),raw,count=1,flags=re.I|re.S)
+        raw=re.sub(r"(<h1\b[^>]*>).*?(</h1>)",lambda m:m.group(1)+html.escape(title)+m.group(2),raw,count=1,flags=re.I|re.S)
+        raw=re.sub(r"(<title\b[^>]*>).*?(</title>)",lambda m:m.group(1)+html.escape(title+" | NewsMorocco")+m.group(2),raw,count=1,flags=re.I|re.S)
         if pub:
             visible=date_ar(pub)
-            raw=re.sub(r'(<div\\b[^>]*class=["][^"]*meta[^"]*["][^>]*>).*?(</div>)',lambda m:m.group(1)+html.escape(source+(" • "+visible if visible else ""))+m.group(2),raw,count=1,flags=re.I|re.S)
+            raw=re.sub(r'(<div\b[^>]*class=["][^"]*meta[^"]*["][^>]*>).*?(</div>)',lambda m:m.group(1)+html.escape(source+(" • "+visible if visible else ""))+m.group(2),raw,count=1,flags=re.I|re.S)
         raw=upsert_schema(raw,obj)
         path.write_text(raw,encoding="utf-8")
         # de-duplicate by normalized cleaned headline, preserving first/latest article.
-        key=re.sub(r"[^\\w\\u0600-\\u06ff]+"," ",title.casefold()).strip()
+        key=re.sub(r"[^\w\u0600-\u06ff]+"," ",title.casefold()).strip()
         if key in titles:continue
         titles[key]=path.name
         image=""
-        im=re.search(r'<img\\b[^>]*src=["]([^"]+)["]',raw,re.I)
+        im=re.search(r'<img\b[^>]*src=["]([^"]+)["]',raw,re.I)
         if im:image=html.unescape(im.group(1))
         if image and image.startswith("/"):image=SITE+image
         item={"title":title,"description":desc,"url":"/"+path.name,"image":image,"date":pub,"source":source,"content_type":ctype,"category":slug}
@@ -240,7 +240,7 @@ def main():
     bad=[]
     for x in pages:
         raw=Path(x["url"].lstrip("/")).read_text(encoding="utf-8",errors="ignore")
-        has_noindex=bool(re.search(r'<meta\\b(?=[^>]*name=["]robots["])(?=[^>]*content=["][^"]*noindex)',raw,re.I))
+        has_noindex=bool(re.search(r'<meta\b(?=[^>]*name=["]robots["])(?=[^>]*content=["][^"]*noindex)',raw,re.I))
         if x["content_type"]=="original" and has_noindex:bad.append(x["url"]+": original noindex")
         if x["content_type"]=="aggregated" and not has_noindex:bad.append(x["url"]+": aggregate indexable")
     # Local links in article pages must resolve to an existing file or directory index.
@@ -258,7 +258,7 @@ def main():
     schema_errors=0
     for p in Path(".").glob("article-*.html"):
         raw=p.read_text(encoding="utf-8",errors="ignore")
-        for m in re.finditer(r'<script\\b[^>]*type=["]application/ld\\+json["][^>]*>(.*?)</script>',raw,re.I|re.S):
+        for m in re.finditer(r'<script\b[^>]*type=["]application/ld\+json["][^>]*>(.*?)</script>',raw,re.I|re.S):
             try:json.loads(m.group(1))
             except Exception:schema_errors+=1
     print("CONTENT QUALITY REPORT")
