@@ -87,7 +87,9 @@ def clean_title(title, source):
     source = clean_text(source)
     if source:
         title = re.sub(rf"\s*[|–—-]\s*{re.escape(source)}\s*$", "", title, flags=re.IGNORECASE).strip()
-    return re.sub(r"\s{2,}", " ", title)
+    title = re.sub(r"\s*\|\s*Page\s*\d+(?:\s*\|\s*MAP)?\s*$", "", title, flags=re.IGNORECASE)
+    title = re.sub(r"\s*[|–—-]\s*(?:Page\s*\d+|MAP)\s*$", "", title, flags=re.IGNORECASE)
+    return re.sub(r"\s{2,}", " ", title).strip(" |–—-")
 
 
 def source_is_trusted(source):
@@ -294,6 +296,9 @@ for category, queries in FEEDS.items():
                     continue
                 if not is_recent(pub_date) or url in seen or url in category_seen:
                     continue
+                # Permanently exclude sources explicitly blocked by editorial policy.
+                if "broadwayworld" in source.lower() or "broadwayworld.com" in url.lower():
+                    continue
                 # Skip low-confidence sources for the automatic feed.
                 if not source_is_trusted(source):
                     continue
@@ -303,7 +308,7 @@ for category, queries in FEEDS.items():
                     "category": category, "title": title,
                     "description": item_description(item, title, source),
                     "image": item_image(item), "url": url, "domain": source,
-                    "source_url": source_url, "date": pub_date
+                    "source_url": source_url, "date": pub_date, "content_type": "aggregated"
                 })
         except Exception as exc:
             print("Warning:", category, query, exc)
