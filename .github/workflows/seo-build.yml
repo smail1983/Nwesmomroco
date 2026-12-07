@@ -11,7 +11,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: newsmorocco-seo-static-\${{ github.ref }}
+  group: newsmorocco-seo-static-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -21,7 +21,7 @@ jobs:
       - name: Checkout selected branch
         uses: actions/checkout@v4
         with:
-          ref: \${{ github.ref_name }}
+          ref: ${{ github.sha }}
 
       - name: Install image generator dependency
         run: python -m pip install --disable-pip-version-check Pillow
@@ -81,7 +81,7 @@ jobs:
           git add -A
           if ! git diff --cached --quiet; then
             git commit -m "Build NewsMorocco technical SEO pages [skip ci]"
-            git push origin HEAD:\${{ github.ref_name }}
+            git push origin HEAD:${{ github.ref_name }}
           else
             echo "No generated SEO changes."
           fi
