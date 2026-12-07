@@ -11,13 +11,16 @@
 *{box-sizing:border-box}body{margin:0;background:#f5f7f9;color:#17212b;font-family:Arial,"Noto Sans Arabic",sans-serif;line-height:1.8}header{background:#17212b;color:#fff;padding:18px 16px}header .wrap{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:15px}.logo{color:#fff;text-decoration:none;font-size:24px;font-weight:800}.logo span{color:#ef4b3f}.home{color:#fff;text-decoration:none;background:#ef4b3f;padding:8px 14px;border-radius:8px}.wrap{max-width:1100px;margin:auto}.main{padding:28px 16px}h1{margin:0 0 8px;font-size:32px}.intro{color:#667085;margin-bottom:22px}.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}.filters button{border:1px solid #ddd;background:#fff;padding:9px 15px;border-radius:20px;cursor:pointer}.filters button.active{background:#087f5b;color:#fff;border-color:#087f5b}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px}.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 3px 14px rgba(0,0,0,.07);display:flex;flex-direction:column}.card img{width:100%;height:175px;object-fit:cover;background:#eee}.card-body{padding:16px}.tag{display:inline-block;color:#087f5b;font-size:13px;font-weight:700;margin-bottom:7px}.card h2{font-size:19px;line-height:1.5;margin:0 0 9px}.card p{color:#667085;line-height:1.7;margin:0 0 10px}.date{font-size:12px;color:#98a2b3;margin-bottom:12px}.read{display:inline-block;background:#087f5b;color:#fff;text-decoration:none;padding:9px 13px;border-radius:8px}.status{text-align:center;padding:35px;color:#667085;background:#fff;border-radius:14px}@media(max-width:600px){h1{font-size:26px}.logo{font-size:20px}.card img{height:160px}}
 </style>
 <script>(function(s){s.dataset.zone='12159034',s.src='https://nap5k.com/tag.min.js'})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')))</script>
+<meta property="og:image" content="https://www.nwesmomroco.com/og-default.jpg">
+<meta name="twitter:image" content="https://www.nwesmomroco.com/og-default.jpg">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="/">News<span>Morocco</span></a><a class="home" href="/">الرئيسية</a></div></header>
 <main class="wrap main">
 <h1>أرشيف جميع المقالات</h1>
 <p class="intro">الأخبار الجديدة تظهر في الرئيسية، أما المقالات المنشورة فتبقى محفوظة هنا ليسهل الوصول إليها والاطلاع عليها.</p>
-<div class="filters"><button class="active" data-cat="all">الكل</button><button data-cat="policy">السياسة</button><button data-cat="business">الاقتصاد</button><button data-cat="technology">التكنولوجيا</button><button data-cat="sports">الرياضة</button></div>
+<div class="filters"><button class="active" data-cat="all">الكل</button><button data-cat="politics">السياسة</button><button data-cat="business">الاقتصاد</button><button data-cat="technology">التكنولوجيا</button><button data-cat="sports">الرياضة</button></div>
 <section id="articles" class="grid">
 <article class="card"><img src="https://images.prismic.io/harmattan-website-2026/2eSB_w6ZmDjuTY4v_Image.png?auto=format,compress" alt="المغرب يعلن تطوير وتصنيع مسيّرة IRIFI" loading="lazy"><div class="card-body"><span class="tag">أخبار المغرب</span><h2>🇲🇦 المغرب يعلن تطوير وتصنيع مسيّرة IRIFI بعيدة المدى محلياً</h2><p>المغرب يوقع إعلان نوايا لتطوير وإنتاج نظام المسيّرة IRIFI على الأراضي المغربية، ضمن توجه لتوطين الصناعات الدفاعية.</p><div class="date">نشر في 7 أكتوبر 2026 · NewsMorocco</div><a class="read" href="/article-irifi-morocco-drone-october-7-2026.html">اقرأ المقال</a></div></article>
 <article class="card"><img src="https://s02.video.glbimg.com/x240/14956797.jpg" alt="حكيم زياش وبوتافوغو" loading="lazy"><div class="card-body"><span class="tag">رياضة</span><h2>زياش يصنع الحدث في البرازيل.. أكثر من 262 ألف متابع من المغرب لبوتافوغو</h2><p>تأثير حكيم زياش يتجاوز الملعب مع ارتفاع كبير في عدد متابعي بوتافوغو من المغرب.</p><div class="date">نشر في 6 أكتوبر 2026 · NewsMorocco</div><a class="read" href="/article-ziyech-botafogo-morocco-october-6-2026.html">اقرأ المقال</a></div></article>
@@ -26,7 +29,7 @@
 </section>
 </main>
 <script>
-const labels={policy:'سياسة',business:'اقتصاد',technology:'تكنولوجيا',sports:'رياضة',general:'أخبار'};const box=document.getElementById('articles');let all=[];
+const labels={politics:'سياسة',business:'اقتصاد',technology:'تكنولوجيا',sports:'رياضة',general:'أخبار'};const box=document.getElementById('articles');let all=[];
 function esc(s){return String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function urlFor(s){if(!s)return '#';if(/^https?:\/\//i.test(s))return s;if(s.startsWith('/'))return s;return '/'+s;}
 function render(cat='all'){const items=cat==='all'?all:all.filter(a=>a.category===cat);if(!items.length){box.innerHTML='<div class="status">لا توجد مقالات في هذا التصنيف.</div>';return;}box.innerHTML=items.map(a=>`<article class="card">${a.image?`<img src="${esc(a.image)}" alt="${esc(a.title)}" loading="lazy">`:``}<div class="card-body"><span class="tag">${labels[a.category]||'أخبار'}</span><h2>${esc(a.title)}</h2><p>${esc(a.description||'')}</p><div class="date">${esc(a.date||'')}</div><a class="read" href="${esc(urlFor(a.url||a.local_url))}">اقرأ المقال</a></div></article>`).join('');}
