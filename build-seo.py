@@ -100,7 +100,7 @@ def process(path):
  if not image:
   im=re.search(r'<img\b[^>]*\bsrc=["\']([^"\']+)["\']',raw,re.I)
   image=html.unescape(im.group(1)) if im else ""
- if not image or "photo-1504711434969-e33886168f5c" in image:image=DEFAULT_IMAGE
+ if not image or image.lower().split("?")[0].endswith(".svg") or "photo-1504711434969-e33886168f5c" in image:image=DEFAULT_IMAGE
  else:image=urljoin(SITE+"/",image)
  cat=category(raw,title,desc,schema.get("articleSection",""))
  schema.update({"@context":"https://schema.org","@type":"NewsArticle","headline":title,"image":[image],"dateModified":mod,"author":{"@type":"Organization","name":"NewsMorocco","url":SITE},"publisher":{"@type":"Organization","name":"NewsMorocco","url":SITE},"mainEntityOfPage":{"@type":"WebPage","@id":canonical},"inLanguage":"ar","articleSection":cat})
