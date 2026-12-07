@@ -43,8 +43,7 @@ def font(path, size):
 d.text((380, 205), "NewsMorocco", font=font(font_bold, 92), fill=(255,255,255,255), stroke_width=1, stroke_fill=(3,12,25,255))
 d.rounded_rectangle((390, 328, 1015, 402), radius=18, fill=(178, 25, 42, 245))
 d.text((425, 345), "MOROCCO & WORLD NEWS", font=font(font_bold, 34), fill=(255,255,255,255))
-arabic = "أخبار المغرب والعالم"
-d.text((425, 430), arabic, font=font(font_regular, 42), fill=(238,245,250,255), direction="rtl", language="ar")
+d.text((425, 430), "MOROCCO, AFRICA & WORLD HEADLINES", font=font(font_regular, 30), fill=(238,245,250,255))
 # Red and green broadcast ribbons.
 d.polygon([(0, 530), (1200, 410), (1200, 465), (0, 585)], fill=(185, 25, 42, 235))
 d.polygon([(0, 585), (1200, 465), (1200, 495), (0, 615)], fill=(0, 112, 72, 235))
