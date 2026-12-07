@@ -343,7 +343,7 @@ with open("news.json", "w", encoding="utf-8") as f:
 def build_sitemap():
     today = datetime.now(timezone.utc).date().isoformat()
     # Keep utility/legal pages out of the editorial sitemap.
-    urls = [("/", today), ("/articles/", today), ("/about.html", today), ("/contact.html", today), ("/editorial-policy.html", today)]
+    urls = [("/", today), ("/articles/", today), ("/business/", today), ("/technology/", today), ("/sports/", today), ("/politics/", today), ("/about.html", today), ("/contact.html", today), ("/editorial-policy.html", today)]
     for path in sorted(Path(".").glob("article-*.html")):
         page = path.read_text(encoding="utf-8", errors="ignore")
         if re.search(r"<meta\s+name=.robots.\s+content=.[^>]*noindex", page, re.IGNORECASE):
