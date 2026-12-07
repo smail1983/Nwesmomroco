@@ -100,26 +100,27 @@ def process(path):
  if not image:
   im=re.search(r'<img\b[^>]*\bsrc=["\']([^"\']+)["\']',raw,re.I)
   image=html.unescape(im.group(1)) if im else ""
- if not image or image.lower().split("?")[0].endswith(".svg") or "photo-1504711434969-e33886168f5c" in image:image=DEFAULT_IMAGE
+ if not image or "photo-1504711434969-e33886168f5c" in image:image=DEFAULT_IMAGE
  else:image=urljoin(SITE+"/",image)
+ social_image=DEFAULT_IMAGE if image.lower().split("?")[0].endswith(".svg") else image
  cat=category(raw,title,desc,schema.get("articleSection",""))
- schema.update({"@context":"https://schema.org","@type":"NewsArticle","headline":title,"image":[image],"dateModified":mod,"author":{"@type":"Organization","name":"NewsMorocco","url":SITE},"publisher":{"@type":"Organization","name":"NewsMorocco","url":SITE},"mainEntityOfPage":{"@type":"WebPage","@id":canonical},"inLanguage":"ar","articleSection":cat})
+ schema.update({"@context":"https://schema.org","@type":"NewsArticle","headline":title,"image":[social_image],"dateModified":mod,"author":{"@type":"Organization","name":"NewsMorocco","url":SITE},"publisher":{"@type":"Organization","name":"NewsMorocco","url":SITE},"mainEntityOfPage":{"@type":"WebPage","@id":canonical},"inLanguage":"ar","articleSection":cat})
  if desc:schema["description"]=desc[:500]
  if pub:schema["datePublished"]=pub
  else:schema.pop("datePublished",None)
  if mod:schema["dateModified"]=mod
  else:schema.pop("dateModified",None)
- raw=upsert(raw,"og:image",image,"property")
+ raw=upsert(raw,"og:image",social_image,"property")
  raw=upsert(raw,"og:url",canonical,"property")
  raw=upsert(raw,"twitter:card","summary_large_image")
- raw=upsert(raw,"twitter:image",image)
+ raw=upsert(raw,"twitter:image",social_image)
  raw=upsert(raw,"twitter:title",title)
  if desc:raw=upsert(raw,"twitter:description",desc[:200])
  block='<script type="application/ld+json">'+json.dumps(schema,ensure_ascii=False,separators=(",",":"))+'</script>'
  raw=re.sub(r'<script\b(?=[^>]*type=["\']application/ld\+json["\'])[^>]*>.*?</script>',"",raw,flags=re.I|re.S)
  raw=re.sub(r"</head\s*>",block+"\n</head>",raw,count=1,flags=re.I)
  path.write_text(raw,encoding="utf-8")
- return {"title":title,"description":desc,"image":image,"url":"/"+path.name,"category":cat,"date":pub or mod,"lastmod":mod}
+ return {"title":title,"description":desc,"image":image,"social_image":social_image,"url":"/"+path.name,"category":cat,"date":pub or mod,"lastmod":mod}
 
 def date_key(item):
  return date_iso(item.get("date") or item.get("lastmod")) or ""
