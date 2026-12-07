@@ -222,6 +222,16 @@ def main():
             if clean(a.get("title","")).casefold()==clean(a.get("description","")).casefold():a["description"]=""
         data["articles"].sort(key=lambda a:(a.get("content_type")=="original",date_iso(a.get("date",""))),reverse=True)
         feed.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding="utf-8")
+    # Keep priority-feed entries classified too, so the homepage can sort originals first.
+    priority=Path("priority-news.json")
+    if priority.exists():
+        pdata=json.loads(priority.read_text(encoding="utf-8"))
+        for a in pdata.get("articles",[]):
+            a["content_type"]="original" if "newsmorocco" in str(a.get("domain","")).lower() else "aggregated"
+            a["title"]=clean_title(a.get("title",""))
+            if clean(a.get("title","")).casefold()==clean(a.get("description","")).casefold():a["description"]=""
+        pdata["articles"].sort(key=lambda a:(a.get("content_type")=="original",date_iso(a.get("date",""))),reverse=True)
+        priority.write_text(json.dumps(pdata,ensure_ascii=False,indent=2),encoding="utf-8")
     # Summary and assertions: all originals indexed; no aggregate indexed.
     original=[x for x in pages if x["content_type"]=="original"]
     aggregated=[x for x in pages if x["content_type"]=="aggregated"]
