@@ -97,9 +97,10 @@ def process(path):
  mod=date_iso(schema.get("dateModified") or meta(raw,"modified_time","property")) or pub
  image=schema.get("image","")
  if isinstance(image,list):image=image[0] if image else ""
- if not image:
+ if not image or image==DEFAULT_IMAGE:
   im=re.search(r'<img\b[^>]*\bsrc=["\']([^"\']+)["\']',raw,re.I)
-  image=html.unescape(im.group(1)) if im else ""
+  candidate=html.unescape(im.group(1)) if im else ""
+  if candidate and "photo-1504711434969-e33886168f5c" not in candidate:image=candidate
  if not image or "photo-1504711434969-e33886168f5c" in image:image=DEFAULT_IMAGE
  else:image=urljoin(SITE+"/",image)
  social_image=DEFAULT_IMAGE if image.lower().split("?")[0].endswith(".svg") else image
