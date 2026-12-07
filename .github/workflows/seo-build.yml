@@ -1,0 +1,87 @@
+name: Build NewsMorocco SEO pages
+
+on:
+  push:
+    branches:
+      - main
+      - seo/newsroom-technical-seo-2026-12
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: newsmorocco-seo-static-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout selected branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+
+      - name: Install image generator dependency
+        run: python -m pip install --disable-pip-version-check Pillow
+
+      - name: Generate social preview and build SEO pages
+        run: |
+          python generate-og-image.py
+          python -m py_compile build-seo.py generate-og-image.py
+          python build-seo.py
+
+      - name: Validate image, schema, categories and sitemap
+        run: |
+          python - <<'PY'
+          import json
+          import re
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          from PIL import Image
+
+          with Image.open("og-default.jpg") as im:
+              assert im.size == (1200, 630), im.size
+              assert im.format == "JPEG", im.format
+
+          json.loads(Path("articles-index.json").read_text(encoding="utf-8"))
+          ET.parse("sitemap.xml")
+
+          for slug in ("business", "technology", "sports", "politics"):
+              assert Path(slug, "index.html").exists(), slug
+
+          article_count = 0
+          for path in Path(".").glob("article-*.html"):
+              raw = path.read_text(encoding="utf-8", errors="ignore")
+              blocks = re.findall(
+                  r'<script\b[^>]*type=["\']application/ld\+json["\'][^>]*>(.*?)</script>',
+                  raw, re.I | re.S
+              )
+              assert len(blocks) == 1, f"{path}: expected one JSON-LD block, got {len(blocks)}"
+              data = json.loads(blocks[0])
+              assert data.get("@type") == "NewsArticle", f"{path}: wrong schema type"
+              assert data.get("headline") and data.get("author") and data.get("publisher") and data.get("image"), path
+              article_count += 1
+
+          assert article_count > 0
+          robots = Path("robots.txt").read_text(encoding="utf-8")
+          assert "sitemap.xml" in robots.lower()
+          for path in list(Path(".").glob("*.html")) + list(Path("articles").glob("*.html")):
+              raw = path.read_text(encoding="utf-8", errors="ignore")
+              for tag in re.findall(r'<meta\b[^>]*(?:property|name)=["\'](?:og:image|twitter:image)["\'][^>]*>', raw, re.I):
+                  assert ".svg" not in tag.lower(), f"{path}: SVG social image remains"
+          print(f"Validated {article_count} NewsArticle pages, 4 categories, 1200x630 OG image and sitemap.")
+          PY
+
+      - name: Commit generated SEO pages on this branch only
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Build NewsMorocco technical SEO pages [skip ci]"
+            git push origin HEAD:${{ github.ref_name }}
+          else
+            echo "No generated SEO changes."
+          fi
