@@ -43,7 +43,7 @@ def date_ar(v):
     return f"{d.day} {MONTHS[d.month-1]} {d.year}"
 
 def schema_for(raw):
-    for m in re.finditer(r'<script\b[^>]*type=["\\']application/ld\+json["\\'][^>]*>(.*?)</script>',raw,re.I|re.S):
+    for m in re.finditer(r'<script\b[^>]*type=["]application/ld\+json["][^>]*>(.*?)</script>',raw,re.I|re.S):
         try:
             obj=json.loads(m.group(1))
             if isinstance(obj,dict) and obj.get("@type")=="NewsArticle":return obj
@@ -54,22 +54,22 @@ def schema_for(raw):
     return {}
 
 def meta_value(raw,key):
-    m=re.search(r'<meta\b(?=[^>]*\bname=["\\']'+re.escape(key)+r'["\\'])(?=[^>]*\bcontent=["\\']([^"\\']*)["\\'])[^>]*>',raw,re.I|re.S)
+    m=re.search(r'<meta\b(?=[^>]*\bname=["]'+re.escape(key)+r'["])(?=[^>]*\bcontent=["]([^"]*)["])[^>]*>',raw,re.I|re.S)
     return html.unescape(m.group(1)) if m else ""
 
 def set_meta(raw,key,value):
     tag='<meta name="'+key+'" content="'+html.escape(str(value),quote=True)+'">'
-    pat=re.compile(r'<meta\b(?=[^>]*\bname=["\\']'+re.escape(key)+r'["\\'])[^>]*>',re.I)
+    pat=re.compile(r'<meta\b(?=[^>]*\bname=["]'+re.escape(key)+r'["])[^>]*>',re.I)
     return pat.sub(tag,raw,count=1) if pat.search(raw) else re.sub(r'</head\s*>',tag+'\n</head>',raw,count=1,flags=re.I)
 
 def upsert_schema(raw,obj):
     block='<script type="application/ld+json">'+json.dumps(obj,ensure_ascii=False,separators=(",",":"))+'</script>'
-    pat=re.compile(r'<script\b(?=[^>]*type=["\\']application/ld\+json["\\'])[^>]*>.*?</script>',re.I|re.S)
+    pat=re.compile(r'<script\b(?=[^>]*type=["]application/ld\+json["])[^>]*>.*?</script>',re.I|re.S)
     if pat.search(raw):return pat.sub(block,raw,count=1)
     return re.sub(r'</head\s*>',block+'\n</head>',raw,count=1,flags=re.I)
 
 def source_from(raw,obj):
-    m=re.search(r'<div\b[^>]*class=["\\'][^"\\']*meta[^"\\']*["\\'][^>]*>(.*?)</div>',raw,re.I|re.S)
+    m=re.search(r'<div\b[^>]*class=["][^"]*meta[^"]*["][^>]*>(.*?)</div>',raw,re.I|re.S)
     visible=clean(m.group(1)) if m else ""
     return visible.split("•")[0].strip() or str(obj.get("sourceOrganization","") or "")
 
@@ -100,10 +100,10 @@ def allowed(slug,source,title,description,config):
     return True
 
 def canonical(raw,slug,page):
-    m=re.search(r'<link\b(?=[^>]*rel=["\\']canonical["\\'])(?=[^>]*href=["\\']([^"\\']+)["\\'])[^>]*>',raw,re.I)
+    m=re.search(r'<link\b(?=[^>]*rel=["]canonical["])(?=[^>]*href=["]([^"]+)["])[^>]*>',raw,re.I)
     url=SITE+"/"+slug+"/" if page==1 else SITE+"/"+slug+"/page/"+str(page)+"/"
     tag='<link rel="canonical" href="'+url+'">'
-    return re.sub(r'<link\b(?=[^>]*rel=["\\']canonical["\\'])[^>]*>',tag,raw,count=1,flags=re.I) if m else re.sub(r'</head\s*>',tag+'\n</head>',raw,count=1,flags=re.I)
+    return re.sub(r'<link\b(?=[^>]*rel=["]canonical["])[^>]*>',tag,raw,count=1,flags=re.I) if m else re.sub(r'</head\s*>',tag+'\n</head>',raw,count=1,flags=re.I)
 
 def card(item):
     title=html.escape(item["title"])
@@ -173,7 +173,7 @@ def main():
         raw=re.sub(r"(<title\\b[^>]*>).*?(</title>)",lambda m:m.group(1)+html.escape(title+" | NewsMorocco")+m.group(2),raw,count=1,flags=re.I|re.S)
         if pub:
             visible=date_ar(pub)
-            raw=re.sub(r'(<div\\b[^>]*class=["\\'][^"\\']*meta[^"\\']*["\\'][^>]*>).*?(</div>)',lambda m:m.group(1)+html.escape(source+(" • "+visible if visible else ""))+m.group(2),raw,count=1,flags=re.I|re.S)
+            raw=re.sub(r'(<div\\b[^>]*class=["][^"]*meta[^"]*["][^>]*>).*?(</div>)',lambda m:m.group(1)+html.escape(source+(" • "+visible if visible else ""))+m.group(2),raw,count=1,flags=re.I|re.S)
         raw=upsert_schema(raw,obj)
         path.write_text(raw,encoding="utf-8")
         # de-duplicate by normalized cleaned headline, preserving first/latest article.
@@ -181,7 +181,7 @@ def main():
         if key in titles:continue
         titles[key]=path.name
         image=""
-        im=re.search(r'<img\\b[^>]*src=["\\']([^"\\']+)["\\']',raw,re.I)
+        im=re.search(r'<img\\b[^>]*src=["]([^"]+)["]',raw,re.I)
         if im:image=html.unescape(im.group(1))
         if image and image.startswith("/"):image=SITE+image
         item={"title":title,"description":desc,"url":"/"+path.name,"image":image,"date":pub,"source":source,"content_type":ctype,"category":slug}
@@ -240,7 +240,7 @@ def main():
     bad=[]
     for x in pages:
         raw=Path(x["url"].lstrip("/")).read_text(encoding="utf-8",errors="ignore")
-        has_noindex=bool(re.search(r'<meta\\b(?=[^>]*name=["\\']robots["\\'])(?=[^>]*content=["\\'][^"\\']*noindex)',raw,re.I))
+        has_noindex=bool(re.search(r'<meta\\b(?=[^>]*name=["]robots["])(?=[^>]*content=["][^"]*noindex)',raw,re.I))
         if x["content_type"]=="original" and has_noindex:bad.append(x["url"]+": original noindex")
         if x["content_type"]=="aggregated" and not has_noindex:bad.append(x["url"]+": aggregate indexable")
     # Local links in article pages must resolve to an existing file or directory index.
@@ -258,7 +258,7 @@ def main():
     schema_errors=0
     for p in Path(".").glob("article-*.html"):
         raw=p.read_text(encoding="utf-8",errors="ignore")
-        for m in re.finditer(r'<script\\b[^>]*type=["\\']application/ld\\+json["\\'][^>]*>(.*?)</script>',raw,re.I|re.S):
+        for m in re.finditer(r'<script\\b[^>]*type=["]application/ld\\+json["][^>]*>(.*?)</script>',raw,re.I|re.S):
             try:json.loads(m.group(1))
             except Exception:schema_errors+=1
     print("CONTENT QUALITY REPORT")
