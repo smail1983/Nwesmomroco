@@ -1,0 +1,29 @@
+name: Content quality validation
+on:
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "content-quality.py"
+      - "sources-config.json"
+      - "fetch-news.py"
+      - "build-seo.py"
+      - "build-archive.py"
+      - "article-*.html"
+      - "news.json"
+      - "priority-news.json"
+      - "sitemap.xml"
+      - ".github/workflows/content-quality-check.yml"
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile quality scripts
+        run: python -m py_compile fetch-news.py build-seo.py build-archive.py content-quality.py
+      - name: Validate article classification, links, JSON-LD and sitemap
+        run: python content-quality.py

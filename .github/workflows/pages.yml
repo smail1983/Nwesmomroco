@@ -36,10 +36,12 @@ jobs:
           python -m py_compile build-seo.py generate-og-image.py
           python generate-og-image.py
           python build-seo.py
+          python -m py_compile content-quality.py
+          python content-quality.py
 
       - name: Validate scripts and generated sitemaps
         run: |
-          python -m py_compile fetch-news.py build-archive.py
+          python -m py_compile fetch-news.py build-archive.py content-quality.py
           python - <<'PY'
           import xml.etree.ElementTree as ET
           for name in ("sitemap.xml", "sitemap-news.xml"):
