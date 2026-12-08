@@ -250,7 +250,7 @@ main{{max-width:820px;margin:25px auto;padding:0 16px}}
 article{{background:#fff;border-radius:16px;padding:22px;box-shadow:0 3px 15px rgba(0,0,0,.07)}}
 h1{{font-size:30px;line-height:1.5;margin-top:0}}
 .meta{{color:#777;font-size:14px;margin-bottom:18px}}
-.hero{{width:100%;max-height:480px;object-fit:cover;border-radius:12px}}
+.hero{{display:block;width:100%;height:auto;max-height:480px;min-height:180px;object-fit:cover;border-radius:12px;margin:0 0 22px;background:#eef1f4}}
 .summary{{font-size:19px;margin:22px 0;white-space:pre-line}}
 .source{{display:inline-block;background:#17212b;color:#fff;padding:10px 16px;border-radius:8px;text-decoration:none}}
 .notice{{background:#f4f6f8;border-right:4px solid #087f5b;padding:12px 15px;border-radius:8px;color:#475467}}
