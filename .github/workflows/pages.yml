@@ -44,9 +44,16 @@ jobs:
           python -m py_compile fetch-news.py build-archive.py content-quality.py
           python - <<'PY'
           import xml.etree.ElementTree as ET
-          for name in ("sitemap.xml", "sitemap-news.xml"):
-              ET.parse(name)
-              print(f"Valid XML: {name}")
+          ET.parse("sitemap.xml")
+          print("Valid XML: sitemap.xml")
+          news_sitemap = Path("sitemap-news.xml")
+          if news_sitemap.exists():
+              news_root = ET.parse(news_sitemap).getroot()
+              url_count = sum(1 for node in news_root if node.tag.endswith("}url"))
+              assert url_count > 0, "Google News sitemap must not be empty"
+              print(f"Valid non-empty XML: sitemap-news.xml ({url_count} URLs)")
+          else:
+              print("No eligible recent news: sitemap-news.xml correctly omitted")
           PY
 
       - name: Normalize canonical hostname
@@ -92,7 +99,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- '*.html' news.json articles-index.json sitemap.xml sitemap-news.xml robots.txt og-default.jpg
+          git add -- '*.html' news.json articles-index.json sitemap.xml robots.txt og-default.jpg
+          git add -u -- sitemap-news.xml
           if ! git diff --cached --quiet; then
             git commit -m "Refresh NewsMorocco feed, archive and sitemaps"
             git push
