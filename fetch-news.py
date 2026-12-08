@@ -407,16 +407,16 @@ def build_sitemap():
         ET.ElementTree(root).write(news_sitemap_path, encoding="utf-8", xml_declaration=True)
         news_sitemap_line = f"Sitemap: {SITE_URL}/sitemap-news.xml"
         if news_sitemap_line not in robots_text:
-            robots_text = robots_text.rstrip() + "\\n" + news_sitemap_line + "\\n"
+            robots_text = robots_text.rstrip() + "\n" + news_sitemap_line + "\n"
     else:
         # An empty Google News sitemap is invalid in Search Console. Do not publish
         # one when there are no eligible articles from the last 48 hours.
         if news_sitemap_path.exists():
             news_sitemap_path.unlink()
-        robots_text = "\\n".join(
+        robots_text = "\n".join(
             line for line in robots_text.splitlines()
             if "/sitemap-news.xml" not in line.lower()
-        ).rstrip() + "\\n"
+        ).rstrip() + "\n"
 
     robots_path.write_text(robots_text, encoding="utf-8")
     print(f"Google News sitemap refreshed: {included} recent indexable articles.")
