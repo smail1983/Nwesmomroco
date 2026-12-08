@@ -1,11 +1,187 @@
 [
   {
+    "category": "politics",
+    "title": "الراشدي: الحكومة تترصد لمحاولات الاستيلاء على الزليج المغربي بالخارج",
+    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-f434276b8f65.html",
+    "date": "2026-12-08T00:02:08+00:00"
+  },
+  {
+    "category": "business",
+    "title": "شهيد يقر بصعوبة استقدام عمال أجانب",
+    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-330221545dda.html",
+    "date": "2026-12-07T23:34:50+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "الزليج المغربي.. الحكومة ستواجه كل محاولات قرصنة المنتوج التراثي الوطني الأصيل (السيد الرشيدي)",
+    "description": "MapNews",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-85e711a0d513.html",
+    "date": "2026-12-07T20:23:38+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "الحكومة تتجه إلى تسهيل البناء بالقرى",
+    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-2a8f3051a2a7.html",
+    "date": "2026-12-07T17:04:57+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "نبذة عن السيد عمر حجيرة الوزير المنتدب لدى وزير الصناعة والتجارة والاستثمار والإدماج الاقتصادي المكلف بالتجارة الخارجية",
+    "description": "MapNews",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-d1b62852f039.html",
+    "date": "2026-12-07T16:56:23+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "أمطار أو زخات مطرية قوية محليا وطقس بارد من الاثنين إلى الخميس بعدد من مناطق المملكة (نشرة إنذارية)",
+    "description": "MapNews",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-df77b03b0255.html",
+    "date": "2026-12-07T16:29:22+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "هنغاريا تشيد بالإصلاحات التي باشرها المغرب تحت قيادة صاحب الجلالة الملك محمد السادس وتنوه بالتزام جلالته لفائدة السلم والاستقرار",
+    "description": "MapNews",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-3a8bfad6eecc.html",
+    "date": "2026-12-07T16:02:56+00:00"
+  },
+  {
+    "category": "technology",
+    "title": "القاهرة.. انعقاد الدورة الـ29 للمجلس الوزاري العربي للسياحة بمشاركة المغرب",
+    "description": "MapNews",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-7771c0a578ba.html",
+    "date": "2026-12-07T15:56:00+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "الوزارة تعمل على تحويل مكتسبات الإدماج المهني للأشخاص في وضعية إعاقة إلى سياسة مؤسساتية متكاملة (السيد رحو)",
+    "description": "MapNews",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-42bdde5872b7.html",
+    "date": "2026-12-07T15:10:44+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "المغرب والسنغال يعززان التعاون العسكري بتكثيف تبادل الخبرات والتداريب",
+    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-e753de2a351e.html",
+    "date": "2026-12-07T15:07:43+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "المغرب شريك ذو أهمية متزايدة بالنسبة للسياحة البرتغالية (رئيس الجمعية البرتغالية لوكالات الأسفار والسياحة)",
+    "description": "MapNews",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-d3c33c8ab2c0.html",
+    "date": "2026-12-07T14:53:25+00:00"
+  },
+  {
+    "category": "business",
+    "title": "أعمارة يوقع مذكرة تفاهم لتعزيز التعاون الاقتصادي والاجتماعي بإفريقيا",
+    "description": "Assabah",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-662645ba6526.html",
+    "date": "2026-12-07T14:34:23+00:00"
+  },
+  {
+    "category": "sports",
+    "title": "البطولة الوطنية الاحترافية \"إنوي\" للقسم الأول.. الترتيب عقب إجراء مباريات الدورة التاسعة",
+    "description": "MAP SPORT",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-681b6082fdc3.html",
+    "date": "2026-12-07T13:17:14+00:00"
+  },
+  {
+    "category": "business",
+    "title": "اقتصاد المغرب يسجل نمو الناتج والاستثمار مقابل تضاعف الحاجة التمويلية",
+    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-2f712ebb7b19.html",
+    "date": "2026-12-07T13:02:56+00:00"
+  },
+  {
+    "category": "sports",
+    "title": "كأس الكونفدرالية الإفريقية لكرة القدم (الجولة 2).. الجيش الملكي يتعثر والرجاء الرياضي ينهزم في الأنفاس الاخيرة للقاء",
+    "description": "MAP SPORT",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-bedca2b30520.html",
+    "date": "2026-12-07T13:01:38+00:00"
+  },
+  {
+    "category": "sports",
+    "title": "البطولة الوطنية الاحترافية \"إنوي\" للقسم الأول (الدورة التاسعة).. الوداد الرياضي يلتحق ثلاثي المقدمة والمغرب التطواني يتنفس الصعداء",
+    "description": "MAP SPORT",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-c73543b1e304.html",
+    "date": "2026-12-07T13:00:56+00:00"
+  },
+  {
+    "category": "business",
+    "title": "المغرب يتصدر سوق \"زيت الأركان\"",
+    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-5bd05f63b8ac.html",
+    "date": "2026-12-07T12:59:46+00:00"
+  },
+  {
+    "category": "business",
+    "title": "احتياطيات المغرب من العملات الأجنبية تحقق مستوى تاريخيا",
+    "description": "Elaph",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-e567ff098ffd.html",
+    "date": "2026-12-07T12:30:00+00:00"
+  },
+  {
+    "category": "sports",
+    "title": "« الكاف » تفرض تأجيل ديربي الرجاء والوداد",
+    "description": "سبورت Le360",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-1691847ea22a.html",
+    "date": "2026-12-07T12:07:17+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "تطوان.. فريق الركاب للدار البيضاء يتصدر ترتيب كأس العرش للقفز على الحواجز وسط منافسة قوية من الحرس الملكي",
+    "description": "MapNews",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-f32d508d9e21.html",
+    "date": "2026-12-07T11:28:29+00:00"
+  },
+  {
+    "category": "technology",
+    "title": "الذكاء الاصطناعي لا يفترس البيتكوين (bitcoin)",
+    "description": "Kapitalis",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-cf879170229d.html",
+    "date": "2026-12-07T10:43:31+00:00"
+  },
+  {
     "category": "business",
     "title": "تونس تتفوق على إسبانيا والمغرب في حجوزات الفرنسيين لعطلة نهاية السنة.. وجربة في المرتبة الثانية",
     "description": "Tunisie Telegraph",
     "image": "https://www.nwesmomroco.com/og-default.jpg",
     "url": "/article-ef9b866f92a5.html",
     "date": "2026-12-07T09:27:54+00:00"
+  },
+  {
+    "category": "general",
+    "title": "حرفة \"الحلفة\" المشتركة بين المغرب وإسبانيا.. إدراج على قائمة الصون العاجل لليونسكو",
+    "description": "2M.ma",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-29e7750c2eca.html",
+    "date": "2026-12-07T08:55:00+00:00"
   },
   {
     "category": "business",
@@ -112,12 +288,44 @@
     "date": "2026-12-07T01:46:54+00:00"
   },
   {
+    "category": "sports",
+    "title": "منتخب السيدات في قرعة مونديال 2027",
+    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-7b64c49a3f10.html",
+    "date": "2026-12-07T01:37:28+00:00"
+  },
+  {
+    "category": "sports",
+    "title": "ثلاثة مغاربة في نهائيات \"غلوب سوكر\"",
+    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-40b7f6cf736f.html",
+    "date": "2026-12-07T01:34:51+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "الشعر الصوفي في صلب الدورة الـ18 لمهرجان فاس للثقافة الصوفية من 17 إلى 24 أكتوبر الجاري",
+    "description": "Page 1388 | MAP | MapNews",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-9565956afb91.html",
+    "date": "2026-12-07T01:20:40+00:00"
+  },
+  {
     "category": "politics",
     "title": "الشعر الصوفي في صلب الدورة الـ18 لمهرجان فاس للثقافة الصوفية من 17 إلى 24 أكتوبر الجاري",
     "description": "MapNews",
     "image": "https://www.nwesmomroco.com/og-default.jpg",
     "url": "/article-99f304ebf7c2.html",
     "date": "2026-12-07T01:20:40+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "أولمبياد طوكيو .. المنتخب الوطني للتايكوندو يدخل في معسكر تدريبي بإفران إلى غاية 24 أكتوبر الجاري",
+    "description": "Page 5 | MAP | MapNews",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-25dd9e68c49b.html",
+    "date": "2026-12-07T01:05:32+00:00"
   },
   {
     "category": "business",
@@ -157,6 +365,14 @@
     "description": "MapNews",
     "image": "https://www.nwesmomroco.com/og-default.jpg",
     "url": "/article-9e38fb3c7e91.html",
+    "date": "2026-12-07T00:55:08+00:00"
+  },
+  {
+    "category": "politics",
+    "title": "الأمم المتحدة.. غامبيا تجدد دعمها لسيادة المغرب على صحرائه وتأييدها \"الثابت\" لمخطط الحكم الذاتي",
+    "description": "Page 3182 | MAP | MapNews",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-faa5c04a011e.html",
     "date": "2026-12-07T00:55:08+00:00"
   },
   {
@@ -222,6 +438,14 @@
     "image": "https://www.nwesmomroco.com/og-default.jpg",
     "url": "/article-75dc47848ea0.html",
     "date": "2026-12-07T00:35:49+00:00"
+  },
+  {
+    "category": "sports",
+    "title": "بعد تفقد الملاعب المغربية .. \"فيفا\" تقيّم ترشيحات إسبانية جديدة للمونديال",
+    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-3b0b7e67f4ad.html",
+    "date": "2026-12-07T00:32:17+00:00"
   },
   {
     "category": "politics",
@@ -392,6 +616,14 @@
     "date": "2026-12-06T19:45:17+00:00"
   },
   {
+    "category": "sports",
+    "title": "بالخسارة أمام السنغال .. المغرب وصيف بطل إفريقيا لكرة القدم الشاطئية",
+    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-a28bc939d860.html",
+    "date": "2026-12-06T19:43:23+00:00"
+  },
+  {
     "category": "politics",
     "title": "\"فوكوس لندن 2026\"..المغرب يستعرض مقوماته في مجال التصوير السينمائي",
     "description": "MapNews",
@@ -448,15 +680,15 @@
     "date": "2026-12-06T17:10:06+00:00"
   },
   {
-    "category": "politics",
+    "category": "technology",
     "title": "الصين..قنصلية متنقلة لفائدة المغاربة المقيمين بإقليم سيتشوان",
-    "description": "MapNews",
+    "description": "Page 4 | MAP | MapNews",
     "image": "https://www.nwesmomroco.com/og-default.jpg",
     "url": "/article-e36e859c2ace.html",
     "date": "2026-12-06T16:47:53+00:00"
   },
   {
-    "category": "politics",
+    "category": "technology",
     "title": "ملتقى عربي بالقاهرة يناقش مستقبل الإعلام العربي في ظل التحولات الرقمية وتطور تقنيات الذكاء الاصطناعي",
     "description": "MapNews",
     "image": "https://www.nwesmomroco.com/og-default.jpg",
@@ -552,6 +784,14 @@
     "date": "2026-12-06T13:25:42+00:00"
   },
   {
+    "category": "sports",
+    "title": "كأس العالم لكرة القدم 2026.. وهبي يستدعي 28 لاعباً لمعسكر إعدادي",
+    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
+    "image": "https://www.nwesmomroco.com/og-default.jpg",
+    "url": "/article-c77f891b3dd6.html",
+    "date": "2026-12-06T13:06:29+00:00"
+  },
+  {
     "category": "politics",
     "title": "صناعة السيارات.. آفاق التعاون المغربي-الألماني في صلب منتدى بميونيخ",
     "description": "MapNews",
@@ -622,14 +862,6 @@
     "image": "https://www.nwesmomroco.com/og-default.jpg",
     "url": "/article-70aa4d6fd617.html",
     "date": "2026-12-06T08:19:44+00:00"
-  },
-  {
-    "category": "sports",
-    "title": "بالخسارة أمام السنغال .. المغرب وصيف بطل إفريقيا لكرة القدم الشاطئية",
-    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
-    "image": "https://www.nwesmomroco.com/og-default.jpg",
-    "url": "/article-a28bc939d860.html",
-    "date": "2026-12-06T07:59:08+00:00"
   },
   {
     "category": "general",
@@ -862,14 +1094,6 @@
     "image": "https://www.nwesmomroco.com/og-default.jpg",
     "url": "/article-3a79f3b209a3.html",
     "date": "2026-12-05T20:20:52+00:00"
-  },
-  {
-    "category": "sports",
-    "title": "كأس العالم لكرة القدم 2026.. وهبي يستدعي 28 لاعباً لمعسكر إعدادي",
-    "description": "Hespress - هسبريس جريدة إلكترونية مغربية",
-    "image": "https://www.nwesmomroco.com/og-default.jpg",
-    "url": "/article-c77f891b3dd6.html",
-    "date": "2026-12-05T20:07:46+00:00"
   },
   {
     "category": "politics",
