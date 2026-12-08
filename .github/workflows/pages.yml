@@ -43,6 +43,7 @@ jobs:
         run: |
           python -m py_compile fetch-news.py build-archive.py content-quality.py
           python - <<'PY'
+          from pathlib import Path
           import xml.etree.ElementTree as ET
           ET.parse("sitemap.xml")
           print("Valid XML: sitemap.xml")
