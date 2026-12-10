@@ -36,8 +36,11 @@ jobs:
           python -m py_compile build-seo.py generate-og-image.py
           python generate-og-image.py
           python build-seo.py
-          python -m py_compile content-quality.py
+          python -m py_compile content-quality.py audit-indexability.py
           python content-quality.py
+          # Rebuild the archive only after final robots/indexability classification.
+          python build-archive.py
+          python audit-indexability.py
 
       - name: Validate scripts and generated sitemaps
         run: |
