@@ -78,15 +78,14 @@ def home_card(article):
     original = '<span class="original-badge">أصلي</span>' if article.get("content_type") == "original" else ""
     external = ' target="_blank" rel="noopener noreferrer"' if article_url(article).startswith(("http://", "https://")) else ""
     return (
-        '<article class="news-card"><a href="' + url + '"' + external + '>'
-        '<img src="' + image + '" alt="' + title + '" loading="lazy">'
-        '<div class="news-body">' + original
-        '<div class="news-category">' + label + '</div>'
-        '<h2>' + title + '</h2><p>' + desc + '</p>'
-        '<div class="news-meta"><time>' + date + '</time> · ' + domain + '</div>'
+        f'<article class="news-card"><a href="{url}"{external}>'
+        f'<img src="{image}" alt="{title}" loading="lazy">'
+        f'<div class="news-body">{original}'
+        f'<div class="news-category">{label}</div>'
+        f'<h2>{title}</h2><p>{desc}</p>'
+        f'<div class="news-meta"><time>{date}</time> · {domain}</div>'
         '</div></a></article>'
     )
-
 
 def archive_card(article):
     title = esc(article.get("title"))
