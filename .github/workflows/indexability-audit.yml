@@ -25,3 +25,14 @@ jobs:
           python build-archive.py
           python audit-indexability.py
           python render-static-content.py
+          python - <<'PY'
+          from pathlib import Path
+          home = Path("index.html").read_text(encoding="utf-8")
+          archive = Path("articles/index.html").read_text(encoding="utf-8")
+          home_cards = home.count('<article class="news-card">')
+          archive_cards = archive.count('<article class="card">')
+          assert home_cards > 0, "Homepage must contain static news cards"
+          assert archive_cards > 0, "Archive must contain static article cards"
+          assert "جاري تحميل أحدث المقالات" not in archive, "Archive placeholder must be replaced"
+          print(f"Static HTML checks passed: {home_cards} homepage cards, {archive_cards} archive cards")
+          PY
