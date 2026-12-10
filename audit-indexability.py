@@ -12,13 +12,13 @@ ARTICLE_GLOB = "article-*.html"
 
 
 def clean(value):
-    return re.sub(r"\\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", value or ""))).strip()
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", value or ""))).strip()
 
 
 def meta(raw, key, attr="name"):
     pattern = (
-        r"<meta\\b(?=[^>]*\\b" + re.escape(attr) + r"=[\"']" + re.escape(key)
-        + r"[\"'])(?=[^>]*\\bcontent=[\"']([^\"']*)[\"'])[^>]*>"
+        r"<meta\b(?=[^>]*\b" + re.escape(attr) + r"=[\"']" + re.escape(key)
+        + r"[\"'])(?=[^>]*\bcontent=[\"']([^\"']*)[\"'])[^>]*>"
     )
     match = re.search(pattern, raw, re.I | re.S)
     return html.unescape(match.group(1)) if match else ""
@@ -26,7 +26,7 @@ def meta(raw, key, attr="name"):
 
 def article_schema(raw):
     for match in re.finditer(
-        r'<script\\b[^>]*type=[\"\']application/ld\\+json[\"\'][^>]*>(.*?)</script>',
+        r'<script\b[^>]*type=[\"\']application/ld\+json[\"\'][^>]*>(.*?)</script>',
         raw, re.I | re.S
     ):
         try:
@@ -61,25 +61,25 @@ def main():
     problems = []
     for path in pages:
         raw = path.read_text(encoding="utf-8", errors="ignore")
-        title_match = re.search(r"<h1\\b[^>]*>(.*?)</h1>", raw, re.I | re.S)
+        title_match = re.search(r"<h1\b[^>]*>(.*?)</h1>", raw, re.I | re.S)
         title = clean(title_match.group(1)) if title_match else path.stem
-        duplicate_titles[re.sub(r"[^\\w\\u0600-\\u06ff]+", " ", title.casefold()).strip()] += 1
+        duplicate_titles[re.sub(r"[^\w\u0600-\u06ff]+", " ", title.casefold()).strip()] += 1
 
         robots = meta(raw, "robots").lower()
         noindex = "noindex" in robots
         description = meta(raw, "description")
         canonical_match = re.search(
-            r'<link\\b(?=[^>]*rel=[\"\']canonical[\"\'])(?=[^>]*href=[\"\']([^\"\']+)[\"\'])[^>]*>',
+            r'<link\b(?=[^>]*rel=[\"\']canonical[\"\'])(?=[^>]*href=[\"\']([^\"\']+)[\"\'])[^>]*>',
             raw, re.I | re.S
         )
         canonical = html.unescape(canonical_match.group(1)) if canonical_match else ""
         schema = article_schema(raw)
-        summary_match = re.search(r'<p\\b[^>]*class=[\"\'][^\"\']*summary[^\"\']*[\"\'][^>]*>(.*?)</p>', raw, re.I | re.S)
+        summary_match = re.search(r'<p\b[^>]*class=[\"\'][^\"\']*summary[^\"\']*[\"\'][^>]*>(.*?)</p>', raw, re.I | re.S)
         summary = clean(summary_match.group(1)) if summary_match else ""
         content_type = str(schema.get("contentType", "")).lower()
         is_original = content_type == "original" or "newsmorocco" in clean(
-            re.search(r'<div\\b[^>]*class=[\"\'][^\"\']*meta[^\"\']*[\"\'][^>]*>(.*?)</div>', raw, re.I | re.S).group(1)
-            if re.search(r'<div\\b[^>]*class=[\"\'][^\"\']*meta[^\"\']*[\"\'][^>]*>(.*?)</div>', raw, re.I | re.S)
+            re.search(r'<div\b[^>]*class=[\"\'][^\"\']*meta[^\"\']*[\"\'][^>]*>(.*?)</div>', raw, re.I | re.S).group(1)
+            if re.search(r'<div\b[^>]*class=[\"\'][^\"\']*meta[^\"\']*[\"\'][^>]*>(.*?)</div>', raw, re.I | re.S)
             else ""
         ).lower()
         in_sitemap = bool(canonical and canonical in sitemap_urls) or (SITE + "/" + path.name) in sitemap_urls
