@@ -91,7 +91,10 @@ def home_card(article):
 def archive_card(article):
     title = esc(article.get("title"))
     url = esc(article_url(article))
-    image = esc(article.get("image") or DEFAULT_IMAGE)
+    raw_image = str(article.get("image") or DEFAULT_IMAGE)
+    if not raw_image.startswith(("https://", "http://", "/")):
+        raw_image = "/" + raw_image
+    image = esc(raw_image)
     desc = esc(article.get("description") or "")
     label = esc(LABELS.get(category(article), "أخبار المغرب"))
     date = esc(article.get("date") or "")
