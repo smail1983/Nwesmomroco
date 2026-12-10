@@ -1,0 +1,26 @@
+name: NewsMorocco Indexability Audit
+
+on:
+  pull_request:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout proposed changes
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate and audit indexability
+        run: |
+          python -m py_compile content-quality.py build-archive.py audit-indexability.py
+          python content-quality.py
+          python build-archive.py
+          python audit-indexability.py
