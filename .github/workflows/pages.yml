@@ -41,6 +41,8 @@ jobs:
           # Rebuild the archive only after final robots/indexability classification.
           python build-archive.py
           python audit-indexability.py
+          python -m py_compile render-static-content.py
+          python render-static-content.py
 
       - name: Validate scripts and generated sitemaps
         run: |
