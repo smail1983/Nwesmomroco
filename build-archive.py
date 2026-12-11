@@ -24,6 +24,13 @@ def category_from(text):
     return "general"
 
 
+def article_category(raw, text):
+    section_match = re.search(r'"articleSection"\s*:\s*"([^"]+)"', raw, re.I)
+    if section_match and section_match.group(1).strip().lower() == "politics":
+        return "politics"
+    return category_from(text)
+
+
 archive = []
 for path in sorted(Path(".").glob("article-*.html")):
     raw = path.read_text(encoding="utf-8", errors="ignore")
@@ -48,7 +55,7 @@ for path in sorted(Path(".").glob("article-*.html")):
     meta = clean(meta_match.group(1)) if meta_match else ""
 
     archive.append({
-        "category": category_from(meta + " " + title),
+        "category": article_category(raw, meta + " " + title),
         "title": title,
         "description": description,
         "image": image,
