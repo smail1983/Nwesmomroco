@@ -1,6 +1,39 @@
 [
   {
     "category": "policy",
+    "title": "الحزب الشعبي الإسباني يطالب بكشف تفاصيل الاتفاقيات والالتزامات مع المغرب",
+    "description": "تقارير عن طلب الحزب الشعبي الإسباني تفاصيل التزامات حكومة سانشيز مع المغرب خلال انتقال السلطة، ولماذا لا يعني طلب المعلومات إلغاء اتفاقيات أو تغيير المواقف القائمة.",
+    "image": "pp-morocco-relations-news-1200x630.png",
+    "url": "https://en.hespress.com/150828-spains-feijoo-seeks-details-of-sanchezs-commitments-to-morocco-ahead-of-transfer-of-power.html",
+    "local_url": "/article-spain-pp-morocco-agreements-december-9-2026.html",
+    "domain": "Hespress English / Reuters / NewsMorocco",
+    "source_url": "https://en.hespress.com/150828-spains-feijoo-seeks-details-of-sanchezs-commitments-to-morocco-ahead-of-transfer-of-power.html",
+    "source_urls": [
+      "https://en.hespress.com/150828-spains-feijoo-seeks-details-of-sanchezs-commitments-to-morocco-ahead-of-transfer-of-power.html",
+      "https://en.hespress.com/150807-spains-pp-seeks-details-on-morocco-ties-and-ceuta-in-government-handover-demands.html",
+      "https://www.reuters.com/world/spanish-caretaker-government-rejects-election-winners-demands-2026-12-07/"
+    ],
+    "date": "2026-12-11T11:46:00+00:00",
+    "content_type": "original"
+  },
+  {
+    "category": "policy",
+    "title": "الرباط ومدريد.. هل تصبح قضية الصحراء المغربية مفتاح أول زيارة لفييخو؟",
+    "description": "فوز الحزب الشعبي الإسباني يفتح مرحلة سياسية جديدة مع المغرب. فييخو يريد أن تكون الرباط أول وجهة خارج الاتحاد الأوروبي، بينما يظل موقف حكومته المقبلة من الصحراء المغربية محور اختبار العلاقات.",
+    "image": "morocco-spain-feijoo-sahara-2026.jpg",
+    "url": "https://www.reuters.com/world/spains-conservative-leader-feijoo-speak-first-party-meeting-after-election-2026-12-01/",
+    "local_url": "/article-morocco-spain-feijoo-sahara-december-2-2026.html",
+    "domain": "Reuters / El País / Le360 / NewsMorocco",
+    "source_url": "https://www.reuters.com/world/spains-conservative-leader-feijoo-speak-first-party-meeting-after-election-2026-12-01/",
+    "source_urls": [
+      "https://www.reuters.com/world/spains-conservative-leader-feijoo-speak-first-party-meeting-after-election-2026-12-01/",
+      "https://elpais.com/espana/2026-12-02/marruecos-se-toma-tiempo-mientras-guarda-silencio-sobre-el-giro-electoral-en-espana.html",
+      "https://le360-le-360-anglais-prod.web.arc-cdn.net/politics/feijoos-first-trip-to-morocco-will-put-his-sahara-policy-to-the-test_N56JOZZER5HP3CUBGRLLNCRS54/"
+    ],
+    "date": "2026-12-02T11:34:00+00:00"
+  },
+  {
+    "category": "policy",
     "title": "«خط العودة».. مبادرة قانونية مجانية وسرية لمساعدة الراغبين في العودة من مخيمات تندوف",
     "description": "أعلن نادي المحامين بالمغرب إطلاق خدمة «خط العودة» لتقديم الإرشاد والتوجيه القانوني المجاني والسرّي لسكان مخيمات تندوف الراغبين في العودة إلى المغرب، على أن تدخل الخدمة حيز التنفيذ يوم 16 نونبر 2026.",
     "image": "khat-al-awda-tindouf-return-initiative-2026.svg",
