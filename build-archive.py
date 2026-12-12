@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
-FALLBACK_IMAGE = "/og-default.jpg"
+FALLBACK_IMAGE = ""
 
 
 def clean(value):
@@ -73,7 +73,7 @@ def category_from(text, section=""):
         return section_map[section]
 
     text = text.lower()
-    if any(term in text for term in ("رياضة", "كرة", "المنتخب", "الوداد", "الرجاء", "كأس", "مباراة", "لاعب", "فيفا", "كاف", "football", "sport", "pfl")):
+    if any(term in text for term in ("رياضة", "كرة", "المنتخب", "الوداد", "الرجاء", "كأس", "لاعب", "فيفا", "كاف", "football", "sport", "pfl")):
         return "sports"
     if any(term in text for term in ("اقتصاد", "اقتصادي", "بنك", "استثمار", "أسعار", "الأسواق", "الدرهم", "مالية", "ميزانية", "توظيف", "مناصب", "تشغيل", "business", "econom")):
         return "business"
@@ -103,6 +103,8 @@ for path in sorted(Path(".").glob("article-*.html")):
 
     image_match = re.search(r'<img[^>]+src=["\']([^"\']+)', raw, re.I | re.S)
     image = html.unescape(image_match.group(1)).strip() if image_match else FALLBACK_IMAGE
+    if "photo-1504711434969-e33886168f5c" in image:
+        image = ""
 
     meta_match = re.search(
         r'<(?:div|p)[^>]+class=["\'][^"\']*meta[^"\']*["\'][^>]*>(.*?)</(?:div|p)>',
