@@ -1,6 +1,23 @@
 {
-  "updated_at": "2026-12-12T14:41:16.072139+00:00",
+  "updated_at": "2026-12-12T14:42:39.339319+00:00",
   "articles": [
+    {
+      "category": "sports",
+      "title": "بدر الدين دياني يهزم الجزائري زواد ويتوج بطلاً لدوري PFL MENA 2026",
+      "description": "المقاتل المغربي بدر الدين دياني يفوز على الجزائري عبد الكريم زواد بقرار إجماعي 49-46 من الحكام الثلاثة، ويتوج بطلاً لوزن الويلتر في نهائي PFL MENA 12 بمدينة الخبر السعودية.",
+      "image": "badr-diani-defeats-zouad-pfl-mena-champion-2026.png",
+      "url": "https://fighthub-app.com/en/pfl-mena-12-results-diani-beats-zouad/",
+      "local_url": "/article-badr-diani-pfl-mena-champion-december-12-2026.html",
+      "domain": "FightHub / Sports Strike / PFL Africa / NewsMorocco",
+      "source_url": "https://fighthub-app.com/en/pfl-mena-12-results-diani-beats-zouad/",
+      "source_urls": [
+        "https://fighthub-app.com/en/pfl-mena-12-results-diani-beats-zouad/",
+        "https://sports-strike.com/news/diani-vs-zouad-pfl-mena-12-results/",
+        "https://pflafrica.com/videos/badreddine-diani-vs-abdelkrim-zouad-main-event-promo-pfl-mena-12"
+      ],
+      "date": "2026-12-12T14:45:00+00:00",
+      "content_type": "original"
+    },
     {
       "category": "policy",
       "title": "الحزب الشعبي الإسباني يطالب بكشف تفاصيل الاتفاقيات والالتزامات مع المغرب",
@@ -664,18 +681,6 @@
       "local_url": "/article-a8dbe45cfe86.html"
     },
     {
-      "category": "business",
-      "title": "الهيئة المغربية لسوق الرساميل تنظم النسخة الأولى من تظاهرة \"الملتقى الطلابي سوق الرساميل للجميع\"",
-      "description": "الهيئة المغربية لسوق الرساميل تنظم النسخة الأولى من تظاهرة \"الملتقى الطلابي سوق الرساميل للجميع\" | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMipgVBVV95cUxOVzhRZWtrSFdRa212cXpMd0dreHM1LW9tcU9BbGg1c0VGZjZ3ZW9CS3FWeFZGMGdRcmRWODFnc25LczNEN0l2QkZGb3VUSnhqbk1vV3I4aUt4WGZ1eXRfOUtTQy1HQWpocGRhLVdNZ3BxZXJLbzBsR25PcGgzUUpMb2dQTUktZlBvYUdRanAxN18wZzJNWVdReExvaDVtM0R4Q2hRQ0xUS0tyTnFRcDZPZ09MRmJqXzhYeU1jZjFEeWZKeWVlZHlsTWNfTENUbTNNcS11QlRIX2dOb1JrTkRzanZtQnBrNEZtV2lPT0hWUW9ZcnNEQjFyMmVwckxaNWliVEdIV3c1eDktUmpHWEtaVnVSWWZsLTJqb0huaEQ3WDZpb1J4WFhVTTV4WHE2ZEt1dnlQRklPUDQ2a19ockJlVmRXZEk1SWVqM2x3clR3d0g4NkViOGI4enpIT0UtR2JhZzhxWUxTZkgwd2dqc3VlSjVXb3gzUk4ybEs2NkFsemhsMnE4d2FRV2NDT3NWTzRFT0YxQXE1WGJvT1pVTThiUnNKU19WRlIwTi1rc2ZXNF9GdDhlNlNnbnhQMGpjQ0U2N1gyMUZpUUxYcHRRRmFlN1JwdnlWMkY2aU5ORFJLdGloLTRUQVhMQlFLVU9qOWJwNGNHNGREUEhDNXBoOERPNktFSFEzNEtiNmdxVWpkc0JIdy1ONC1xZUY3YTloYWFuTXp1ZG5yVGF2d1UtZG54ZlRzSHpfdG5hMVhKN0Rib2ZVZkFsdmhMQWx5WE0zNms3M25nMmRJakN1cWNWVWZlWEhyek84c0NYdGkwcWZCWTFFRU80cFpWNHNJdGFMNnF6QWNGa09TVnVoaVdsR2hPSlptZ1g0TXNJMXdveDlKMmNSbGhCd0E?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Fri, 11 Dec 2026 16:41:00 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-29061b28065d.html"
-    },
-    {
       "category": "policy",
       "title": "نبذة عن السيد عبد الحميد المزيد الذي عينه جلالة الملك عاملا على إقليم القنيطرة",
       "description": "نبذة عن السيد عبد الحميد المزيد الذي عينه جلالة الملك عاملا على إقليم القنيطرة | Page 2484 | MAP | MapNews",
@@ -737,6 +742,18 @@
     },
     {
       "category": "policy",
+      "title": "وزارة الأسرة والتنمية الاجتماعية والمساواة .. تسليم السلط بين السيدتين كوكوس وبنيحيى",
+      "description": "وزارة الأسرة والتنمية الاجتماعية والمساواة .. تسليم السلط بين السيدتين كوكوس وبنيحيى | Page 3197 | MAP | MapNews",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiygVBVV95cUxNX2haZ05ZNTVTZkR2eEpnR1pwZVl4SGFQMEJpcDl5VUYtOFhRQ0JReU9CeUtrSlJWSXp1LV9SeXJtWHlwQlJBLU9ZRDd1S1EycHpSZmRNZFd2OExlN0JOaEphLUNIaWREY2ZVWHkxMGNjcVNmMUtyOWJrVTd1NUpKRkJ1MHAxVFljSWlaejc4YTM0THNRYjhaYi1mRmZ3WEZ3TkNtWUh4SmZEZjlHWlBnNWt5SzE3c2wzbmhLanhLZF92SEFCNUU0c0lTblViajdxWTRwNFlUcjVLU1lib29MM0kwcFo4cXpFbHNiUWhkOGVuTmZQSzdxbUctX2Z4c21SUlBydVZCbG5ZRXQxOGtFN2VsWUJjZGpQRk1RdmV3QkF0czRFMEp1SVlHTEM2bGZMMzUydFZPMkoyTGFxaVZlMFg3dmFhRTR0aTlSVTJjNGZoTFZaT0wzODJLUnhSN3k5RUtDRkNOYjJlbXY4VUJmT3FZc1RtWk5tVkdhOEJNUTV6Z3A3N3dsUWd0U2k2V3JheTFhbU9KQVVUbm9ONFZvTlBObFJ1T1dXUGFYaFA1cUtLdDZyVGNNeEpldkR6bEM2NEVyM000VEJOSVEtcXZyUWFtUnJXeHQtVDc4d2Z4cndJOHAtYXV2WGRPSEg5R3JLeGdvTkROYkVkdzZ6RG54QTJrQWZWa2hyVHZ4REk1cS1sTmQ4TU5vTmFzeHdQaElZR3VMZzk4b2ktRks3dGNNc01XNTVkU2wybnNzWDB0M2NqNVBUOWJxMWZYZEZMZElia2tHQmFsZ29zamowMHBhLXY4Q0ZBQ3ZrQmZ0WnZ5NU0zWDk1UkRVVHg5b3NSMU5kU1JwYl9Xd1lqWjZKZzhYeE5ZaDA4MWtpV0MteFoxODgwYXRKWHU1YzR6TjZORTgxdVRsemI2emxyVm85ZjdpdGotaFpCZXVKMXc?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Fri, 11 Dec 2026 14:35:52 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-35dd6235a900.html"
+    },
+    {
+      "category": "policy",
       "title": "المغرب والدنمارك يوقعان اتفاق شراكة يروم تعزيز وتنويع تعاونهما الثنائي",
       "description": "المغرب والدنمارك يوقعان اتفاق شراكة يروم تعزيز وتنويع تعاونهما الثنائي | MapNews",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
@@ -746,18 +763,6 @@
       "date": "Fri, 11 Dec 2026 14:32:36 GMT",
       "content_type": "aggregated",
       "local_url": "/article-b76344c0fc69.html"
-    },
-    {
-      "category": "policy",
-      "title": "الصحراء المغربية.. الدنمارك تعتبر المخطط المغربي للحكم الذاتي كأساس متين للتوصل إلى حل مقبول لدى الأطراف",
-      "description": "الصحراء المغربية.. الدنمارك تعتبر المخطط المغربي للحكم الذاتي كأساس متين للتوصل إلى حل مقبول لدى الأطراف | MapNews",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMitgVBVV95cUxPam9DUFBDbFZyaUVfNmZPOEZiaUR5WG52b2FXTUxudFVUSVhaTHZpX240bzNYY1Q2UHVySDNqQ05tZE55eUVhcFdHb1VfdUwyQUVudVFyaG5jUXZFc3hhMy1Nc3pLSG5sSmVhaDdwVlJEdlhUOW9lZUFsWVJHamtxazNSZGg0VGQ3RlgzVUZjYWw5TVY3Q191NmZnbF9xRDRxUGFRQm1YMDRYYWN2eUIzZmJtSWZPOVA4cGg0X2NjUTVJQXpXRXVUdlI2dW1WT0hNX1YzNEJOek8wb3M4Nm9vLXJ2cUJ0X3lEN0xDcV85OWxncE5NbmxTRkZtWmgxUFRWV2VEbEttWERCdUtOaktNd3dnWE5HTUdGUzk2VnBrdXY5Q0EzTlFGMHpJZ2hXT2FucU9XNUZnRW5kcm5kVlIzYy1Lano0M3JfTldPc25JdWs4VkVSOWFqSG5mRjEyaUwtV1Z6Ql9LZmpISVB5UWpYTjd6WDJ1aTB6S05LT2NuS2pmdHZRQTFwUzNYMV9SZDZtYXpoM3cxZDY2RmpRTlNBa25kNHd0YVdLYzBBa3l6bXMzSFJhanVKUzBab2VIT1h0RXpUSFEyUFZXQTFSbUwwbmt3OW8tWFg4REdwU21nQ3FQaTBHS1pUUi1Oak5mUlFuVUdTb08wODZ5TWJnVzJLVEJBQXhMSldQeGFPN3U3aVJYYmVrZTVEcWFlRzVPUXlWUjJlcW5UNDVDQWhTTGE3ZWZlTFVtbDJqYWlnRjFTR1NRN3h1bGthY0tjVl8tQVg2TXBXenJoM2dzUldTY3Nhd2xNN3BsZER0ZVRLcVZRbDM5UW9ZR2VlaFlMS0JGVGFtbldVSWNyRlZsc29CTlBZMkQ0cmFkMFVjMTJfOU8zRml0Rzlud3ZYb0huOEt3LTdTZjFGbXBR?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Fri, 11 Dec 2026 14:18:41 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-cf613672edd4.html"
     },
     {
       "category": "technology",
@@ -857,6 +862,18 @@
     },
     {
       "category": "general",
+      "title": "من أصول مغربية ومؤسس \"عقيدة الضاحية\".. من هو رئيس وزراء إسرائيل الجديد غادي آيزنكوت؟",
+      "description": "من أصول مغربية ومؤسس \"عقيدة الضاحية\".. من هو رئيس وزراء إسرائيل الجديد غادي آيزنكوت؟ Euronews.com",
+      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQ2hkeEtuUVEtSXNJMEhpUXpYMGUwUTNwVEZ1UUNoY050MUxfdzRQYmE0TEFFdTdtUjd4ZUY4Ylo5ckRoZl9FRXVyWnBvbC15dVBKZEdfN0FVTnJ5eUV1c25wZ2NsZzJMWHJJNmIxQlBHN2ZuNjZqSXpZdHhuVzktMzdxZDBvZGwwZGdLS19DbWdZVVBJOTc5dUM3YUc4NWhzaVJvNGV0N3JHWm81TlY5NVB3aW1wbG5TZkxlRUdNOVY1N3c?oc=5",
+      "domain": "Euronews.com",
+      "source_url": "https://arabic.euronews.com",
+      "date": "Fri, 11 Dec 2026 09:18:52 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-02abe397a9ac.html"
+    },
+    {
+      "category": "general",
       "title": "غادي آيزنكوت يطيح بنتنياهو ويتولى رئاسة وزراء إسرائيل",
       "description": "غادي آيزنكوت يطيح بنتنياهو ويتولى رئاسة وزراء إسرائيل BBC",
       "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
@@ -866,18 +883,6 @@
       "date": "Fri, 11 Dec 2026 03:00:09 GMT",
       "content_type": "aggregated",
       "local_url": "/article-a3897ad11f7b.html"
-    },
-    {
-      "category": "general",
-      "title": "دبلوماسي غامبي يشيد بانفتاح المغرب",
-      "description": "دبلوماسي غامبي يشيد بانفتاح المغرب Hespress",
-      "image": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQSEhEZVpiT0QxT3dkZVhveXVObDA4RUcwam5NLVVKR185cmhiVWR1NWw5U0ZxbUtGRGdsWWRBeXA1NHRJQU1JcDVWQ1g2UGhuOFg0YVd6dzU2MDVQRGcwMjF2WllTQ3NoVF9TZDlzMVpWeG9UcmgwVktGZXlaV1hGV0EzMnpuUFZHTm1CaGZrT2RNUGxOOU8xS1p6Zm5MQnVObGtwNnN6Smo5UFIwR2xJeEtnNkNkTmdjQ0tOYnh6SEZhTHRBQ3ZpNWNTbEQ1cWw1RC1SQ2llaEgzSk9ZSFhmZXZ5czBUNFlDenlRczN0dnk3UGlIcVl4RWpBVTFYWmxKei1LX29DcWxGTWt1X0RKN3R4VEJqczNNOXdhVXd5Z0xRdGxoVE1YcTk1bF9udWt3WmlJdWo4TFhSMWpZUDYyRXRPcWM?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Thu, 10 Dec 2026 22:17:05 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-c157acdbf9cc.html"
     },
     {
       "category": "technology",
