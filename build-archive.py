@@ -34,15 +34,52 @@ def sortable_date(raw, meta):
             return 0
 
 
-def category_from(text):
+def article_section(raw):
+    """Read the editorial category from NewsArticle JSON-LD when available."""
+    for match in re.finditer(
+        r"<script\b[^>]*type=['\"]application/ld\+json['\"][^>]*>(.*?)</script>",
+        raw, re.I | re.S
+    ):
+        try:
+            data = json.loads(match.group(1).strip())
+        except (ValueError, TypeError):
+            continue
+        candidates = data if isinstance(data, list) else [data]
+        for item in candidates:
+            if not isinstance(item, dict):
+                continue
+            if isinstance(item.get("@graph"), list):
+                candidates.extend(node for node in item["@graph"] if isinstance(node, dict))
+            if item.get("@type") == "NewsArticle":
+                section = item.get("articleSection", "")
+                if isinstance(section, list):
+                    section = " ".join(str(value) for value in section)
+                return str(section).strip().lower()
+    return ""
+
+
+def category_from(text, section=""):
+    section = (section or "").strip().lower()
+    section_map = {
+        "sports": "sports",
+        "sport": "sports",
+        "business": "business",
+        "economy": "business",
+        "technology": "technology",
+        "politics": "policy",
+        "policy": "policy",
+    }
+    if section in section_map:
+        return section_map[section]
+
     text = text.lower()
-    if "رياضة" in text or "sport" in text:
+    if any(term in text for term in ("رياضة", "كرة", "المنتخب", "الوداد", "الرجاء", "كأس", "مباراة", "لاعب", "فيفا", "كاف", "football", "sport", "pfl")):
         return "sports"
-    if "اقتصاد" in text or "business" in text:
+    if any(term in text for term in ("اقتصاد", "اقتصادي", "بنك", "استثمار", "أسعار", "الأسواق", "الدرهم", "مالية", "ميزانية", "توظيف", "مناصب", "تشغيل", "business", "econom")):
         return "business"
-    if "تكنولوجيا" in text or "تقنية" in text or "technology" in text:
+    if any(term in text for term in ("تكنولوجيا", "تقنية", "ذكاء اصطناعي", "رقمي", "معلوميات", "هاتف", "برمج", "technology", "artificial intelligence", "cyber")):
         return "technology"
-    if "سياسة" in text or "حكومة" in text or "صحراء" in text or "policy" in text:
+    if any(term in text for term in ("سياسة", "سياسي", "حكومة", "وزير", "برلمان", "انتخابات", "حزب", "الصحراء", "الأمم المتحدة", "الملك", "دبلوماس", "policy", "politic")):
         return "policy"
     return "general"
 
@@ -73,9 +110,10 @@ for path in sorted(Path(".").glob("article-*.html")):
     )
     meta = clean(meta_match.group(1)) if meta_match else ""
 
+    section = article_section(raw)
     archive.append({
         "_sort_date": sortable_date(raw, meta),
-        "category": category_from(meta + " " + title),
+        "category": category_from(meta + " " + title + " " + description, section),
         "title": title,
         "description": description,
         "image": image,
