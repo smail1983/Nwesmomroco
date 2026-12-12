@@ -24,15 +24,6 @@ const featuredNews = {
   date: "Tue, 06 Oct 2026 15:30:00 GMT"
 };
 
-const genericNewsImage = "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=900&q=80";
-const categoryImages = {
-  sports: ["https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1579952363873-27f3bade9f55?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1526232761682-d26e03ac148e?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=900&q=80"],
-  business: ["https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1559526324-593bc073d938?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=900&q=80"],
-  technology: ["https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80"],
-  general: [genericNewsImage, "https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1504711331083-9c895941bf81?auto=format&fit=crop&w=900&q=80"],
-  policy: ["https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=900&q=80", "https://images.unsplash.com/photo-1555848962-6e79363ec58f?auto=format&fit=crop&w=900&q=80"]
-};
-
 function sortByDate(articles) {
   return [...articles].sort((a, b) => new Date(b.date || 0) - new Date(a.date || 0));
 }
@@ -52,11 +43,9 @@ function prepareArticles(articles) {
   return articles.map(article => ({ ...article, category: normalizeCategory(article) }));
 }
 
-function getNewsImage(article, index) {
+function getNewsImage(article) {
   const image = article.image || "";
-  if (image && image !== genericNewsImage) return image;
-  const images = categoryImages[normalizeCategory(article)] || categoryImages.general;
-  return images[index % images.length];
+  return image.includes("photo-1504711434969-e33886168f5c") ? "" : image;
 }
 
 function showLoading(message) {
@@ -74,11 +63,15 @@ function displayNews(articles) {
   valid.forEach((article, index) => {
     const card = document.createElement("article");
     card.className = "news-card";
-    const img = document.createElement("img");
-    img.src = getNewsImage(article, index);
-    img.alt = article.title;
-    img.loading = "lazy";
-    img.onerror = () => { img.src = genericNewsImage; };
+    const imageUrl = getNewsImage(article);
+    if (imageUrl) {
+      const img = document.createElement("img");
+      img.src = imageUrl;
+      img.alt = article.title;
+      img.loading = "lazy";
+      img.onerror = () => img.remove();
+      card.appendChild(img);
+    }
     const content = document.createElement("div");
     content.className = "news-content";
     const badge = document.createElement("div");
