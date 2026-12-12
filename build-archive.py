@@ -37,7 +37,7 @@ def sortable_date(raw, meta):
 def article_section(raw):
     """Read the editorial category from NewsArticle JSON-LD when available."""
     for match in re.finditer(
-        r'<script\\b[^>]*type=["\\']application/ld\\+json["\\'][^>]*>(.*?)</script>',
+        r"<script\\b[^>]*type=['\\"]application/ld\\+json['\\"][^>]*>(.*?)</script>",
         raw, re.I | re.S
     ):
         try:
