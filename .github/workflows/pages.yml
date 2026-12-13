@@ -5,8 +5,8 @@ on:
     branches: ["main"]
   workflow_dispatch:
   schedule:
-    # Refresh Moroccan news 4 times every day.
-    - cron: "17 */6 * * *"
+    # Publish one concise daily batch of up to five important stories.
+    - cron: "17 7 * * *"
 
 permissions:
   contents: write
