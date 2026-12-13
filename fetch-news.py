@@ -8,6 +8,8 @@ from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 import hashlib
+import base64
+import os
 
 # NewsMorocco priorities: Moroccan breaking/politics first, Moroccan sports,
 # technology/AI, then important international news.
@@ -108,6 +110,73 @@ def item_image(item):
     description = text_of(item, "description")
     match = re.search(r'<img[^>]+(?:src|url)=["\']([^"\']+)', description, flags=re.I)
     return match.group(1) if match else ""
+
+
+def generate_news_image(article):
+    """Generate one editorial image for a new article that has no source image."""
+    api_key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not api_key:
+        return ""
+
+    title = clean_text(article.get("title", ""))
+    description = clean_text(article.get("description", ""))
+    category = clean_text(article.get("category", "أخبار"))
+    prompt = (
+        "Create a realistic, professional editorial news photograph for a Moroccan "
+        "digital newspaper. Wide landscape 16:9 composition, no text, no letters, "
+        "no logos, no watermark, visually accurate and respectful. Do not depict "
+        "unverified people or claim a real identifiable person is shown. "
+        f"News category: {category}. Headline: {title}. Context: {description}. "
+        "Create an illustrative editorial scene that communicates the topic without "
+        "inventing specific factual details."
+    )
+    request_body = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "responseModalities": ["TEXT", "IMAGE"],
+            "imageConfig": {"aspectRatio": "16:9"}
+        }
+    }
+    request = urllib.request.Request(
+        "https://generativelanguage.googleapis.com/v1beta/models/"
+        "gemini-3.1-flash-lite-image:generateContent",
+        data=json.dumps(request_body).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json",
+            "x-goog-api-key": api_key,
+            "User-Agent": "NewsMorocco/1.0"
+        },
+        method="POST"
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=120) as response:
+            payload = json.loads(response.read().decode("utf-8"))
+        candidates = payload.get("candidates") or []
+        for candidate in candidates:
+            parts = (candidate.get("content") or {}).get("parts") or []
+            for part in parts:
+                inline = part.get("inlineData") or part.get("inline_data") or {}
+                encoded = inline.get("data")
+                mime = (inline.get("mimeType") or inline.get("mime_type") or "").lower()
+                if not encoded or not mime.startswith("image/"):
+                    continue
+                image_bytes = base64.b64decode(encoded, validate=True)
+                if not image_bytes:
+                    continue
+                extension = "jpg" if mime in {"image/jpeg", "image/jpg"} else "png"
+                digest = hashlib.sha1(
+                    (article.get("url") or title).encode("utf-8")
+                ).hexdigest()[:12]
+                image_dir = Path("images")
+                image_dir.mkdir(parents=True, exist_ok=True)
+                image_path = image_dir / f"gemini-{digest}.{extension}"
+                image_path.write_bytes(image_bytes)
+                return f"{SITE_URL}/{image_path.as_posix()}"
+        print("Gemini image generation returned no image for:", title[:100])
+    except Exception as exc:
+        # Keep the feed working even when image generation is unavailable or quota is exhausted.
+        print("Gemini image generation skipped:", type(exc).__name__, str(exc)[:240])
+    return ""
 
 
 def item_description(item, title, source):
@@ -336,10 +405,31 @@ articles.sort(key=lambda x: (date_value(x.get("date", "")), article_score(x)), r
 if not articles:
     raise SystemExit("No trusted news was fetched; deployment stopped to avoid an empty feed.")
 
+generated_image_count = 0
+MAX_GENERATED_IMAGES_PER_RUN = 5
+
 for article in articles:
     if article.get("url") not in manual_urls:
         article["local_url"] = "/" + local_article_name(article["title"])
+        if not article.get("image"):
+            digest = hashlib.sha1(
+                (article.get("url") or article.get("title", "")).encode("utf-8")
+            ).hexdigest()[:12]
+            existing_images = [
+                Path("images") / f"gemini-{digest}.png",
+                Path("images") / f"gemini-{digest}.jpg"
+            ]
+            existing = next((path for path in existing_images if path.is_file()), None)
+            if existing:
+                article["image"] = f"{SITE_URL}/{existing.as_posix()}"
+            elif generated_image_count < MAX_GENERATED_IMAGES_PER_RUN:
+                generated = generate_news_image(article)
+                if generated:
+                    article["image"] = generated
+                    generated_image_count += 1
         write_article_page(article)
+
+print(f"Gemini generated {generated_image_count} new article images this run.")
 
 with open("news.json", "w", encoding="utf-8") as f:
     json.dump({"updated_at": datetime.now(timezone.utc).isoformat(), "articles": articles}, f, ensure_ascii=False, indent=2)
