@@ -392,14 +392,19 @@ except FileNotFoundError:
     pass
 
 manual_urls = {item.get("url") for item in manual_articles}
-articles = []
-for category in FEEDS:
-    items = articles_by_category[category]
-    items.sort(key=lambda x: (date_value(x.get("date", "")), article_score(x)), reverse=True)
-    articles.extend(items[:20])
-
-generated_articles = [item for item in articles if item.get("url") not in manual_urls]
-articles = manual_articles + generated_articles[:max(0, 80 - len(manual_articles))]
+# Keep the daily publication concise: select only the five strongest new stories.
+# Importance score is the primary sort; publication time breaks ties.
+generated_articles = [
+    item
+    for category_items in articles_by_category.values()
+    for item in category_items
+    if item.get("url") not in manual_urls
+]
+generated_articles.sort(
+    key=lambda x: (article_score(x), date_value(x.get("date", ""))),
+    reverse=True
+)
+articles = manual_articles + generated_articles[:max(0, 5)]
 articles.sort(key=lambda x: (date_value(x.get("date", "")), article_score(x)), reverse=True)
 
 if not articles:
