@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-14T14:30:13.927223+00:00",
+  "updated_at": "2026-12-14T14:34:37.190214+00:00",
   "articles": [
     {
       "category": "business",
       "title": "ديون برنامج فرصة تعود إلى الواجهة.. هل تتدخل الحكومة لإنصاف المتعثرين؟",
       "description": "عاد ملف تعثر عدد من المستفيدين من برنامج فرصة إلى النقاش، وسط مطالب بإيجاد حلول للديون والإنذارات البنكية. ولا يوجد إلى الآن إعلان رسمي عن إعفاء شامل من القروض.",
-      "image": "forsa-debt-relief-morocco-2026.svg",
+      "image": "https://ar.le360.ma/resizer/v2/CH4KV3QAB5CGNMMVNJILMVOGTQ.jpg?auth=5434ba4cdd62b8f6f3705038893f3b173294233b1352353c1452e72e49b27192&height=684&smart=true&width=1216",
       "url": "article-forsa-beneficiaries-debt-relief-december-14-2026.html",
       "domain": "الجريدة 24 / Maroc.ma / NewsMorocco",
       "source_url": "https://aljarida24.ma/p/actualites/363667/",
@@ -15,6 +15,7 @@
         "https://maroc.ma/ar/الأخبار/برنامج-فرصة-يحدد-28-فبراير-كآخر-أجل-للاستفادة-من-تأجيل-سداد-قروض-الشرف"
       ],
       "date": "2026-12-14T15:00:00+00:00",
+      "image_credit": "Le360",
       "content_type": "original"
     },
     {
