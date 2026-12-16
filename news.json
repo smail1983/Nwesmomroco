@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T17:02:40.321867+00:00",
+  "updated_at": "2026-12-16T17:04:11.044332+00:00",
   "articles": [
     {
       "category": "business",
@@ -390,6 +390,95 @@
       "domain": "NewsMorocco",
       "date": "Fri, 02 Oct 2026 20:03:00 GMT",
       "content_type": "original"
+    },
+    {
+      "category": "sports",
+      "title": "الفيفا تعتمد 40 حكماً مغربياً ضمن القائمة الدولية لسنة 2027",
+      "description": "أعلنت الجامعة الملكية المغربية لكرة القدم اعتماد 40 حكماً وحكمة مغاربة ضمن قوائم الفيفا لسنة 2027، موزعين على التحكيم الميداني والمساعد وتقنية الفيديو وكرة القدم الشاطئية والفوتسال.",
+      "image": "/og-default.jpg",
+      "url": "https://frmf.ma/articles/2027-4",
+      "local_url": "/article-morocco-40-fifa-referees-2027-december-16-2026.html",
+      "domain": "الجامعة الملكية المغربية لكرة القدم / Le360 / Hespress",
+      "source_url": "https://frmf.ma/articles/2027-4",
+      "source_urls": [
+        "https://frmf.ma/articles/2027-4",
+        "https://en.le360.ma/sports/40-moroccan-referees-named-to-fifas-international-list-for-2027_QVXKGYKB35HZVAWOFTPW5JJC44/",
+        "https://en.hespress.com/151244-fifa-approves-40-moroccan-refereeing-appointments-for-2027.html"
+      ],
+      "date": "2026-12-16T16:00:00+00:00",
+      "image_credit": "الصورة الافتراضية العامة للموقع وليست صورة للحدث.",
+      "content_type": "aggregated"
+    },
+    {
+      "category": "general",
+      "title": "وزارة التعليم تشدد ضوابط تصوير التلاميذ ونشر مقاطعهم على مواقع التواصل",
+      "description": "مذكرة وزارية رقم 119×26 مؤرخة في 14 دجنبر تدعو إلى حماية التلاميذ من الاستغلال الرقمي، واحترام الأذونات والضوابط القانونية قبل تصويرهم أو نشر أصواتهم وصورهم.",
+      "image": "/og-default.jpg",
+      "url": "https://ar.le360.ma/societe/F67EDB73YFEN3N62S3V66LWPBI/",
+      "local_url": "/article-morocco-schools-student-filming-memo-119x26-december-16-2026.html",
+      "domain": "Le360 / Hespress / TelQuel",
+      "source_url": "https://ar.le360.ma/societe/F67EDB73YFEN3N62S3V66LWPBI/",
+      "source_urls": [
+        "https://ar.le360.ma/societe/F67EDB73YFEN3N62S3V66LWPBI/",
+        "https://en.hespress.com/151222-morocco-bans-filming-students-in-classrooms-sharing-videos-on-social-media.html",
+        "https://telquel.ma/instant-t/2026/12/15/videos-deleves-sur-les-reseaux-sociaux-leducation-nationale-serre-la-vis_2023052/"
+      ],
+      "date": "2026-12-16T16:00:00+00:00",
+      "image_credit": "الصورة الافتراضية العامة للموقع وليست صورة للحدث.",
+      "content_type": "aggregated"
+    },
+    {
+      "category": "business",
+      "title": "المغرب وألمانيا يوقعان اتفاقيات قروض بقيمة 500 مليون يورو لدعم الإصلاحات",
+      "description": "وقّع المغرب أربع اتفاقيات تمويل مع بنك التنمية الألماني KfW بقيمة إجمالية تبلغ 500 مليون يورو، تشمل الماء والمناخ وتمويل المقاولات النسائية وتحديث الإدارة العمومية.",
+      "image": "/og-default.jpg",
+      "url": "https://www.reuters.com/world/africa/morocco-signs-loans-worth-536-million-with-germanys-kfw-support-economic-climate-2026-12-15/",
+      "local_url": "/article-morocco-germany-kfw-500-million-loans-december-16-2026.html",
+      "domain": "Reuters / Le360",
+      "source_url": "https://www.reuters.com/world/africa/morocco-signs-loans-worth-536-million-with-germanys-kfw-support-economic-climate-2026-12-15/",
+      "source_urls": [
+        "https://www.reuters.com/world/africa/morocco-signs-loans-worth-536-million-with-germanys-kfw-support-economic-climate-2026-12-15/",
+        "https://le360-le-360-anglais-prod.web.arc-cdn.net/economy/morocco-germany-sign-loan-agreements-worth-500m_NF2YLOYY5NEYZAIBAL2332RGUI/"
+      ],
+      "date": "2026-12-16T16:00:00+00:00",
+      "image_credit": "الصورة الافتراضية العامة للموقع وليست صورة للحدث.",
+      "content_type": "aggregated"
+    },
+    {
+      "category": "international",
+      "title": "قواعد «صنع في أوروبا» تثير مخاوف على صناعة السيارات المغربية",
+      "description": "صوّتت لجان بالبرلمان الأوروبي على موقف تفاوضي يمنح الأفضلية لمنتجات أوروبية وشركاء محددين، بينما بقي المغرب خارج الترتيبات المقترحة لقطاع السيارات، في انتظار استكمال المسار التشريعي.",
+      "image": "/og-default.jpg",
+      "url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",
+      "local_url": "/article-eu-made-in-europe-morocco-auto-industry-december-16-2026.html",
+      "domain": "البرلمان الأوروبي / Le360 / Hespress",
+      "source_url": "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",
+      "source_urls": [
+        "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026%2F0068%28COD%29",
+        "https://le360-le-360-anglais-prod.web.arc-cdn.net/economy/made-in-europe-morocco-and-turkiye-remain-excluded-from-eu-automotive-provisions-as-negotiations_CUQH5MDL7FHAHNMPSCC556EYBQ/",
+        "https://en.hespress.com/151204-eu-parliament-committees-back-made-in-europe-rules-excluding-morocco-from-automotive-framework.html"
+      ],
+      "date": "2026-12-16T16:00:00+00:00",
+      "image_credit": "الصورة الافتراضية العامة للموقع وليست صورة للحدث.",
+      "content_type": "aggregated"
+    },
+    {
+      "category": "politics",
+      "title": "المغرب يعيّن زينب بنتهيلة أول سفيرة له لدى إسرائيل",
+      "description": "أعلن بلاغ الديوان الملكي تعيين الدبلوماسية زينب بنتهيلة سفيرة للمغرب لدى إسرائيل ضمن تعيينات دبلوماسية شملت 17 سفيراً، في خطوة تنفذ اتفاق رفع مستوى التمثيل بين البلدين.",
+      "image": "/og-default.jpg",
+      "url": "https://maroc.ma/ar/الأخبار/جلالة-الملك-يترأس-مجلسا-وزاريا-1",
+      "local_url": "/article-morocco-first-ambassador-israel-zineb-bentahila-december-16-2026.html",
+      "domain": "الديوان الملكي / رويترز / Le360",
+      "source_url": "https://maroc.ma/ar/الأخبار/جلالة-الملك-يترأس-مجلسا-وزاريا-1",
+      "source_urls": [
+        "https://maroc.ma/ar/الأخبار/جلالة-الملك-يترأس-مجلسا-وزاريا-1",
+        "https://www.reuters.com/world/middle-east/moroccos-king-appoints-envoy-israel-2026-12-14/",
+        "https://en.le360.ma/politics/morocco-appoints-first-ambassador-to-israel-as-bilateral-ties-deepen_MMPPCVD2JFCHVM3AIQ23KQTO6E/"
+      ],
+      "date": "2026-12-16T16:00:00+00:00",
+      "image_credit": "الصورة الافتراضية العامة للموقع وليست صورة للحدث.",
+      "content_type": "aggregated"
     },
     {
       "category": "policy",
