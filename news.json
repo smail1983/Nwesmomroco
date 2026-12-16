@@ -1,6 +1,91 @@
 {
-  "updated_at": "2026-12-16T02:58:12.704815+00:00",
+  "updated_at": "2026-12-16T16:37:00+00:00",
   "articles": [
+    {
+      "category": "general",
+      "title": "المغرب يصادق على رفع الحد الأدنى للمعاشات إلى 1700 درهم ابتداءً من يناير 2027",
+      "description": "مجلس المستشارين يصادق على ثلاثة مشاريع قوانين تتعلق بالتقاعد، تشمل رفع الحد الأدنى للمعاشات إلى 1700 درهم والتدرج نحو 3000 درهم بحلول 2031.",
+      "image": "https://maroc.ma/sites/default/files/styles/news_details/public/2026-12/Chambre-des-conseillers-parlement.png.webp?itok=BS7KzsHN",
+      "url": "article-morocco-pension-reform-1700-dirhams-december-2026.html",
+      "local_url": "/article-morocco-pension-reform-1700-dirhams-december-2026.html",
+      "domain": "NewsMorocco / Maroc.ma / الصحيفة",
+      "source_url": "https://maroc.ma/ar/الأخبار/مجلس-المستشارين-لجنة-المالية-تصادق-بالإجماع-على-ثلاثة-مشاريع-قوانين-تتعلق-بالمعاشات",
+      "source_urls": [
+        "https://maroc.ma/ar/الأخبار/مجلس-المستشارين-لجنة-المالية-تصادق-بالإجماع-على-ثلاثة-مشاريع-قوانين-تتعلق-بالمعاشات",
+        "https://www.chambredesconseillers.ma/fr/loi-approuvee-content"
+      ],
+      "date": "2026-12-16T16:37:00+00:00",
+      "image_credit": "البوابة الرسمية للمغرب – Maroc.ma",
+      "content_type": "original"
+    },
+    {
+      "category": "general",
+      "title": "وزارة التربية الوطنية تشدد ضوابط تصوير التلاميذ ونشر صورهم على مواقع التواصل",
+      "description": "مذكرة مؤرخة في 14 دجنبر 2026 تدعو إلى حماية خصوصية التلاميذ ومنع استغلال صورهم وأصواتهم في محتويات رقمية غير تربوية أو تجارية خارج الضوابط القانونية.",
+      "image": "https://lematin.ma/lematin/uploads/images/2026/03/24/507093.jpg",
+      "url": "article-morocco-schools-pupil-filming-rules-december-2026.html",
+      "local_url": "/article-morocco-schools-pupil-filming-rules-december-2026.html",
+      "domain": "NewsMorocco / Maroc.ma / الصحيفة",
+      "source_url": "https://www.assahifa.com/وزارة-التربية-الوطنية-تمنع-تصوير-التلا/",
+      "source_urls": [
+        "https://www.assahifa.com/وزارة-التربية-الوطنية-تمنع-تصوير-التلا/",
+        "https://snrtnews.com/ar/article/164172"
+      ],
+      "date": "2026-12-16T16:37:00+00:00",
+      "image_credit": "Le Matin – صورة أرشيفية توضيحية",
+      "content_type": "original"
+    },
+    {
+      "category": "business",
+      "title": "عجز الميزان التجاري المغربي يرتفع 25.9% إلى 372.2 مليار درهم حتى أكتوبر 2026",
+      "description": "بيانات مكتب الصرف للفترة من يناير إلى أكتوبر 2026 تظهر ارتفاع الواردات المغربية إلى 802.8 مليار درهم مقابل صادرات بقيمة 430.6 مليار درهم.",
+      "image": "https://medias24.com/content/uploads/2026/09/22/PORT-DE-CASABLANCA.jpg",
+      "url": "article-morocco-trade-deficit-october-2026.html",
+      "local_url": "/article-morocco-trade-deficit-october-2026.html",
+      "domain": "NewsMorocco / Office des Changes",
+      "source_url": "https://www.oc.gov.ma/sites/default/files/2026-11/IMEE_Octobre_2026.pdf",
+      "source_urls": [
+        "https://www.oc.gov.ma/sites/default/files/2026-11/IMEE_Octobre_2026.pdf",
+        "https://www.marsamaroc.co.ma/en/ports-and-terminals/casablanca-port"
+      ],
+      "date": "2026-12-16T16:37:00+00:00",
+      "image_credit": "Médias24 – صورة أرشيفية لميناء الدار البيضاء",
+      "content_type": "original"
+    },
+    {
+      "category": "sports",
+      "title": "الفيفا تعتمد 40 حكماً مغربياً ضمن قائمتها الدولية لسنة 2027",
+      "description": "الاتحاد الملكي المغربي لكرة القدم يعلن اعتماد 40 حكماً مغربياً من طرف الفيفا لسنة 2027، ضمن فئات حكام الساحة والمساعدين وVAR والكرة الشاطئية والفوتسال.",
+      "image": "https://en.le360.ma/resizer/v2/T4Q7BEFQ7ZCBXMC4MSJHXBJ4RQ.jpg?auth=c58424a61c8269969e9f3e6ce7d55759d96b60576a6d93daf5eedf749d160d52&height=684&smart=true&width=1216",
+      "url": "article-morocco-fifa-referees-2027-december-2026.html",
+      "local_url": "/article-morocco-fifa-referees-2027-december-2026.html",
+      "domain": "NewsMorocco / Le360 / FRMF",
+      "source_url": "https://en.le360.ma/sports/40-moroccan-referees-named-to-fifas-international-list-for-2027_QVXKGYKB35HZVAWOFTPW5JJC44/",
+      "source_urls": [
+        "https://en.le360.ma/sports/40-moroccan-referees-named-to-fifas-international-list-for-2027_QVXKGYKB35HZVAWOFTPW5JJC44/",
+        "https://www.frmf.ma/"
+      ],
+      "date": "2026-12-16T16:37:00+00:00",
+      "image_credit": "Le360 / Getty Images – جلال جيد",
+      "content_type": "original"
+    },
+    {
+      "category": "general",
+      "title": "إيطاليا توقف مشتبهاً به في قضية استغلال عمال مغاربة بصقلية بأجر فعلي يقارب 3.30 يورو للساعة",
+      "description": "تحقيق إيطالي بشأن استغلال مزعوم لأربعة عمال زراعيين مغاربة في صقلية؛ السلطات أوقفت مشتبهاً به والملف لا يزال في إطار التحقيق.",
+      "image": "https://e2.hespress.com/wp-content/uploads/2021/08/huelvaa-900x600.jpg",
+      "url": "article-italy-moroccan-farmworkers-exploitation-december-2026.html",
+      "local_url": "/article-italy-moroccan-farmworkers-exploitation-december-2026.html",
+      "domain": "NewsMorocco / Hespress / ANSA",
+      "source_url": "https://en.hespress.com/151273-italian-authorities-arrest-suspect-accused-of-exploiting-moroccan-farmworkers-for-e3-30-an-hour.html",
+      "source_urls": [
+        "https://en.hespress.com/151273-italian-authorities-arrest-suspect-accused-of-exploiting-moroccan-farmworkers-for-e3-30-an-hour.html",
+        "https://www.ansa.it/english/"
+      ],
+      "date": "2026-12-16T16:37:00+00:00",
+      "image_credit": "Hespress – صورة أرشيفية توضيحية، لا تمثل العمال المعنيين بالقضية",
+      "content_type": "original"
+    },
     {
       "category": "business",
       "title": "ديون برنامج فرصة تعود إلى الواجهة.. هل تتدخل الحكومة لإنصاف المتعثرين؟",
