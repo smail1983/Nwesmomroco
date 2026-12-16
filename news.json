@@ -1,91 +1,6 @@
 {
-  "updated_at": "2026-12-16T16:37:00+00:00",
+  "updated_at": "2026-12-16T16:45:43.760757+00:00",
   "articles": [
-    {
-      "category": "general",
-      "title": "المغرب يصادق على رفع الحد الأدنى للمعاشات إلى 1700 درهم ابتداءً من يناير 2027",
-      "description": "مجلس المستشارين يصادق على ثلاثة مشاريع قوانين تتعلق بالتقاعد، تشمل رفع الحد الأدنى للمعاشات إلى 1700 درهم والتدرج نحو 3000 درهم بحلول 2031.",
-      "image": "https://maroc.ma/sites/default/files/styles/news_details/public/2026-12/Chambre-des-conseillers-parlement.png.webp?itok=BS7KzsHN",
-      "url": "article-morocco-pension-reform-1700-dirhams-december-2026.html",
-      "local_url": "/article-morocco-pension-reform-1700-dirhams-december-2026.html",
-      "domain": "NewsMorocco / Maroc.ma / الصحيفة",
-      "source_url": "https://maroc.ma/ar/الأخبار/مجلس-المستشارين-لجنة-المالية-تصادق-بالإجماع-على-ثلاثة-مشاريع-قوانين-تتعلق-بالمعاشات",
-      "source_urls": [
-        "https://maroc.ma/ar/الأخبار/مجلس-المستشارين-لجنة-المالية-تصادق-بالإجماع-على-ثلاثة-مشاريع-قوانين-تتعلق-بالمعاشات",
-        "https://www.chambredesconseillers.ma/fr/loi-approuvee-content"
-      ],
-      "date": "2026-12-16T16:37:00+00:00",
-      "image_credit": "البوابة الرسمية للمغرب – Maroc.ma",
-      "content_type": "original"
-    },
-    {
-      "category": "general",
-      "title": "وزارة التربية الوطنية تشدد ضوابط تصوير التلاميذ ونشر صورهم على مواقع التواصل",
-      "description": "مذكرة مؤرخة في 14 دجنبر 2026 تدعو إلى حماية خصوصية التلاميذ ومنع استغلال صورهم وأصواتهم في محتويات رقمية غير تربوية أو تجارية خارج الضوابط القانونية.",
-      "image": "https://lematin.ma/lematin/uploads/images/2026/03/24/507093.jpg",
-      "url": "article-morocco-schools-pupil-filming-rules-december-2026.html",
-      "local_url": "/article-morocco-schools-pupil-filming-rules-december-2026.html",
-      "domain": "NewsMorocco / Maroc.ma / الصحيفة",
-      "source_url": "https://www.assahifa.com/وزارة-التربية-الوطنية-تمنع-تصوير-التلا/",
-      "source_urls": [
-        "https://www.assahifa.com/وزارة-التربية-الوطنية-تمنع-تصوير-التلا/",
-        "https://snrtnews.com/ar/article/164172"
-      ],
-      "date": "2026-12-16T16:37:00+00:00",
-      "image_credit": "Le Matin – صورة أرشيفية توضيحية",
-      "content_type": "original"
-    },
-    {
-      "category": "business",
-      "title": "عجز الميزان التجاري المغربي يرتفع 25.9% إلى 372.2 مليار درهم حتى أكتوبر 2026",
-      "description": "بيانات مكتب الصرف للفترة من يناير إلى أكتوبر 2026 تظهر ارتفاع الواردات المغربية إلى 802.8 مليار درهم مقابل صادرات بقيمة 430.6 مليار درهم.",
-      "image": "https://medias24.com/content/uploads/2026/09/22/PORT-DE-CASABLANCA.jpg",
-      "url": "article-morocco-trade-deficit-october-2026.html",
-      "local_url": "/article-morocco-trade-deficit-october-2026.html",
-      "domain": "NewsMorocco / Office des Changes",
-      "source_url": "https://www.oc.gov.ma/sites/default/files/2026-11/IMEE_Octobre_2026.pdf",
-      "source_urls": [
-        "https://www.oc.gov.ma/sites/default/files/2026-11/IMEE_Octobre_2026.pdf",
-        "https://www.marsamaroc.co.ma/en/ports-and-terminals/casablanca-port"
-      ],
-      "date": "2026-12-16T16:37:00+00:00",
-      "image_credit": "Médias24 – صورة أرشيفية لميناء الدار البيضاء",
-      "content_type": "original"
-    },
-    {
-      "category": "sports",
-      "title": "الفيفا تعتمد 40 حكماً مغربياً ضمن قائمتها الدولية لسنة 2027",
-      "description": "الاتحاد الملكي المغربي لكرة القدم يعلن اعتماد 40 حكماً مغربياً من طرف الفيفا لسنة 2027، ضمن فئات حكام الساحة والمساعدين وVAR والكرة الشاطئية والفوتسال.",
-      "image": "https://en.le360.ma/resizer/v2/T4Q7BEFQ7ZCBXMC4MSJHXBJ4RQ.jpg?auth=c58424a61c8269969e9f3e6ce7d55759d96b60576a6d93daf5eedf749d160d52&height=684&smart=true&width=1216",
-      "url": "article-morocco-fifa-referees-2027-december-2026.html",
-      "local_url": "/article-morocco-fifa-referees-2027-december-2026.html",
-      "domain": "NewsMorocco / Le360 / FRMF",
-      "source_url": "https://en.le360.ma/sports/40-moroccan-referees-named-to-fifas-international-list-for-2027_QVXKGYKB35HZVAWOFTPW5JJC44/",
-      "source_urls": [
-        "https://en.le360.ma/sports/40-moroccan-referees-named-to-fifas-international-list-for-2027_QVXKGYKB35HZVAWOFTPW5JJC44/",
-        "https://www.frmf.ma/"
-      ],
-      "date": "2026-12-16T16:37:00+00:00",
-      "image_credit": "Le360 / Getty Images – جلال جيد",
-      "content_type": "original"
-    },
-    {
-      "category": "general",
-      "title": "إيطاليا توقف مشتبهاً به في قضية استغلال عمال مغاربة بصقلية بأجر فعلي يقارب 3.30 يورو للساعة",
-      "description": "تحقيق إيطالي بشأن استغلال مزعوم لأربعة عمال زراعيين مغاربة في صقلية؛ السلطات أوقفت مشتبهاً به والملف لا يزال في إطار التحقيق.",
-      "image": "https://e2.hespress.com/wp-content/uploads/2021/08/huelvaa-900x600.jpg",
-      "url": "article-italy-moroccan-farmworkers-exploitation-december-2026.html",
-      "local_url": "/article-italy-moroccan-farmworkers-exploitation-december-2026.html",
-      "domain": "NewsMorocco / Hespress / ANSA",
-      "source_url": "https://en.hespress.com/151273-italian-authorities-arrest-suspect-accused-of-exploiting-moroccan-farmworkers-for-e3-30-an-hour.html",
-      "source_urls": [
-        "https://en.hespress.com/151273-italian-authorities-arrest-suspect-accused-of-exploiting-moroccan-farmworkers-for-e3-30-an-hour.html",
-        "https://www.ansa.it/english/"
-      ],
-      "date": "2026-12-16T16:37:00+00:00",
-      "image_credit": "Hespress – صورة أرشيفية توضيحية، لا تمثل العمال المعنيين بالقضية",
-      "content_type": "original"
-    },
     {
       "category": "business",
       "title": "ديون برنامج فرصة تعود إلى الواجهة.. هل تتدخل الحكومة لإنصاف المتعثرين؟",
@@ -478,63 +393,63 @@
     },
     {
       "category": "policy",
-      "title": "الخطاب الملكي يبرز الدور الجيوسياسي المتنامي للمغرب (برلماني بريطاني)",
-      "description": "الخطاب الملكي يبرز الدور الجيوسياسي المتنامي للمغرب (برلماني بريطاني) | Page 3179 | MAP | MapNews",
+      "title": "الدورة العاشرة للجنة العليا المشتركة المغربية- الكويتية : التوقيع على تسع اتفاقيات للتعاون",
+      "description": "الدورة العاشرة للجنة العليا المشتركة المغربية- الكويتية : التوقيع على تسع اتفاقيات للتعاون | MapNews",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxQb2otRDZPc3ZreENoMGt2ZnIzUS1oRVZDaTdGVGJOOV9OanVXY24tWVdrLWRGRldha2VxSzJUNE5IOUEtenF0eFBGeEZsdkMweDM3aXlqQThycXA4S25xaExnWmFYQWxlRFI5VEZ0RF9mMkViSlhjd2J6UXl2dW9LYWNjWkRHNFlCa2o3bEYwS2ctWExLRnVxbGpWcVZ5OVFrWjA0a1k2UWJqWnlvNUcxUDNHdzdRWEVTZ0cwaXNDQmZDMnpfSjRlQ0JEUk9VSWZBNTNIdWc3eFBJNDdubGtmSTBqaW83enk4dUdRa0ptUWxBaFBnRGlQTFpsaVkwZFVUeGdBX1hHX0RtSEl0YzVFNExXQkY0TlVpWlBsTEZodktPS3VrTWNDRXRMYzFFQWdiY3BPWnhHc1RieFZRT19uNTRVdmVPUWszdndFOFlQQW5ScFFiaHE3bGJfZ0xFZDFrNTZleGJ5V1MwNHhuMDFpeHA1VjZhMjBsYmt4NDY1bWZ0eGlfX3pKVXZPZUw1SktpMmdrZExJUmk1WXlZaU5iRVd1QWFOR3dYRklMb3F2bWRkWDU3cXJQU3hiVEY2aGJzeTZ5RTVHMmd0dzFpU05xODZxREZZUGNJRHRVbnlkSllhOEJRMnlQSUlZYzRUWW9nZkRRR19DOVJYdW4wdFF3dFBkRTQxNlRFdmJVT01leE1kNUtsaFkyZXkyU2h5MHEwUVJaWHZPSnhWUV9jdm1jbEIzTlR3Ui0tLWp3Z1UtaHYzYU5fYVFfNVJ4UFZtcWpyZjBsUU1QUnk3Yml6eXA1SW12U0dnbk0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirAVBVV95cUxPN005RDhXNlVOOGo3anlrQWpKTDE4WnRMeEhaWjlYM0stbV9acVBYQ2gzNmlvTG9NODVPaFBLT1pBOGdyR2lKTzlIRWdyVXpydUZJR0JqWHItSGFlajY5Z2VpS003VGJJUlRSM3VyX29kajVPeE1GdDJZU3hES2dkSk1DaU1JaXVEYnppdXVVUlluQzFxcDloT2pVeWpGdFgyUlktWjJOVFNpRHNxRFhlRy1Iam9wemVwSVZsSUhKZXdoR3RYcjlCdURRUW5hZmQzMjRFT29FYTU5V2ExR3Eyd19SWU9uUER1ck1vak1lMHEwLUh3TDhLT3U1dVF4MGFIRDJvLWVjcjN1WFpqRlI4MXB6MjZEeEU3cC1lUHpGRWUyUzEzb19LWk9Wc0ZjVVBtSUdOeWJQRGFBdHBVREtBZFNLeF93aEd3NFFKNXVqZ2VYUlpiWV83alNCNjBPT1F4UDhQamRTM1FnRUc3bXhwQnJWLXBBYVZ5RDk3MkMwRW5GNEQwZE5uTmZad1hqMm03QnJMNDJpbXJ5WEJ5bU1YSTE2UzJ2alRGUUtldGttbFVoNVdOLUlXVEw3OElGYXk1Wm1GeFRKQ01zX0pWUnI4YlRyTTM2LWhWZUxaSWZPaFE1TzlsRmp6X1RzZS1tRTJRNHBiQjVSNURsc1RUcXZBWHNMMUJIVHl1YUI2R1RFSk9yVG5rdFFidkJnZW1BUS02Z0lxZXVHVVNuZUpQaTVyWFhKNm1HdTVTNmdoMDBsWDUzcHdJTnZkNjdnWWZPWEpJZlRTcFdPdTFfeGJON08xLVpnWkkzUS1DTUFiRHhTT0pEWENQam5RdVFXQWxQbkNsQjE1OXBKSFhFNWZpYVFLRE5JZUFoMWlLSmRBUl83TGpwSmVwcmVVdjY2ejE?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
-      "date": "Wed, 16 Dec 2026 00:15:24 GMT",
+      "date": "Wed, 16 Dec 2026 14:52:44 GMT",
       "content_type": "aggregated",
-      "local_url": "/article-93eed4fe748e.html"
+      "local_url": "/article-964c2fbeade2.html"
     },
     {
       "category": "policy",
-      "title": "الأمانة العامة للحكومة.. تسليم السلط بين السيدين حسن طارق ومحمد حجوي",
-      "description": "الأمانة العامة للحكومة.. تسليم السلط بين السيدين حسن طارق ومحمد حجوي | Page 3181 | MAP | MapNews",
+      "title": "الكويت تشيد بجهود جلالة الملك، رئيس لجنة القدس، من أجل دعم القضية الفلسطينية",
+      "description": "الكويت تشيد بجهود جلالة الملك، رئيس لجنة القدس، من أجل دعم القضية الفلسطينية | MapNews",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxPd3pjNWRieUNCZkt0dHNZdDIzX2VKMlVDU05rUGlhTURzOUtvTExZbDdTaXVqYnBPY3RZcl9sN0NXVlQ0U1UtYVh2SkE0WG5CQ2dQekNPVVBMVlZlYThLVjJ3cC1uOFZsV1ZDX3VpT1BiaHRTQnAxS1VMbl9OSE1ZRE9hZExkblc5VzlsOGdRRERVcHJzb1ZVMUl0UVFvbjA3c1BqeDYxUTRxaDYwdEQzM19aNWRaOEdWdGNtOWdtTUpxWjc3WFV3QVBXTWE0a0Zvenp6ZloyVUY4SEJYeThEb1dPaDMzLVBuYWpTRFNYVUUtX1BscUpMeTJ1MHJrdklVLXhuS3BweWhLbkZZbFdPRTRsRTZFV0JnSUNoNFFyYVcyYlVRalBDd214d0NDZXZ6QVZQdlB2R25wNy1iN1N3UWFXN0NaLXZUZU5zZHZ2NmdTTHFRUHNEM0hTOHJqb3p2eE0zMHRyLTBEbm9pUkV0M1VLWDRQT0xHUFpwSS1uVUZ2QkVyamRZTXF5UC13NlRpZllWdFBpbnVXLU5Hdm1qTThlSWR3VjlmNTBpcEhxeVdUeVpkeEZqSlRHMG5yTDh3Sjh2QTU1QTNraHNnWHhNT00xNEVwR0draV9RWFlLcEcwdVkzLTBlX3RXMVV5Y0cwVFE2LVZ0aFRrQ0NmYl9xVHB5aTlyZjRiemZIalpjY2ZqcGV6VmhqanpiWW5qMDlHZHBKeGRPQV91VjJmVVphSkhlaElfSmtFc18xeXR6b1Z5VVBaalFuSHhVWV9HOUtUeXc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxPNnpDYUFxZGViOWNmSXdqWTl0RU1WenJNQUQ5ZXFGSHBtV3hzSktMRVVfUnJvTjhqRTMxSFNvbmVDSG51aEZpOW42elB4Xy1nQXVJd0wwX1ZyNTlNS3RsdlBMN2hhSGRkRjVaM0JZVEVjNWo3X0JKX0RCeHRSMkxWWW0yUVVpOUZiYWFYcDFRVUMzRXZmY2VaZHRJc0RiTExZTjJmSlp0cjI0blp3b1IydmlDTTE4eWFSbmkwaW1MVFlXR3MtQmFpWlE5RFFhUzJKaS1Meno5ZXJKamVjcm5ReGRVeEMyUXpDc2RuMFNVejhtVjNaYWJENlRqeTR0LV9VQWI3M3NWQWxsSng0bHhmLWpoQmFyMmRtRmhqNDVILXdtSElmOGpWTE1YTUllM0kyaGRsRzJaQ1JYN2s1dWpmZVlOLXBNamlMdWhpZVh0WXFBU09kSFljY09UdExLSHNibzNGc2c5dFJuSVhuZEQ4X2QzWUpPNl9vc3JEX1VBdnJrUW1ReVZld1BlTl81Q0JGQ1dtMTh4el9WR202dDlHNjBDem5jTTJpUy14V2pNMmtQNWFlbW5XaEd6bUJLbzZqNzdzNEdvMjhOS3ZKX2hoMlhDc1lzWS1xNFJkRGkwYTVZTEJyT3BQZkI4TTN0ZVoza3dISUItcFQySVpaeUpnN2trVE1jcVBEeWkyN1RCbmpwejNnZnlMZGFqbnBRMHVKSURzMkJlazNGZEJBaTZsQ3FYOFZPMzFlOXN2NFYxOExubXpUbnpFQUlFVWwtLXhkQXRydVZDZk9zU2Rud3hMd1pvcDFvdEE3VGNkSXJfWS1mSHhURWh1by1zMnlTajVlS1dNN2dVUQ?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
-      "date": "Wed, 16 Dec 2026 00:03:38 GMT",
+      "date": "Wed, 16 Dec 2026 13:51:33 GMT",
       "content_type": "aggregated",
-      "local_url": "/article-7502b58bff03.html"
+      "local_url": "/article-ab75fa744c59.html"
     },
     {
       "category": "policy",
-      "title": "فاتح شهر جمادى الآخرة لعام 1448 هـ يوم غد الأربعاء (وزارة الأوقاف والشؤون الإسلامية)",
-      "description": "فاتح شهر جمادى الآخرة لعام 1448 هـ يوم غد الأربعاء (وزارة الأوقاف والشؤون الإسلامية) | Page 2518 | MAP | MapNews",
+      "title": "الرباط .. إحياء اليوم العالمي للتضامن مع الشعب الفلسطيني",
+      "description": "الرباط .. إحياء اليوم العالمي للتضامن مع الشعب الفلسطيني | MapNews",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMiowVBVV95cUxOVERyQmMyTHVZU0I0dU5CMXBndDJscTd4aDVfT1YwdWpGVW50bWk2T292ekd2UGRDMzkxaUE0OVl3QzJVSjNRS3pVZEptTFdsSUtqbktKRTNaRXRFX1FzSHdRSGpycDM1dm1XUHVIQjluN0sza3dxTVliMm9aNFltdVFPdm5samcxblhLZ1RFc2RSS2N4eFFNWU50T0ExQmtNNXpiNVVXaEdQREtMOThUUXh1Q2IzTzlwNXJEZVBmNWhGR2JnOF8xYzhHX2YyZll4R3h4TUZVcHY0Vm5tc2RXQmptUmk2Q2lMdi1QcWVZcHRSZEdZMzItMDNNY1VqQ3UxS29lN0kxTVhTSzZITDJQRXhmRFVJQzdRZnF5QVNJQVpXY2V6VnlhbXJvSjE1SVBEa184UlFZUjc1czJ0Tkh1V1RidEhWYnpvdTA3M0dVVzdWX1BnTW5nUzY3bzdxSVBfQnhyMHFwWU5mb0Z6SU44TDBIUnVxX0JtejZnTVRUMjBRNWUtQ2JPS0xoOGtvWm1Qbi1JQ1ZOT2J2NmZWWmZjWWZFNlRTaHNJSHlVRVpTREVFaDZnZ0t2Ri01SzUtR0dPdmhiN3FiMXNJZWpKclhpSnhnY3dGczhhbG50b3c5aEI1cjhqQTVxRzMwcFlST1Nzc0lObzdYVGRzSHlpaXZ2cUdYUzRRSk0tQ3FvX1hHRlNmS2tUTVFUT1NSc19lUXp0TlloWjIxWHhiREx1M255YWRvcUNrZEZqd1Z3T2tHY0ZnZkdyb3pIeG9YUG5qeUZJYnB6Y2dfemcwMnlCVEo2ZVZVSW0yLTRBM01UMG0tRm11TWV5RklHMnJuMmx5cDlXUmI5bE9yNEs3QW9oSjVhOGh6Yi13d294R2xKVkhkdkxaZFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8ANBVV95cUxQaG52RU5HOEUzeENXdGwyU05nMlZLRjZsaW1fMHRSMGRNZ1piVWEtTW1ZMHRLejZBYTJNNm95MzktU19kSHFIQjBnYXZHOFVWUktiZ1c4MEc5VmNOc2FCZldFZ1MxeHpKMFlkdmhHX1lmcmZOcVFCdlJyZ1N3ZWprcmVmeU5mSHBBWlgxdnBNd0dvN3psZG12RDRpcjhGdnlnSkhRSEVwODk4NllVWFUwdFFHTVBhN0hteDlPdUdOZDdDcGxRY3pkMnA2VnRUZVRTaTQxeGcydWRBVzYtQU5XMnBEM3k4allUR2h5Y3pJQ1pKbFVLekZoTmFTYTZORkY5SGRHcUYyZmRXTlAxYkIyWnM1X2htN3gzVTN3bk8zTWtVVThXcGlCUXE3a2JETTE0bXpRakktQWdXQUlCTU9VcXhERDJuU2l3WnNJWGpMRGRDdldTYWZZQkVpZEk2bXUwU0RpaU9EY3RNdlpEaHd6SE5feXJjdkljZVlPZ1dCSC1GZk1DYnpiY3RyQnBpNktKVXJyekJYeE1IUEhvczc5SWs0eUtoU0xfaXBqRllpUTRFZ1FOdzdISkVNTVNrZXMxYzYwcTFuUXNaSWtZdzBUYmxOQnc3TmxQUFRiMjR3Y1pwUF9kcTJlWnpWakxSTFJr?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 15 Dec 2026 23:50:34 GMT",
+      "date": "Wed, 16 Dec 2026 13:06:49 GMT",
       "content_type": "aggregated",
-      "local_url": "/article-365b63f8d8d4.html"
+      "local_url": "/article-c715cccc6bad.html"
     },
     {
       "category": "policy",
-      "title": "وزارة الشباب تتجه إلى توسيع برنامج \"متطوع\" ليشمل أنشطة تطوعية على مدار السنة (السيد عبقري)",
-      "description": "وزارة الشباب تتجه إلى توسيع برنامج \"متطوع\" ليشمل أنشطة تطوعية على مدار السنة (السيد عبقري) | MapNews",
+      "title": "لقاء بسلا حول موضوع \"الخيارات الاستراتيجية الأكثر تأثيرا في مستقبل البلاد\"",
+      "description": "لقاء بسلا حول موضوع \"الخيارات الاستراتيجية الأكثر تأثيرا في مستقبل البلاد\" | MapNews",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMirgVBVV95cUxOa29EUFYtTHBSbTVoT2k1eVpMa212Ny1WWkVMd0RUQUQ3TlJLdUtZVnZlQzhHQTZ6aHpRUVFyWHpETF9uTjY2Y0pNdjEzaWxRRHVvRHBTcVkxNGF6MEIxcEItMDg2QnN0Z3hWYm1HVm1Oa0NsRGs4YUZzcVgzaDctMmFhV2FmMGI3TVQ3czJyM2N1dk5yTWY5eWpCQWNlcFpacG04a0ZmNDlVWVpfQmwxY1VyN1VySnkzOElrX3BRcGY2bzhISjluaE9wM1ZXQTNiT21MSmFBaGNrRHlrUURMeGJqRlpUU2xBMHdFazVLbDNlMkg1azdOR0t4aDR0dTduV0dYc1B0WlVERE8yRGNNV1FqSFJqMzZWLXQwRDBmUlAtcFhMc0RmSVhJVE5BaEk1bllBTkRwd1lPbVpZa3VCMzhzVndWWklCZF9lWVNzZ1FjUTduM2Nob21VQ2R4QXdKbzFGYU5aLWNuX3NhRl82Zmk4VWVYTkpiYUpBNS15SlVnbjNhSDNOeGpiUmxhRUlKNkl1akNub2h0V0NxQkw3WEZJNFZuVjZrSnprOHJfclRENVFvYVFPanBwaXk3TzNLN2gzQ2hmUXFfa1kyRkZUQ21ONE02d0xnNW8xUHVZc0xXZWtrdER3NVBBdU96QWNFWk02bGJWSTFhQ1JjYzl0NnB2MmNCQnRLZzJ3cGdHV3pXaG9paFJhT19PcHNvbEJNbHljckZPeFI3aU5zWlFQNjhieUhWczNyRDBaREZ5bkg1Wms3bmtNc0ZVMXI4SUpFalpQa3VjQ1AyZlVGN1V5MkVFZUt3eHpzUmVQbVZsMEFWZ2ZpVG13VURvREVGTHpydnFCTWtzQTdjcS14d1NYOVA1OTdZeVVhc1E0dUN1SVJsZDJNSmpKYzloYUZQQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxNcEtqdTQyV1FLeTdRTC1xNWRRVTR5am5yOTdUTGQzRUJVcmxFTGRNRE8yVW9OcFF1X2FVQVRFYXVQV05EU3l0V1dYOURvYlV5ekl6X0dvZzdvZzkwMXlvZE13Y05CamZJTjFCcmw3cnI5UkdMQWR1aEV3WjZDaVh0NnRWMDlMSDl5QlpPMUJDMHNHOURZVi1DMkhTeFZ3elo0WFNVOVBqNHlBNElmcVJQZEpPenBBQ1hmVUwzM3hWYWZTcHVsSWFhQ3lFZG54eXU4TUg3N2JGaFRXS2dGN1RnUE1MYmxnZUZTbWh4eEJkSDdRR1F4VWhZR29xb3o2ZWo1QmRIay1WWldkb2p4OGluUWlwbGFrR0gzQ1dYc2NvVUVldGdWcVNoZUdIazVpMlk5aTZ3NmNFaXRuUDJiQlZZT2NzZk5yNUZMdmRGVDRUM1Z5UTBVOFFjSjBiNkNRM2dYVHVSNE9wV0lZTWJOQ01jUnZjOGlVQjVhbU14bWI1aWwwUC1Hb2tEcmtOV3hEeXcxbWIwZVRSbktYY2VzaG80MnpnWmMzVWpSX2pPSDNVdWlLNGtncWY1NllPd3FYRU8wYmJqNlZXSHYtSEtfRlRhYzlubUNoQjhJbXVfWlpWSkJtTjhrUlh6dWh3bXlzbU1EMkwtbC1BRGFoZm1QSGlPdjYyWDlzYmNnRWo5TDEwT0FxM2VEdUplS3NXZmtvZzNjbXpKTjh0Z2tNSnRyV2pBZ0pCMFpjZzFsOGxkcklJeWNBN0QxOC1IV3o2VDFhdjl2Sm1HODJwbDdYQUlJWkJuME9YNmNrX3o5cExVT0d4RVdYa1By?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 15 Dec 2026 23:33:21 GMT",
+      "date": "Wed, 16 Dec 2026 12:45:20 GMT",
       "content_type": "aggregated",
-      "local_url": "/article-e4b91956ddfe.html"
+      "local_url": "/article-0c2852bb20bb.html"
     },
     {
       "category": "policy",
-      "title": "انتخاب السيد أحمد التويزي رئيسا لمجلس النواب",
-      "description": "انتخاب السيد أحمد التويزي رئيسا لمجلس النواب | Page 3190 | MAP | MapNews",
+      "title": "المغرب وإسبانيا .. اللعبة الصفرية",
+      "description": "المغرب وإسبانيا .. اللعبة الصفرية Hespress",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPT25ZR1BIOUhvbzZaM0o3dU1IRFpMNDlXbzVnVnowOGg0RFpJUmxCQVlMMGxyUi1BaTdLVXVTLU5wOUw0dWpXaFU0R05vQlZiMWpKUTBrRHdrZjdNdnpCV1lnRVNReG5jT0R4am5uSHdJMkUzeGR5ZVZoUXJoQmlIVmUyT25TZTZNMFE4YXRwOTVGamJXRlB1RkllalJqWVFUY1pBcVIxekpiMGZKQTFzSWVxRFg2dFZsblhkeG9uMlBkMEltVWdVaVBnMVlwVjRhYngzNk5jLUxLX1Q3ck5SX3VFN2JIVFBQbDRRZDVlSm9lY0RONGlEQ3BQUWFIRnRtaFBMbUFyYTVSYWRGcndhQlo0bVRHaVY1WmNtWEVoeTE5NVppWFpWajViRnN4MnFHRDhVM2NKVkJ5RUZnY2w5TjhCc1laZ0UtV0ZoWldyNWVnYkxkQzlxTWpNdVplemU5UU0tUWljRnUyemJkUWhPVUZCcGxkaW9fNDc5VjRub3NtZC1ZODUxeEhJRUZfZ0ItY3NkYm1EcEVCeUtQSWJPdHA4VDgtM1A4c1lhTmJVRmM1VURYNnJYZG5aQU4?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 15 Dec 2026 22:51:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNMmxXX3pSLUgxR0kzdU5RQjZ2bG5BY19aajl3Y1FoNi1NU1VzUmVlRV85NUpmV2xlSjlqZUdLTTg3ZUdrNTAyM3lvWjNiSVk5RVNTcEk3TkxRaElHekhQQ3JaYXd5TUVQV2pCY3ZHc2RPcThIUjA4cktDN2MyZVJNYVlYSlFFcUl4dHhXWjAzTXBOdDZ5ZVhTWDNyQzFoQXZLRjloQ1BkUUNIaGREb2JGQW9NYmMtWEpyZWFCQnAtNk5jbHJmanNvVDd0SzN1N3dwQlB2QVd1akpxWmZWeXRqVTU0SnZVZUhpUkxTWDdiaFl1MFFJbTUybWJmSFlmcmpSM3otYXBHdFczNFh1anByQXJ5MHM4ZlZLZGVMbEpRWHNfYmtDNTJMVFlMaw?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "Wed, 16 Dec 2026 11:37:51 GMT",
       "content_type": "aggregated",
-      "local_url": "/article-aaf931efe20f.html"
+      "local_url": "/article-8065e8d9bbce.html"
     },
     {
       "category": "policy",
