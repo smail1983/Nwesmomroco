@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:06:54.578741+00:00",
+  "updated_at": "2026-12-17T14:24:35.592818+00:00",
   "articles": [
     {
       "category": "business",
@@ -423,18 +423,6 @@
     },
     {
       "category": "policy",
-      "title": "الكويت تشيد بالمبادرات الملكية في إفريقيا",
-      "description": "الكويت تشيد بالمبادرات الملكية في إفريقيا SNRTnews",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9sR2xqRVRfd25pTmc4S0VGaEZkbWlzTC03N0ZGT0JxVVFsRWdkUi01VWxlVG9ZS3lRY0d0azVCODdkWHdDX3NsZ1hoXy1vUVk?oc=5",
-      "domain": "SNRTnews",
-      "source_url": "https://snrtnews.com",
-      "date": "Thu, 17 Dec 2026 04:19:39 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-17a0ba7c3fb5.html"
-    },
-    {
-      "category": "policy",
       "title": "المحمدية: اللجنة الإقليمية للتنمية البشرية تتدارس عددا من المشاريع واتفاقيات الشراكة",
       "description": "المحمدية: اللجنة الإقليمية للتنمية البشرية تتدارس عددا من المشاريع واتفاقيات الشراكة | MapNews",
       "image": "",
@@ -468,6 +456,18 @@
       "date": "Wed, 16 Dec 2026 21:31:31 GMT",
       "content_type": "aggregated",
       "local_url": "/article-b886c543a2a2.html"
+    },
+    {
+      "category": "policy",
+      "title": "رئيس مجلس النواب يستقبل سفيرة المملكة الأردنية الهاشمية بالمغرب",
+      "description": "رئيس مجلس النواب يستقبل سفيرة المملكة الأردنية الهاشمية بالمغرب | MapNews",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxORzh5aGs4RHBpcjRldDlvbzVUdzVTOWhUREdPYjQ2NW1hVkdIWFVaMnh3NHlyVmpQem1WZXQ3MzltNDB5YWZDMFBzMXNnWjhiRjZvNDB4YnVCd0VjNmx3WU9TMnVPV1JwQlpZZTdpX2t5NDVqLXZLWkZMaU9PNVZnVkRaUlRoSWpXdDU0bTFWTmFpUTdwajh0cnNpajRHT1A0Nmd5OHpqd3RjLTJxanlFb1JzejJOd1dZa0FMa0lMMm81SmY4dmQwd2NodUxDZ3FKT2xFd2x5Z0JvRWd0QzhLTy1sQ2NrRTVEZ1VyNVA0Ylo2MkJYQmphNFlQdjVPZ2xyZ1VSTXVwaDVmcnBnUHZQMzBCNnVEemFlQWhnNVhjUE8wcFlQejlFM1g0bm56S3hzaTN2SUo5bk1hQ3V1dXVlaGxZU0xhXzdKUW81bWM4SHdXTDhBN01hYXB0WmZ3WWhzUmNZaVBoVEtvaFNEbm51SjRIWk1QLTVvY2hibS16UHNNSHhDZldpY0tzakU0NDRtWFl4SE5rSU51UVUxaWgtOW1lV2FGN0tsMm9rQUlZQTJYemNPYVlfaVBDQ2hDYTN4SmNIZVF1WHhBMHY1YlJrMHY5V3VXWkQyUFNNUzl3Vm9fX3BsZDRPTmVZWWFCR3E4dTdBak5QaDhxY0FoOU44NEsydk1zb1hBb1ZfWDljNkkxbFM3X0YzSC14MjR5Nl9jMzRjYWhBeFhsd1k5S2hJbFdySEcyR1lYTmc?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Wed, 16 Dec 2026 21:24:10 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-c6b4dd8f2e6f.html"
     },
     {
       "category": "international",
