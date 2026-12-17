@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+<title id="t">ملعب مغربي استعداداً لمونديال 2030</title><desc id="d">رسم توضيحي لملعب كرة قدم حديث عند الغروب مع العلم المغربي.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#182b52"/><stop offset=".58" stop-color="#f29b62"/><stop offset="1" stop-color="#f6d49a"/></linearGradient><linearGradient id="roof" x2="0" y2="1"><stop stop-color="#f7fbff"/><stop offset="1" stop-color="#91a9bd"/></linearGradient><linearGradient id="field" x2="0" y2="1"><stop stop-color="#2e956b"/><stop offset="1" stop-color="#124b3d"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#sky)"/><circle cx="880" cy="190" r="72" fill="#ffe2a0" opacity=".8"/>
+<path d="M0 405 Q250 345 500 405 T1200 390 V630 H0Z" fill="#263c3e"/>
+<path d="M100 410 Q600 220 1100 410 L1050 520 Q600 410 150 520Z" fill="#24364b" stroke="#d8e6ef" stroke-width="12"/>
+<path d="M130 408 Q600 240 1070 408 L1000 450 Q600 320 200 450Z" fill="url(#roof)" stroke="#fff" stroke-width="8"/>
+<path d="M210 435 Q600 350 990 435 L960 525 Q600 445 240 525Z" fill="#344e63"/>
+<path d="M260 470 Q600 410 940 470 L900 550 Q600 495 300 550Z" fill="url(#field)" stroke="#d8e6ef" stroke-width="5"/>
+<path d="M600 430 V520 M330 480 Q600 430 870 480" stroke="#d9f2e5" stroke-width="3" fill="none"/>
+<g fill="#fff6db"><circle cx="265" cy="430" r="7"/><circle cx="930" cy="430" r="7"/><circle cx="600" cy="410" r="7"/></g>
+<g stroke="#dce9f3" stroke-width="4" opacity=".9"><path d="M150 415L300 505M300 380L420 515M450 350L500 520M750 350L700 520M900 380L800 515M1050 415L900 505"/></g>
+<g fill="#f8fafc"><rect x="120" y="515" width="960" height="16" rx="8"/><rect x="160" y="545" width="880" height="8" rx="4" opacity=".7"/></g>
+<g transform="translate(65 85)"><path d="M0 0H155V112Q80 155 0 112Z" fill="#c8102e"/><path d="M77 28l10 30 31 0-25 18 10 30-26-18-26 18 10-30-25-18h31Z" fill="none" stroke="#087a42" stroke-width="7"/></g>
+<text x="600" y="72" text-anchor="middle" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#fff">المغرب والاستعداد لمونديال 2030</text>
+<text x="600" y="116" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" fill="#fff">رسم توضيحي لملعب كرة قدم حديث</text>
+</svg>
