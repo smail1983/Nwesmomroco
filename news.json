@@ -1,6 +1,59 @@
 {
-  "updated_at": "2026-12-16T17:59:14.437978+00:00",
+  "updated_at": "2026-12-17T09:04:00+00:00",
   "articles": [
+    {
+      "category": "general",
+      "title": "أساتذة التعليم الأولي يخوضون إضراباً وطنياً اليوم للمطالبة بالإدماج",
+      "description": "دخلت دعوة التنسيق النقابي الثلاثي إلى إضراب وطني بقطاع التعليم الأولي حيز التنفيذ يوم الخميس 17 دجنبر 2026، احتجاجاً على ما تعتبره الهيئات النقابية استمرار هشاشة الوضع المهني وعدم كفاية الزيادة الشهرية المقترحة البالغة 500 درهم ابتداء من يناير 2027.",
+      "image": "/og-default.jpg",
+      "url": "https://en.hespress.com/151143-moroccos-preschool-educators-announce-thursday-strike-reject-mad-500-raise-and-demand-public-sector-integration.html",
+      "local_url": "/article-morocco-preschool-educators-national-strike-december-17-2026.html",
+      "domain": "Hespress English / الديوان الصحفي / 9TV",
+      "source_url": "https://en.hespress.com/151143-moroccos-preschool-educators-announce-thursday-strike-reject-mad-500-raise-and-demand-public-sector-integration.html",
+      "source_urls": [
+        "https://en.hespress.com/151143-moroccos-preschool-educators-announce-thursday-strike-reject-mad-500-raise-and-demand-public-sector-integration.html",
+        "https://eddiwane.essahafi.ma/2026/12/13/أساتذة-التعليم-الأولي-يعلن-عن-إضراب/",
+        "https://9tv.ma/رفضا-لمخرجات-الحوار-الاجتماعي-أساتذة/"
+      ],
+      "date": "2026-12-17T08:00:00+00:00",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث.",
+      "content_type": "original"
+    },
+    {
+      "category": "sports",
+      "title": "أربعة أندية فقط تحصل على الضوء الأخضر للتعاقدات الشتوية في البطولة الاحترافية",
+      "description": "أعلنت العصبة الوطنية لكرة القدم الاحترافية أن أربعة أندية فقط استوفت الشروط المالية والإدارية الأولية للتعاقد خلال الميركاتو الشتوي، بينما ظلت ملفات عشرين نادياً قيد الدراسة، ولم تودع ثمانية أندية وثائقها داخل الآجال.",
+      "image": "/og-default.jpg",
+      "url": "https://lematin.ma/sports/botola-4-clubs-autorises-a-se-renforcer-cet-hiver-20-dossiers-a-letude/381445",
+      "local_url": "/article-morocco-botola-winter-transfers-four-clubs-december-17-2026.html",
+      "domain": "Le Matin / Le360 / L’Opinion",
+      "source_url": "https://lematin.ma/sports/botola-4-clubs-autorises-a-se-renforcer-cet-hiver-20-dossiers-a-letude/381445",
+      "source_urls": [
+        "https://lematin.ma/sports/botola-4-clubs-autorises-a-se-renforcer-cet-hiver-20-dossiers-a-letude/381445",
+        "https://le360-le-360-anglais-prod.web.arc-cdn.net/sports/only-four-botola-pro-clubs-cleared-to-sign-players-in-winter-transfer-window_K3JMIQNPJBFYPNFIUXMGKQGEMM/",
+        "https://lopinion.ma/fr/sport/newsroom/mercato-hivernal--quatre-clubs-autorises-a-recruter-le-wydad-et-le-mas-encore-a-letude_a66161"
+      ],
+      "date": "2026-12-16T15:25:00+00:00",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث.",
+      "content_type": "original"
+    },
+    {
+      "category": "international",
+      "title": "غوتيريش ينتقد عجز القوى الكبرى عن وقف الحروب مع اقتراب نهاية ولايته",
+      "description": "دافع الأمين العام للأمم المتحدة أنطونيو غوتيريش عن حصيلة عمله خلال مؤتمره الصحفي الأخير قبل مغادرة المنصب في 31 دجنبر، وانتقد انقسام القوى الكبرى وعرقلتها جهود الوساطة الدولية.",
+      "image": "/og-default.jpg",
+      "url": "https://www.reuters.com/world/europe/departing-un-chief-guterres-blames-big-powers-war-ridden-world-2026-12-16/",
+      "local_url": "/article-un-guterres-major-powers-wars-december-17-2026.html",
+      "domain": "Reuters / Arab News",
+      "source_url": "https://www.reuters.com/world/europe/departing-un-chief-guterres-blames-big-powers-war-ridden-world-2026-12-16/",
+      "source_urls": [
+        "https://www.reuters.com/world/europe/departing-un-chief-guterres-blames-big-powers-war-ridden-world-2026-12-16/",
+        "https://www.arabnews.com/world"
+      ],
+      "date": "2026-12-16T18:00:00+00:00",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث.",
+      "content_type": "original"
+    },
     {
       "category": "business",
       "title": "ديون برنامج فرصة تعود إلى الواجهة.. هل تتدخل الحكومة لإنصاف المتعثرين؟",
