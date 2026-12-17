@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-17T14:24:35.592818+00:00",
+  "updated_at": "2026-12-17T18:36:55.744853+00:00",
   "articles": [
+    {
+      "category": "sports",
+      "title": "المغرب يعرض ثلاثة ملاعب إضافية لمونديال 2030 وسط تحديات إسبانيا",
+      "description": "تقارير صحفية إسبانية تتحدث عن عرض المغرب ثلاثة ملاعب إضافية على الفيفا، بالتزامن مع نقاشات حول توزيع ملاعب مونديال 2030 ومكان المباراة النهائية.",
+      "image": "/world-cup-2030-morocco-stadium.svg",
+      "url": "/article-morocco-three-extra-stadiums-world-cup-2030-december-17-2026.html",
+      "local_url": "/article-morocco-three-extra-stadiums-world-cup-2030-december-17-2026.html",
+      "domain": "NewsMorocco — تقارير AS وEl Folio",
+      "date": "2026-12-17T18:30:00+00:00",
+      "content_type": "original",
+      "image_credit": "رسم توضيحي رقمي من NewsMorocco، وليس صورة فوتوغرافية لملعب قائم."
+    },
     {
       "category": "business",
       "title": "ديون برنامج فرصة تعود إلى الواجهة.. هل تتدخل الحكومة لإنصاف المتعثرين؟",
@@ -392,6 +404,54 @@
       "content_type": "original"
     },
     {
+      "category": "technology",
+      "title": "عاجل: سهم إنفيديا في 2026.. خسائر تتجاوز 33% وهوانغ سبباً",
+      "description": "عاجل: سهم إنفيديا في 2026.. خسائر تتجاوز 33% وهوانغ سبباً CNN الاقتصادية",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPcF9OdURGYnN4NS1RaVpRZEtaY3puMUkyRGtSSlN3U1A1Z3U4M2lYVEd2QmIzaUpadTc1b3BKdHhSRUprdmdISXE5QV9fazNicW12d0tNU185bUxpZ3RSSWZ1bXJDTjV0RlB6WlM0RVllMEZJSGxESEIwQ3A0SmcxOE5WVjRGNDA3cFNZeV9FdVlfMnVNZVlGLVdUTlNMeUZpRzBZcmc4YWFaUUoxWWJFQ2lCRTh4ZmNuX3g2OVpIZk1VS2xJMlFwYlZUTVN1eTRPT2Z6NnZJdVgzNDNabVNwNVplR2ZVUm5tMmpKb0UzYnhNUm1sbEE1RGtyUTJ5LTk4ZllGU1lHeFVzYTZ2cFJvbURkQm0yd1Mza21GcThoanVnNXVaWW9ic04ybVRUQU82Vl9lZ0o5VUtTbjBWaDJzem5qdVhWWjdPSVFGNXZsQWFqYThnMjY3cXRWM0Z6Ni1WNjNOSmpQVDZJU0JfdERTQWt1VEJtd2UxdlVIZ0xDdFM3MmlGbmpXQUdPZ1kxVUtUU2lUUUpXaDR5aDM2WGN4RQ?oc=5",
+      "domain": "CNN الاقتصادية",
+      "source_url": "https://cnnbusinessarabic.com",
+      "date": "Thu, 17 Dec 2026 17:22:20 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-241064d8c83e.html"
+    },
+    {
+      "category": "policy",
+      "title": "وزير العدل يقدم أمام مجلس الحكومة عرضا حول مشروع مراجعة مجموعة القانون الجنائي",
+      "description": "وزير العدل يقدم أمام مجلس الحكومة عرضا حول مشروع مراجعة مجموعة القانون الجنائي | MapNews",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxNb2ZxVVJMSkdVNWJHQmZkOUx2WjVhWHBYNmhqRk9BNkNzZWtEMzAzYnVDOTFWR3pBeENjTVlWc0pYUVc0VGV3dzJuYjVOaHNYZTJBXzVwRFpIN1MxMldtLWtESVV2NkJaUGxLaFNUdmZ4cXltVFlvaFREbWUwOEN3N0g1SEx3UF9ueUVYWGxNNnZKZHVxUUpUZEN4MlhqWW83UlRMQWljZW1OSFRFOVlUYnROUlpRYW90Qmw0MFJuUWVpWFRFS2otUG5ialBuRFFFREtLeUJTZnNEQ0J1dWJIeTlfU0tmX0djeUdXQUZMWkRaMmhNS1VROWlOa0pjSUJZdmZKVVBuWVJoM19jbWNxdnl3VGx0RVRSSEQxYmVZZVhyM0ZyTjlZZ1VxeGt4QU1pX1ZnX3NLXy11MGNCcWxDdHZFZmhnbUVwQ2llbVdFQ3pIb0Q0aDJEZWNUVGRZTGJTeDM2ei1NWG85dkNwbHdhMXIwOFViQ2NYeE93cWhDYW1QY2ZZbllEeUpfbDFDNVN4eHVEV2l3QmZHQjlNUkRxS0YzMkVEQzhYUE91OWNRTTYtSHF4VlV0YXh3aDNQSXYxOFhaQXJYNG5nYzROUzlFcjhjMEVQN1VxRWF0bmljZUtpOUpOcGlseE1nZXFsektlYmVjZHdheEY1R3BMbnk2UU85aVNNaWVodWt5cHhKVXJ6dEdUT1BhY0dtY1ZGeVBDdXl4ZkY0cFd0X0NjMzNlWTFvWjVxSXdwVWNXNUhiekFOVndBYUswZ2pTTUF4QmlsWk5EaVRKYWN1S0wtTUlwbnNrV2kxQ0pfLUlvRTVHOFh3QUZWNDF5V2VlWUZwQ2w1dERaY3hsUW5pYkpzZXphWnNZbU50eU0?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Thu, 17 Dec 2026 15:25:33 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-085473f19b4b.html"
+    },
+    {
+      "category": "policy",
+      "title": "بلفقيه: لا يمكن قبول استمرار \"النوار\" واختلال الولوج إلى العلاج بالمستشفيات",
+      "description": "بلفقيه: لا يمكن قبول استمرار \"النوار\" واختلال الولوج إلى العلاج بالمستشفيات Hespress",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNUlVZUVJVSVd6TnBTVE1aa0NVTFhKYl9SLWgyaE5nSnh0Sl9PWk1ONmdrWFFua2FwNHBDVDIzcjN5ZGRhUEVWRjJmb3VadWVQeV9BcmFIOWNrOWZsWHhtMjJqRHhxR0N1UHJJTnd3dFJvb2M1TndrUllXclBsSEdaSF93TE1yMVB1bDQ4S0FXOFZFZV9mdUxqd09sVWJ6WHc2UG0xYnZXTXczbHU1SV9TTVQ5T3VweEQxRlhLUzd5X3g0bUxpQTZ6THFxd1JsVllyNXh2Y24tMzBFYVg3VE9zWGdLbzlNemExUFdIbmk4VWd1WXNnRTVURUZhZnNlUlFFSFA0eWxLd0hodXpPVzRKOHZVakp3V1Zxd2x3c2VwTVRLblRnVk81YUpnM1VOcVNhMjJUQmJJajBiMVQyUmFxNHpyaUc3ZmhrckpIdWQ0cw?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "Thu, 17 Dec 2026 15:07:42 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-226ce7d2456a.html"
+    },
+    {
+      "category": "policy",
+      "title": "الرباط .. منتدى يناقش موضوع العقد الاجتماعي في الشرق الأوسط وشمال إفريقيا",
+      "description": "الرباط .. منتدى يناقش موضوع العقد الاجتماعي في الشرق الأوسط وشمال إفريقيا | MapNews",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQXzB0ajZDVllWVVNPYjhmdkN5eW5xNklvWDB3RXB4dF93TzBkd2VVbmExZXl2ZFFJT29Qb1hRa3hSd3drVmxIbXFSVmhkejhhc2ZIc3h2ZEI2eFNrUUlkOFBXaUJjRmVFRHRvVDlpV2NoUS1KUjRWSVBpTWN2c2p3WUJqNWNTUzZaVmlOakRyMk4xNWMtT2JRdWdyQ0ZmMEk4NldLbS1OdTd6MkVGa0w4cVNvTy0zNTlkTDNNNnRtd2k2OFNEdHo0VzM1LVlyYXpxN3cxS0tkZjNyWHJPSE9xTFRqWEF0Q3dOTWJfQzZ1X3JEamVwMkJCTHRwZVY5YU9jRDZ3VEU3bWwtbFZFaEJfWnNCSHRLYmNKVjU1cTBDVFhwVVgwbGJaNWNSU184MVZSdzVsSVhUOXc4dWROcFUyWEtHSXlacEhkUmpVS1FHcXJfMEtoT1dlbEFWSWd5OHBseXZPU2MtdzhUb21hcFlTMkdhZWVJRmRseGpialo2by1LbnY3cFRrelIwendsbkg3OWtMZFBmRWtiS3lSdFREd0JsTDBfa0Y0b25QZjJkUkJZZHMyOVdvaTZhclQ0NTBfYVRCOWswZ3J3WHFCOG1CVXZsSjZqbHk4TEtRclZzTHlrMUxMVkRDREFmYUpTcElJdGFEYVM4MWRrdHlSSzZITG1KY3RhdEpxZDhGVlh4UkJZak1FcDlVZC1QY3lRcm5LVDdUSHJHU0N0X3czU1l1TlVMQTN6TUxfcXhUUnBYNHNpSkJaeWt2WXU2dEd2OENPc0cyNDFlUUpwNVp1Z19VcmVtUGg?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Thu, 17 Dec 2026 13:20:49 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-00220a7e34f1.html"
+    },
+    {
       "category": "general",
       "title": "أساتذة التعليم الأولي يخوضون إضراباً وطنياً اليوم للمطالبة بالإدماج",
       "description": "دخلت دعوة التنسيق النقابي الثلاثي إلى إضراب وطني بقطاع التعليم الأولي حيز التنفيذ يوم الخميس 17 دجنبر 2026، احتجاجاً على ما تعتبره الهيئات النقابية استمرار هشاشة الوضع المهني وعدم كفاية الزيادة الشهرية المقترحة البالغة 500 درهم ابتداء من يناير 2027.",
@@ -420,54 +480,6 @@
       "date": "Thu, 17 Dec 2026 06:27:09 GMT",
       "content_type": "aggregated",
       "local_url": "/article-832e3f255de9.html"
-    },
-    {
-      "category": "policy",
-      "title": "المحمدية: اللجنة الإقليمية للتنمية البشرية تتدارس عددا من المشاريع واتفاقيات الشراكة",
-      "description": "المحمدية: اللجنة الإقليمية للتنمية البشرية تتدارس عددا من المشاريع واتفاقيات الشراكة | MapNews",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMixAVBVV95cUxPLWxEd29LOWgxZHZtNUhQTXFKdldrUXhVRWxRYnExYXdoVTE0WVIxd3VVcGkwb3o1WXRjV1VaZDhCUUhuVGNXMXNhTVZKbXNfWGF6dVQzMHo2T050aGhmSzhKYlltSHdGSzFIR1U0S2FnRkNkNE0xLTdNLXNuWGptc3dadno1WEdPejV2dVJULTlDQjI0S0kyTDkyNlRGc1NTdGJwdVRCMm9JWmE3dXdJX1VqSUpQbkhES3VTMTFGOW1WMVZzWV9ZVURleldYZGFQSEtMWEVWd3ZtOXVNejlzSlQ3OGtPVEFsckd2NUxzOWJjUURTdUNTV1p3RmFmSjI3dE5ZTTFNSzNvUngxR0JVNnZicS1XY0t3RURMMkRSbTE3Q1V2dVoxR3BlWks0Z2hqZUJwNy1nYVF0YXlFeFVfVDFYZ3hESzR6WU43cV9rTVhueGptTGxOdmRBRnZqc1RwQnhTbkdpMGRObnlqeXp3QUw1dVhINk1WT3RBUE11NFRtYUJQLUowQjJ0c0h6bm5WZi1kZWt1U3E3RHBUQy1XRnd6enJZZS1wOTdtb0Z0M2RPXzNKSXdxaVBRaERybUhaZGxvdW1ZSU11VlJxejlPbTZ6Y05PVnpyTlRjUmd6N0JQRE5nVl9McmZBMXV4dXpVQldWUkk2dHBIWFMzUG1zcHpYd2JubkU5b01TX2dZZExNZ1R5MF9zMHZ3MENvX296Tnkway1jN2lQWlUwdGp6Mm1YcElfODZhcFR1UDJWVGIyeEpveWZFbXE5aEtGU3g3V1d0dHRsQ2JIZnlvM2t3aEstby1DeXVjOTZtTTltU2pXdzBudGVtcWd3a29mYVZhSjRuclhEczVja1JOeTJhSDdIV1J4aW5UcFhyMTFUQ2tqWnN3dzdUUW9ra2xSTHhIMS13R1hOeFdXc3JMdlRkQ1VNRks?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Wed, 16 Dec 2026 23:37:48 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-794d6a0afb2d.html"
-    },
-    {
-      "category": "policy",
-      "title": "تطوان.. مبادرة مغربية إسبانية لتطوير الاقتصاد الدائري وتثمين الصناعة الجلدية وصون التراث الحرفي",
-      "description": "تطوان.. مبادرة مغربية إسبانية لتطوير الاقتصاد الدائري وتثمين الصناعة الجلدية وصون التراث الحرفي | MapNews",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMitAVBVV95cUxQYVpyYjZxNUd3cFBpV2E0eGdiNnhkR1ZFWDRLWmxXT0xzNkw5b28wOG9UTnpYYVYxalQ2cVVKT0tBWmZydFNmNlpHbURQTE9yMDhQQVRKSjhaOUstUjQ1b0FQdTVVWW5BYVJBSDN2a201WER2Vjhia0pyWDBKbEF3NXNscV9Qb21rR0Q4VjlQcjI1Tlk5UEVFZEI2V1NYems4OVc5RUFZR1p1cEZoUTZKRjh4cmpfX3VZejFyeXR2S1FtdW1VblF3U0Fmd2dNWnlTd0lUWVJvLTBub24tbkVaaDhfd0UyMUl3blk0YldZNTBEV01vUkhHRkVXUHBZYzFQMjRfVzlnNHBQVkZHTldOb0VsZ0JRWjN6bnhvREhBMGdZSF91NVkyLTA2S1N2RFh6N3RJeC1qcjRzdlFHNkZ1ZGVKc014cnRkS24xblc0WUY2M0dMV1Vla2xPVUxjQjhnaDM2SVFZOVlNVEVQaXJjb0tNdVFJdllkNkNrM1ZsVzhCS3ZiYmR3cFhrOWs5MDVmQTFHakRtYzB3b0VrcHZmc2hTWmJXMWR1Z2tHTnRLdTNCWUdsWG05cWpTQkNKOVhDSVpPZHNmYWVMYy0wdDN6N0xLeDd6UGJYY0RncUxCOUtfRzZXOXdrU1h3VXhrRU5kWHh2ZUUtSkdaU3NNYm5CN1dVSnBzR29rTnd0V1VaVEZyMHFjNkFFVUhiUVE1TEZVaGdRd2gwWW9oM2pVSWNCbzlyd2wteDNIYTA1cmlONW8zWE1VSXk2MTZYN3B1VHBXZnZFZGZ0eURGekY2Rkwtd0tWeEpYZVV4NF9BV1MxSlhoUUFoVmNMNVFLTGJBU0tsVVllOGo0ZWFobHRLVUEzX2RmTTdVMG1UX21hVGdhNE5YZVFmaTZFeUl4N0tYaTRESkZlTg?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Wed, 16 Dec 2026 23:32:21 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-7486f4b2818a.html"
-    },
-    {
-      "category": "policy",
-      "title": "رئيس مجلس النواب يجري مباحثات مع سفير فلسطين بالمغرب",
-      "description": "رئيس مجلس النواب يجري مباحثات مع سفير فلسطين بالمغرب | MapNews",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMi4gNBVV95cUxPRkpxbnB3eGlFaHZ5Zzhjb1lWWEZ1TldIbDNsTWpxTk5uaFFPZ2lqQ1M5UTJNUHlMUmZmQlIzUEZLYVloNWVYVUM2MklkRTJIaExDNzNFdG5uZ3JMR09zWFB2NFdycXpldXVhdXNEeVZ1VXYyRWI3amJoLUpqV1B0N19nTTQ0dmEyTjB4d3pLdnhLZU1HNm1vTmtLV09MeWE1SVZpa3VhLXpEOHhDMHA3V25aWk1JaGNhbS1ETmNRYU1BeW1Kc3VTS3ZpTnNBSjJESHc5NVM0UzAyVUx2dGt1MEg2SUhUdVVUbjF0R0pKRXhTa3JqcmdGa2xkcC1iUzRzZ0I5OGpGU1BySDNDelBjT0UxYVl6NkYtYlp2eFhRTlBtSHBPajN6dm9uV3NuS0Q5TG9PM1BvdkNVRTlQWkM4ek5KY2ZsRXFxSFRZVkozMll1QWZQMko4ZlcwMUIzRWs2R1Y0dFhtR1Q0bWhpQjNaODd1YlcwMEI1eWVzUDdrVWNCZWY3eUtWbHByNDFkSTE2Ynh2T1lnWmpST09LLXI5Y1hOX2VfN1ZjMUZBX1F6cG9XMElDZUYydkhCMFg0LVBCR2lPRDI0ZnV0TjNjTlMwSUdMeDR1VGFhcmtxWm5OMFV5UQ?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Wed, 16 Dec 2026 21:31:31 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-b886c543a2a2.html"
-    },
-    {
-      "category": "policy",
-      "title": "رئيس مجلس النواب يستقبل سفيرة المملكة الأردنية الهاشمية بالمغرب",
-      "description": "رئيس مجلس النواب يستقبل سفيرة المملكة الأردنية الهاشمية بالمغرب | MapNews",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMiugRBVV95cUxORzh5aGs4RHBpcjRldDlvbzVUdzVTOWhUREdPYjQ2NW1hVkdIWFVaMnh3NHlyVmpQem1WZXQ3MzltNDB5YWZDMFBzMXNnWjhiRjZvNDB4YnVCd0VjNmx3WU9TMnVPV1JwQlpZZTdpX2t5NDVqLXZLWkZMaU9PNVZnVkRaUlRoSWpXdDU0bTFWTmFpUTdwajh0cnNpajRHT1A0Nmd5OHpqd3RjLTJxanlFb1JzejJOd1dZa0FMa0lMMm81SmY4dmQwd2NodUxDZ3FKT2xFd2x5Z0JvRWd0QzhLTy1sQ2NrRTVEZ1VyNVA0Ylo2MkJYQmphNFlQdjVPZ2xyZ1VSTXVwaDVmcnBnUHZQMzBCNnVEemFlQWhnNVhjUE8wcFlQejlFM1g0bm56S3hzaTN2SUo5bk1hQ3V1dXVlaGxZU0xhXzdKUW81bWM4SHdXTDhBN01hYXB0WmZ3WWhzUmNZaVBoVEtvaFNEbm51SjRIWk1QLTVvY2hibS16UHNNSHhDZldpY0tzakU0NDRtWFl4SE5rSU51UVUxaWgtOW1lV2FGN0tsMm9rQUlZQTJYemNPYVlfaVBDQ2hDYTN4SmNIZVF1WHhBMHY1YlJrMHY5V3VXWkQyUFNNUzl3Vm9fX3BsZDRPTmVZWWFCR3E4dTdBak5QaDhxY0FoOU44NEsydk1zb1hBb1ZfWDljNkkxbFM3X0YzSC14MjR5Nl9jMzRjYWhBeFhsd1k5S2hJbFdySEcyR1lYTmc?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Wed, 16 Dec 2026 21:24:10 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-c6b4dd8f2e6f.html"
     },
     {
       "category": "international",
