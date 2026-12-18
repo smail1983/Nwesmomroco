@@ -1,93 +1,6 @@
 {
-  "updated_at": "2026-12-18T08:56:00+00:00",
+  "updated_at": "2026-12-18T08:58:41.782723+00:00",
   "articles": [
-    {
-      "category": "policy",
-      "title": "مجلس الحكومة يصادق على تعديل قانون مهنة التوثيق ويواصل مناقشة مراجعة القانون الجنائي",
-      "description": "صادق مجلس الحكومة يوم 17 دجنبر على مشروع قانون لتعديل قانون مهنة التوثيق، كما استمع إلى عرض حول مراجعة مجموعة القانون الجنائي دون الإعلان عن اعتماد الصيغة النهائية.",
-      "image": "/og-default.jpg",
-      "url": "/article-morocco-government-notary-law-penal-code-december-17-2026.html",
-      "local_url": "/article-morocco-government-notary-law-penal-code-december-17-2026.html",
-      "domain": "رئاسة الحكومة / 2M",
-      "source_url": "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
-      "source_urls": [
-        "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
-        "https://2m.ma/fr/news/R%C3%A9vision-du-Code-p%C3%A9nal-projets-de-textes-juridiques-Retour-sur-20261217"
-      ],
-      "date": "2026-12-17T14:00:00+00:00",
-      "content_type": "original",
-      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
-    },
-    {
-      "category": "policy",
-      "title": "مراجعة القانون الجنائي على طاولة الحكومة المغربية ضمن ورش تحديث العدالة",
-      "description": "قدّم وزير العدل عرضاً أمام مجلس الحكومة يوم 17 دجنبر حول مرجعيات مراجعة مجموعة القانون الجنائي وتوجهاتها ومسارها التشريعي، من دون إعلان المصادقة النهائية عليها.",
-      "image": "/og-default.jpg",
-      "url": "/article-morocco-penal-code-review-government-december-17-2026.html",
-      "local_url": "/article-morocco-penal-code-review-government-december-17-2026.html",
-      "domain": "رئاسة الحكومة / 2M",
-      "source_url": "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
-      "source_urls": [
-        "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
-        "https://2m.ma/fr/news/R%C3%A9vision-du-Code-p%C3%A9nal-projets-de-textes-juridiques-Retour-sur-20261217"
-      ],
-      "date": "2026-12-17T15:00:00+00:00",
-      "content_type": "original",
-      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
-    },
-    {
-      "category": "business",
-      "title": "المغرب يرفع دعم الإنتاج السينمائي الأجنبي إلى 40% لتعزيز الاستثمار",
-      "description": "صادق مجلس الحكومة على مشروع مرسوم يرفع نسبة الدعم المالي للإنتاجات السينمائية والسمعية البصرية الأجنبية من 30% إلى 40% من النفقات المؤهلة المنجزة في المغرب.",
-      "image": "/og-default.jpg",
-      "url": "/article-morocco-foreign-film-production-support-40-percent-december-17-2026.html",
-      "local_url": "/article-morocco-foreign-film-production-support-40-percent-december-17-2026.html",
-      "domain": "رئاسة الحكومة / Le Matin / 2M",
-      "source_url": "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
-      "source_urls": [
-        "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
-        "https://lematin.ma/culture/audiovisuel-le-soutien-a-la-production-etrangere-porte-a-40/381651",
-        "https://2m.ma/fr/news/R%C3%A9vision-du-Code-p%C3%A9nal-projets-de-textes-juridiques-Retour-sur-20261217"
-      ],
-      "date": "2026-12-17T15:40:00+00:00",
-      "content_type": "original",
-      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
-    },
-    {
-      "category": "sports",
-      "title": "أشرف حكيمي يبلغ 24 لقباً جماعياً بعد تتويج باريس سان جيرمان بكأس القارات",
-      "description": "رفع الدولي المغربي أشرف حكيمي رصيده إلى 24 لقباً جماعياً مع الأندية عقب فوز باريس سان جيرمان على ماميلودي صنداونز بهدفين دون رد في نهائي كأس القارات يوم 16 دجنبر.",
-      "image": "/og-default.jpg",
-      "url": "/article-achraf-hakimi-24-club-trophies-december-17-2026.html",
-      "local_url": "/article-achraf-hakimi-24-club-trophies-december-17-2026.html",
-      "domain": "FIFA / Le Matin / Hespress",
-      "source_url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/paris-saint-germain-mamelodi-sundowns-match-report",
-      "source_urls": [
-        "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/paris-saint-germain-mamelodi-sundowns-match-report",
-        "https://lematin.ma/sports/achraf-hakimi-devient-le-joueur-africain-le-plus-titre-en-club/381637",
-        "https://en.hespress.com/151316-achraf-hakimi-reaches-24-career-trophies-after-psgs-intercontinental-cup-victory.html"
-      ],
-      "date": "2026-12-17T14:35:00+00:00",
-      "content_type": "original",
-      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
-    },
-    {
-      "category": "international",
-      "title": "توتر مضيق هرمز يهدد حركة ناقلات النفط وسط تبادل الاتهامات بين إيران وواشنطن",
-      "description": "قالت طهران إن ناقلتين تعرضتا لانفجارات بعد اصطدامهما بألغام قرب مضيق هرمز، فيما أشارت مصادر أمن بحري إلى حوادث أوسع؛ ورويترز قالت إنها لم تتمكن من التحقق مستقلاً من الرواية الإيرانية.",
-      "image": "/og-default.jpg",
-      "url": "/article-hormuz-tanker-incidents-iran-december-17-2026.html",
-      "local_url": "/article-hormuz-tanker-incidents-iran-december-17-2026.html",
-      "domain": "Reuters / Anadolu",
-      "source_url": "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/",
-      "source_urls": [
-        "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/",
-        "https://aa.com.tr/en/world/morning-briefing-dec-18-2026/4163354"
-      ],
-      "date": "2026-12-17T17:30:00+00:00",
-      "content_type": "original",
-      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
-    },
     {
       "category": "sports",
       "title": "المغرب يعرض ثلاثة ملاعب إضافية لمونديال 2030 وسط تحديات إسبانيا",
@@ -491,52 +404,151 @@
       "content_type": "original"
     },
     {
-      "category": "technology",
-      "title": "عاجل: سهم إنفيديا في 2026.. خسائر تتجاوز 33% وهوانغ سبباً",
-      "description": "عاجل: سهم إنفيديا في 2026.. خسائر تتجاوز 33% وهوانغ سبباً CNN الاقتصادية",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxPcF9OdURGYnN4NS1RaVpRZEtaY3puMUkyRGtSSlN3U1A1Z3U4M2lYVEd2QmIzaUpadTc1b3BKdHhSRUprdmdISXE5QV9fazNicW12d0tNU185bUxpZ3RSSWZ1bXJDTjV0RlB6WlM0RVllMEZJSGxESEIwQ3A0SmcxOE5WVjRGNDA3cFNZeV9FdVlfMnVNZVlGLVdUTlNMeUZpRzBZcmc4YWFaUUoxWWJFQ2lCRTh4ZmNuX3g2OVpIZk1VS2xJMlFwYlZUTVN1eTRPT2Z6NnZJdVgzNDNabVNwNVplR2ZVUm5tMmpKb0UzYnhNUm1sbEE1RGtyUTJ5LTk4ZllGU1lHeFVzYTZ2cFJvbURkQm0yd1Mza21GcThoanVnNXVaWW9ic04ybVRUQU82Vl9lZ0o5VUtTbjBWaDJzem5qdVhWWjdPSVFGNXZsQWFqYThnMjY3cXRWM0Z6Ni1WNjNOSmpQVDZJU0JfdERTQWt1VEJtd2UxdlVIZ0xDdFM3MmlGbmpXQUdPZ1kxVUtUU2lUUUpXaDR5aDM2WGN4RQ?oc=5",
-      "domain": "CNN الاقتصادية",
-      "source_url": "https://cnnbusinessarabic.com",
-      "date": "Thu, 17 Dec 2026 17:22:20 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-241064d8c83e.html"
-    },
-    {
       "category": "policy",
-      "title": "وزير العدل يقدم أمام مجلس الحكومة عرضا حول مشروع مراجعة مجموعة القانون الجنائي",
-      "description": "وزير العدل يقدم أمام مجلس الحكومة عرضا حول مشروع مراجعة مجموعة القانون الجنائي | MapNews",
+      "title": "الصحراء المغربية.. دعم إفريقي قوي للمبادرة المغربية للحكم الذاتي وللوحدة الترابية للمملكة",
+      "description": "الصحراء المغربية.. دعم إفريقي قوي للمبادرة المغربية للحكم الذاتي وللوحدة الترابية للمملكة | Page 3183 | MAP | MapNews",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMilwVBVV95cUxNb2ZxVVJMSkdVNWJHQmZkOUx2WjVhWHBYNmhqRk9BNkNzZWtEMzAzYnVDOTFWR3pBeENjTVlWc0pYUVc0VGV3dzJuYjVOaHNYZTJBXzVwRFpIN1MxMldtLWtESVV2NkJaUGxLaFNUdmZ4cXltVFlvaFREbWUwOEN3N0g1SEx3UF9ueUVYWGxNNnZKZHVxUUpUZEN4MlhqWW83UlRMQWljZW1OSFRFOVlUYnROUlpRYW90Qmw0MFJuUWVpWFRFS2otUG5ialBuRFFFREtLeUJTZnNEQ0J1dWJIeTlfU0tmX0djeUdXQUZMWkRaMmhNS1VROWlOa0pjSUJZdmZKVVBuWVJoM19jbWNxdnl3VGx0RVRSSEQxYmVZZVhyM0ZyTjlZZ1VxeGt4QU1pX1ZnX3NLXy11MGNCcWxDdHZFZmhnbUVwQ2llbVdFQ3pIb0Q0aDJEZWNUVGRZTGJTeDM2ei1NWG85dkNwbHdhMXIwOFViQ2NYeE93cWhDYW1QY2ZZbllEeUpfbDFDNVN4eHVEV2l3QmZHQjlNUkRxS0YzMkVEQzhYUE91OWNRTTYtSHF4VlV0YXh3aDNQSXYxOFhaQXJYNG5nYzROUzlFcjhjMEVQN1VxRWF0bmljZUtpOUpOcGlseE1nZXFsektlYmVjZHdheEY1R3BMbnk2UU85aVNNaWVodWt5cHhKVXJ6dEdUT1BhY0dtY1ZGeVBDdXl4ZkY0cFd0X0NjMzNlWTFvWjVxSXdwVWNXNUhiekFOVndBYUswZ2pTTUF4QmlsWk5EaVRKYWN1S0wtTUlwbnNrV2kxQ0pfLUlvRTVHOFh3QUZWNDF5V2VlWUZwQ2w1dERaY3hsUW5pYkpzZXphWnNZbU50eU0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugVBVV95cUxOZ3JyS0J3S2VNdUt6dXA5QVFoVkw2T2ppN2ZqQjVXOEU5WG9MRzhoQzZLMi1tTmdYazFOODQwMWw0MFZUMHpWOXV6YzNUYnY3d05oWmJhd2tJMDNYaXdMOUdTYlRMT3FaMHVUR21qajd4cGEwdWZraUl5eHJKd2tFa1NmeGsxTkpsSDg5Z1F1ZDlsSkVxTTdNUVhSR29QZ2FNbXdOVlhnR0s2UW5Zam8xNHAtbmhhV2w2MG9DU0gtb0FMUGliVDVoV2N3REhvZjljOE5tOEk5ZTJiWWh1bG5WOFcySnM1SW05X2hzZ0RxMUlvTFVVbnljdGRnM2JBaVd4THZzb0FnZmlNb0lBcmdMTFBzLWNmY192cmU0ajFqQ0U0ak1rN05TdExscEljbWhaZmd1aHlqM2lHbHc2WjVzZURoTVc5SFpEYXpVZTI4ay16bDFoZ18ySHIzeXNUUUFUMzNwV182bUhxa1pJVzV3Y09PTmZNSlY2SmQ1am1FbVBJTGNXOVR2ekc4Q01yall6bzlvRmc1RjllZVJYMi1IUWpjYlVSTXN1aWRCcEU0LVBTU1V0OTJqcWxPaTR3elZMT2N4eE92aXNGUlgxZG12SnM4cjZacnZHV3hEYlpTdzBhUV83dzcyck9MUnJOWlVfTTQ0TExrbXdsdE5vemhiQXJuZzg5RDZ3c3Nqd1A0aVY0VzNtd1hwUm4wQUhfa3RLTXRfOWZ3NTMyTzRidTYwM1MySTNIZl92SjdUWl93aWZCV1VrVDdDc1E3bFEyNVZ4YzlybDVEU3JMSGlIX2dFblotUXVBZFNfSi1vZWxYbE1xMWtMUEs5dWhwUnlpNGF1a1R0NWxIWGtoanlyN1Y4cWdvV0xqU0lHbDNNM3dYcmlfdlhuY3FTUmlOUjJkS0ZaUW16VkNmSldfQQ?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
-      "date": "Thu, 17 Dec 2026 15:25:33 GMT",
+      "date": "Thu, 17 Dec 2026 23:46:39 GMT",
       "content_type": "aggregated",
-      "local_url": "/article-085473f19b4b.html"
+      "local_url": "/article-c4c66af6f504.html"
     },
     {
       "category": "policy",
-      "title": "بلفقيه: لا يمكن قبول استمرار \"النوار\" واختلال الولوج إلى العلاج بالمستشفيات",
-      "description": "بلفقيه: لا يمكن قبول استمرار \"النوار\" واختلال الولوج إلى العلاج بالمستشفيات Hespress",
+      "title": "الرباط.. تتويج التلاميذ الفائزين بالدورة السابعة لجائزة \"ألوان القدس\" لوكالة بيت مال القدس الشريف",
+      "description": "الرباط.. تتويج التلاميذ الفائزين بالدورة السابعة لجائزة \"ألوان القدس\" لوكالة بيت مال القدس الشريف | MapNews",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNUlVZUVJVSVd6TnBTVE1aa0NVTFhKYl9SLWgyaE5nSnh0Sl9PWk1ONmdrWFFua2FwNHBDVDIzcjN5ZGRhUEVWRjJmb3VadWVQeV9BcmFIOWNrOWZsWHhtMjJqRHhxR0N1UHJJTnd3dFJvb2M1TndrUllXclBsSEdaSF93TE1yMVB1bDQ4S0FXOFZFZV9mdUxqd09sVWJ6WHc2UG0xYnZXTXczbHU1SV9TTVQ5T3VweEQxRlhLUzd5X3g0bUxpQTZ6THFxd1JsVllyNXh2Y24tMzBFYVg3VE9zWGdLbzlNemExUFdIbmk4VWd1WXNnRTVURUZhZnNlUlFFSFA0eWxLd0hodXpPVzRKOHZVakp3V1Zxd2x3c2VwTVRLblRnVk81YUpnM1VOcVNhMjJUQmJJajBiMVQyUmFxNHpyaUc3ZmhrckpIdWQ0cw?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Thu, 17 Dec 2026 15:07:42 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-226ce7d2456a.html"
-    },
-    {
-      "category": "policy",
-      "title": "الرباط .. منتدى يناقش موضوع العقد الاجتماعي في الشرق الأوسط وشمال إفريقيا",
-      "description": "الرباط .. منتدى يناقش موضوع العقد الاجتماعي في الشرق الأوسط وشمال إفريقيا | MapNews",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMi5ARBVV95cUxQXzB0ajZDVllWVVNPYjhmdkN5eW5xNklvWDB3RXB4dF93TzBkd2VVbmExZXl2ZFFJT29Qb1hRa3hSd3drVmxIbXFSVmhkejhhc2ZIc3h2ZEI2eFNrUUlkOFBXaUJjRmVFRHRvVDlpV2NoUS1KUjRWSVBpTWN2c2p3WUJqNWNTUzZaVmlOakRyMk4xNWMtT2JRdWdyQ0ZmMEk4NldLbS1OdTd6MkVGa0w4cVNvTy0zNTlkTDNNNnRtd2k2OFNEdHo0VzM1LVlyYXpxN3cxS0tkZjNyWHJPSE9xTFRqWEF0Q3dOTWJfQzZ1X3JEamVwMkJCTHRwZVY5YU9jRDZ3VEU3bWwtbFZFaEJfWnNCSHRLYmNKVjU1cTBDVFhwVVgwbGJaNWNSU184MVZSdzVsSVhUOXc4dWROcFUyWEtHSXlacEhkUmpVS1FHcXJfMEtoT1dlbEFWSWd5OHBseXZPU2MtdzhUb21hcFlTMkdhZWVJRmRseGpialo2by1LbnY3cFRrelIwendsbkg3OWtMZFBmRWtiS3lSdFREd0JsTDBfa0Y0b25QZjJkUkJZZHMyOVdvaTZhclQ0NTBfYVRCOWswZ3J3WHFCOG1CVXZsSjZqbHk4TEtRclZzTHlrMUxMVkRDREFmYUpTcElJdGFEYVM4MWRrdHlSSzZITG1KY3RhdEpxZDhGVlh4UkJZak1FcDlVZC1QY3lRcm5LVDdUSHJHU0N0X3czU1l1TlVMQTN6TUxfcXhUUnBYNHNpSkJaeWt2WXU2dEd2OENPc0cyNDFlUUpwNVp1Z19VcmVtUGg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgVBVV95cUxNRzFJNVVwUzhxWGNzek9fMEVNeHlXY25kR3R1cmhES0tYQjZlV1FzOS1nRWVVeXB4aWhUSlBBQUFOSkpyeDBaeVJxTTFiTWFqVmlIN1p1a0tQRkZ6VUNvZGRNdldWQXJ0Y1dHdFZoMmYxSnVTaExiVHhaMkNhLVNTYjdVQkQ2VWhKdlA3Y1ZBNDRlaDJFa0ctdURTUVRlRUlJNU1kRUgtYnY4dUlWWUstWklNaEI4MmgxNjJPRks3aUZScGpwUUlPTkdPRDBieFRfa0JDWkxfZmx0S21UcFpKdnZnZVc3NXFTcXJGdE1kaVQ3TW5CUXBhdVZFT0MtaTJ2RExZTzhqNGlwM2dCYk1ycE9tWWp0ODhaeTczbEFjZ1FYbzRiaEdaRUx3SmxaXzRfRi1pM2pXN08weExNcHdMZnBGbWZ3Z3JhZEJWTWlIVnZuZG5kMU5IaGdoUjBfMWk4VW5Ea3lrR0JfdVhtVmprSDFuQU5MNkNzY0VIU2k2OERFWjE1c0JtOG1UYVRua19uNXY1WWMwUE5waVpYRkR1VDNTZE9XU2dXcTFPMmJGTU1QR0hndENOZzVtME5adWthbFk5NG8wcTFwZ04xRnk0bVRHTExmNGRoRFRNR1BBTm8wR3g3aVRienRSREZuc0FNOWZ1djdyeXQ2bTZTVUZHSmNjcFZfdFJ2cGNjcWVCZEZBUl9sZE96My1jd0hkbklONjNsc0xvUFVzRHlUc0RiazhlTGRPV3doQUFUS1dJa1NlS1NzRzR0ZE9hWGZhOXozalYwVVY0Q0hkTFphUVA4ZEdPemRtcE9Ea2Rqc1VhQVZKOTZGVzBKSXQwdzM1dTF0MG1GUFhfYnlZdGhNeWZZNUphdkNsempfcnBOVTZKTzVmeVo4d2djZ1FkeWpwQQ?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
-      "date": "Thu, 17 Dec 2026 13:20:49 GMT",
+      "date": "Thu, 17 Dec 2026 23:19:54 GMT",
       "content_type": "aggregated",
-      "local_url": "/article-00220a7e34f1.html"
+      "local_url": "/article-19fa6b12e781.html"
+    },
+    {
+      "category": "policy",
+      "title": "عدم تجديد مهمة \"المينورسو\" تحول استراتيجي يواكب التأييد الواسع للمبادرة المغربية للحكم الذاتي (أكاديمي بحريني)",
+      "description": "عدم تجديد مهمة \"المينورسو\" تحول استراتيجي يواكب التأييد الواسع للمبادرة المغربية للحكم الذاتي (أكاديمي بحريني) | MapNews",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxPNWUwdmFTMGtKT3FvNEtVRHdFLXlNRU9DVG1GM3ZCMWRsb2JHaGxENkNaSVBmUWJaOERYenVYUEVOMnlqOVdwbXhEcWpqVmxmZ1E2amZKbUNVRTc5WHVwcFl6Y19qSF9TeDdpYjA1N0NOeFlwV05FdlVqNEt3WldJNV92UTQ0WXBZU2JjeXZUZzE3UTkzX2FGWlRjZmZBVkNpV29HdU5DQnA4Y2p4OGx0Tm94UkNWR1lRa1ZuWF9wQ0FBZ2VkTUJzanlBUVJrcVY3b09aaGFCc1Nid3FfMFRiVDhjS243ZldaTVJxalNoZVBNOUYwTkJpZlR5X3NFQWxMMGtvN3BpQk1Mc21oLVZHZzFMZW02a2xoMllNVnJja1BEVnhqQm1sY2ZsYnFMa0VOMFBoZmRMNTk1QzExNEs2MW91Q1hCS0ZJTHZFa3plYUM3VGJ6aS1fVjJBTmdnV0NfNnRuMWFRZU1VQlNZSjh6Ymtvd25kcmRVaEIwRDRZelhBQkNoZHJNbGt0SjBua0I5RHkzZnQ0OGdlQVpJOVJMcWtHTVVqMVI3c1NGMjNYUHlGVG9hRm4yTFlvc2lsUUpxczJFaUxfN2c4SVdKZ2JCUnFMS2YwMXA4MGZsY1Rxd2ZEaVlwSWZUWGxxR2hKUl9XREVwR3pBZXBQVVJBdDFVb2xKX0JyZDI0YWh2ZUYzZk51UG9aSXFablAwQWpRX20ySnlVVGFtQXNSemx3LU1Sc2EwSW9fdEFrUmJSSFluYU1mLU1lT0txTHNkY0NoMnNFTTFQbDQtXzYydGg2TkVscTQ4WDJhVEprcFBDZXNRQTF3T3Z0TTgySlQwVmNyT0xtSG9zbDVUWkpiWE01NmlVaWxLckNqdVVrVkZjcXZVS3Ywb1FCS3hQa3BzWEhFVmYwUGc?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Thu, 17 Dec 2026 23:14:39 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-eac9ba84cf0d.html"
+    },
+    {
+      "category": "policy",
+      "title": "الحكومة عازمة على الانتقال بالحوار الاجتماعي إلى مؤسسة دائمة ومنتجة للحلول (السيدة المنصوري)",
+      "description": "الحكومة عازمة على الانتقال بالحوار الاجتماعي إلى مؤسسة دائمة ومنتجة للحلول (السيدة المنصوري) | Page 3190 | MAP | MapNews",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMiwwVBVV95cUxOdWM3Z3lNcHhrakFlRExtTlI1UHpUUmtlcmR6S1l0NTNla0FRYXhYd1lRZWs5ajI2RV80YVNTUWpaTnMzMUI2bEkyT0VaaHlGSEtQNkZqQkZvTndGVllRbWxlWWthMzZhdTM5MkhpazFmWnU0aWNMU3RVYUJrTHpvX3BkOHlsVC1aTmc5eGRKQnAzZkNBX0t0SEJWMVRrUDE0ZDhFZ3ZRal9rSGxlOU5hVG1fRTNRMG10M0pIRE5tQW5ITmsyNlhnTF81UWtoTmE4bUd0NmJ4TlpDVm1zaFpQbmJNc2VfSU5kYjFLUUdFc1RiOHhLZ2Y4M0w5SkJ4NmhkaG1DVDVUTm8xeFJvVXFSNnN5Z012UG1tZXpJLXVmMWJfN2ZadmNULW1icUxhUGYyRWFfNGtaX1RiZTBKcTVTOXZaa2ZVUGJORTFlV1laMVR6czFKSFUtQ2E5V1ZNVDl0SURMMWVrYUY4eEhYR0h6VUxyMFd4VVpjUkxISDBpVDRJZl8zOGt5UF8zNWRsaVpEUXRkblJJRWxRMUZKeDNrd09zYy1XeHlpZUw2MnVuNVJLd3JWcXQtd0J6Y0xqWVNEdUM4NEVTd3h1ZmJYYm5pMnRISkgzZUw3LVl2Qm0xRXg0b1g4SUlEY0RXMlRTSmF1c0NIY0l3VkNCM084OWZrQkFuNXJwX2Mza2dZTmVrS2UybDd0bU9rRWdQUlhOWGx2YUtSU05meFdwV2Zxa0lXUkdQVk1zZmdTcjh1Z18tV3laSGEwOU1rSHNDVVlOSDhPdHhXSTdCVVNHZGlXSzl0VnNDdjNfclIzM0J2VzJ5UU5ERHdHamZQX1ZqME1aeWJQLUxHZUlVcFhYRWw1bUtvNk5haGU5cnNXcVlTdjE0bVJWaXRuRzdMaWlkSlI1T0h6WnYyZGxBU1hCS090VnhhU1F2SQ?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Thu, 17 Dec 2026 23:07:36 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-b1cd653f646d.html"
+    },
+    {
+      "category": "policy",
+      "title": "إنهاء مهمة المينورسو فرصة للقطيعة مع الصيغ الأممية العتيقة (كاتبة أردنية)",
+      "description": "إنهاء مهمة المينورسو فرصة للقطيعة مع الصيغ الأممية العتيقة (كاتبة أردنية) | Page 3193 | MAP | MapNews",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMi-gRBVV95cUxPd1YwaUY1b2ZOYmk5d1NCb29nTDQxUWhHanhDVGRtSGhyZDRFM2tseElRWE1Qd2pXWEVXRV91NXk2Snl5d1k3ZWIxb2ZlRnRpQ1g2bTNFXzV3RUtrV1I2ZTlMN0h5OG51ZTVQd3hfMFFNaThBd0dvQ196Z3dUdjZlMlFmNUpfVDZ0NGo3azRTc0FmS19JLWRUT0V2RDR6a09mMWlLblRVZTFFMnFQUXBJdU5SYTEtdW1XSWFCdmk0TnhXZ3ZCTENzTzRmYkxscFFXYlA4OWJ1ZldPT21fb3V4eVFndFBYc2JIZ2IxaFhDSlVLWEk0eEZzQnIyWEdTa3FkZVQ4cE51X1hLNmFYVWhvUV85eTdsY2NPclN3bDZLNUg0WDdxU1pEckNILUpjQkxlTkFOYjJWVzRNaWNFQkE2cWx5YjB6QWtja3QxaFV0eUZGbFJlZmNzTFFaSEpIMmxsOWtPS055Y2FtMFFzejlKaThjbFFIeG55NGZ2S3lEd1RnZjNJOUpYWUZyYXRtN0FzaXRPdXFCZzFKM25lTWt4V3NBV29INFRuQUNYX3RHMFFpcVB6d3FRQ3JGTDEtZmFJNDdwemFnNDdMdTc5dXdaYXZUUW9uNldjVm42ZDFSWjdHdnc0dy02aVk4blRjcDlBUmp6MGl0NWN2NHU3cExOUy1LSER3dmVqVkRZMlRHWEdvZ3BLNnpDdV9lcE9KZU9xWHVaV3pwTkRjR2JBWFVxaGdpTTItSzgwRDl4b3RCVnpycGhEU1NfX2ZSZkVqeS1ZUnBZa042akRnUF9CakVMRGJMM0RBUE1IMG85SWtaaXZjWEo5OTM3TDZn?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Thu, 17 Dec 2026 22:56:09 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-8311b78ca099.html"
+    },
+    {
+      "category": "international",
+      "title": "توتر مضيق هرمز يهدد حركة ناقلات النفط وسط تبادل الاتهامات بين إيران وواشنطن",
+      "description": "قالت طهران إن ناقلتين تعرضتا لانفجارات بعد اصطدامهما بألغام قرب مضيق هرمز، فيما أشارت مصادر أمن بحري إلى حوادث أوسع؛ ورويترز قالت إنها لم تتمكن من التحقق مستقلاً من الرواية الإيرانية.",
+      "image": "/og-default.jpg",
+      "url": "/article-hormuz-tanker-incidents-iran-december-17-2026.html",
+      "local_url": "/article-hormuz-tanker-incidents-iran-december-17-2026.html",
+      "domain": "Reuters / Anadolu",
+      "source_url": "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/",
+      "source_urls": [
+        "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/",
+        "https://aa.com.tr/en/world/morning-briefing-dec-18-2026/4163354"
+      ],
+      "date": "2026-12-17T17:30:00+00:00",
+      "content_type": "aggregated",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
+    },
+    {
+      "category": "business",
+      "title": "المغرب يرفع دعم الإنتاج السينمائي الأجنبي إلى 40% لتعزيز الاستثمار",
+      "description": "صادق مجلس الحكومة على مشروع مرسوم يرفع نسبة الدعم المالي للإنتاجات السينمائية والسمعية البصرية الأجنبية من 30% إلى 40% من النفقات المؤهلة المنجزة في المغرب.",
+      "image": "/og-default.jpg",
+      "url": "/article-morocco-foreign-film-production-support-40-percent-december-17-2026.html",
+      "local_url": "/article-morocco-foreign-film-production-support-40-percent-december-17-2026.html",
+      "domain": "رئاسة الحكومة / Le Matin / 2M",
+      "source_url": "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+      "source_urls": [
+        "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+        "https://lematin.ma/culture/audiovisuel-le-soutien-a-la-production-etrangere-porte-a-40/381651",
+        "https://2m.ma/fr/news/R%C3%A9vision-du-Code-p%C3%A9nal-projets-de-textes-juridiques-Retour-sur-20261217"
+      ],
+      "date": "2026-12-17T15:40:00+00:00",
+      "content_type": "aggregated",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
+    },
+    {
+      "category": "policy",
+      "title": "مراجعة القانون الجنائي على طاولة الحكومة المغربية ضمن ورش تحديث العدالة",
+      "description": "قدّم وزير العدل عرضاً أمام مجلس الحكومة يوم 17 دجنبر حول مرجعيات مراجعة مجموعة القانون الجنائي وتوجهاتها ومسارها التشريعي، من دون إعلان المصادقة النهائية عليها.",
+      "image": "/og-default.jpg",
+      "url": "/article-morocco-penal-code-review-government-december-17-2026.html",
+      "local_url": "/article-morocco-penal-code-review-government-december-17-2026.html",
+      "domain": "رئاسة الحكومة / 2M",
+      "source_url": "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+      "source_urls": [
+        "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+        "https://2m.ma/fr/news/R%C3%A9vision-du-Code-p%C3%A9nal-projets-de-textes-juridiques-Retour-sur-20261217"
+      ],
+      "date": "2026-12-17T15:00:00+00:00",
+      "content_type": "aggregated",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
+    },
+    {
+      "category": "sports",
+      "title": "أشرف حكيمي يبلغ 24 لقباً جماعياً بعد تتويج باريس سان جيرمان بكأس القارات",
+      "description": "رفع الدولي المغربي أشرف حكيمي رصيده إلى 24 لقباً جماعياً مع الأندية عقب فوز باريس سان جيرمان على ماميلودي صنداونز بهدفين دون رد في نهائي كأس القارات يوم 16 دجنبر.",
+      "image": "/og-default.jpg",
+      "url": "/article-achraf-hakimi-24-club-trophies-december-17-2026.html",
+      "local_url": "/article-achraf-hakimi-24-club-trophies-december-17-2026.html",
+      "domain": "FIFA / Le Matin / Hespress",
+      "source_url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/paris-saint-germain-mamelodi-sundowns-match-report",
+      "source_urls": [
+        "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/paris-saint-germain-mamelodi-sundowns-match-report",
+        "https://lematin.ma/sports/achraf-hakimi-devient-le-joueur-africain-le-plus-titre-en-club/381637",
+        "https://en.hespress.com/151316-achraf-hakimi-reaches-24-career-trophies-after-psgs-intercontinental-cup-victory.html"
+      ],
+      "date": "2026-12-17T14:35:00+00:00",
+      "content_type": "aggregated",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
+    },
+    {
+      "category": "policy",
+      "title": "مجلس الحكومة يصادق على تعديل قانون مهنة التوثيق ويواصل مناقشة مراجعة القانون الجنائي",
+      "description": "صادق مجلس الحكومة يوم 17 دجنبر على مشروع قانون لتعديل قانون مهنة التوثيق، كما استمع إلى عرض حول مراجعة مجموعة القانون الجنائي دون الإعلان عن اعتماد الصيغة النهائية.",
+      "image": "/og-default.jpg",
+      "url": "/article-morocco-government-notary-law-penal-code-december-17-2026.html",
+      "local_url": "/article-morocco-government-notary-law-penal-code-december-17-2026.html",
+      "domain": "رئاسة الحكومة / 2M",
+      "source_url": "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+      "source_urls": [
+        "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+        "https://2m.ma/fr/news/R%C3%A9vision-du-Code-p%C3%A9nal-projets-de-textes-juridiques-Retour-sur-20261217"
+      ],
+      "date": "2026-12-17T14:00:00+00:00",
+      "content_type": "aggregated",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
     },
     {
       "category": "general",
@@ -555,18 +567,6 @@
       "date": "2026-12-17T08:00:00+00:00",
       "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث.",
       "content_type": "aggregated"
-    },
-    {
-      "category": "policy",
-      "title": "مجلس السلم والأمن التابع للاتحاد الإفريقي .. المغرب يدعو إلى مقاربة إفريقية للهجرة قائمة على التضامن والمسؤولية المشتركة",
-      "description": "مجلس السلم والأمن التابع للاتحاد الإفريقي .. المغرب يدعو إلى مقاربة إفريقية للهجرة قائمة على التضامن والمسؤولية المشتركة SNRTnews",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GTkoyX2oyc1dGeDdpeFhyVVRrS2Y1Q2dadkk0SkQtSWE3R2ZseTdKc3hCeXFoUmpxa3hodGlBcEJpREdvcFNpa3hvMGdMSUE?oc=5",
-      "domain": "SNRTnews",
-      "source_url": "https://snrtnews.com",
-      "date": "Thu, 17 Dec 2026 06:27:09 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-832e3f255de9.html"
     },
     {
       "category": "international",
