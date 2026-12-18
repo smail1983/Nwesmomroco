@@ -2,6 +2,7 @@ import html, json, re, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import urlparse
 
 SITE_URL = "https://www.nwesmomroco.com"
 MONTHS = {"يناير":1,"فبراير":2,"مارس":3,"أبريل":4,"ابريل":4,"مايو":5,"يونيو":6,"يوليو":7,
@@ -52,6 +53,22 @@ def insert_if_missing(raw, pattern, tag):
         return raw
     return re.sub(r"</head\s*>", tag + "\n</head>", raw, count=1, flags=re.I)
 
+def article_image(raw):
+    """Return the page's own hero image, resolved to an absolute URL."""
+    match = re.search(r"<img\b[^>]*class=['\"][^'\"]*hero[^'\"]*['\"][^>]*src=['\"]([^'\"]+)", raw, re.I | re.S)
+    if not match:
+        match = re.search(r"<img\b[^>]*src=['\"]([^'\"]+)['\"]", raw, re.I | re.S)
+    if not match:
+        return ""
+    value = html.unescape(match.group(1)).strip()
+    if value.startswith("//"):
+        return "https:" + value
+    if value.startswith("/"):
+        return SITE_URL + value
+    if value.startswith(("https://", "http://")):
+        return value
+    return SITE_URL + "/" + value.lstrip("./")
+
 def main():
     stats = {"canonical_added":0, "schema_added":0, "og_url_aligned":0,
              "twitter_tags_added":0, "sitemap_urls":0, "noindex_excluded":0}
@@ -68,6 +85,14 @@ def main():
         file_url = f"{SITE_URL}/{p.name}"
         canonical_match = re.search(r'<link\b(?=[^>]*\brel=["\']canonical["\'])(?=[^>]*\bhref=["\']([^"\']+)["\'])[^>]*>', raw, re.I | re.S)
         canonical = html.unescape(canonical_match.group(1)) if canonical_match else file_url
+        # A sitemap must not advertise off-site canonical destinations or malformed URLs.
+        parsed_canonical = urlparse(canonical)
+        if parsed_canonical.scheme != "https" or parsed_canonical.netloc.lower() not in {"www.nwesmomroco.com", "nwesmomroco.com"}:
+            canonical = file_url
+        elif parsed_canonical.netloc.lower() == "nwesmomroco.com":
+            canonical = "https://www.nwesmomroco.com" + (parsed_canonical.path or "/")
+            if parsed_canonical.query or parsed_canonical.fragment:
+                canonical = file_url
         if not canonical_match:
             raw = insert_if_missing(raw, r'<link\b(?=[^>]*\brel=["\']canonical["\'])',
                                      f'<link rel="canonical" href="{file_url}">')
@@ -88,6 +113,12 @@ def main():
         title = clean(title_match.group(1)) if title_match else p.stem
         description = meta(raw, "name", "description") or meta(raw, "property", "og:description") or title
         image = meta(raw, "property", "og:image")
+        hero_image = article_image(raw)
+        if hero_image and (not image or image.endswith("og-default.jpg")):
+            image = hero_image
+            raw = re.sub(r'(<meta\b(?=[^>]*\bproperty=["\']og:image["\'])[^>]*\bcontent=["\'])[^"\']*(["\'][^>]*>)',
+                         lambda m: m.group(1) + html.escape(image, quote=True) + m.group(2),
+                         raw, count=1, flags=re.I | re.S)
         for key, value in [("twitter:card","summary_large_image"), ("twitter:title",meta(raw,"property","og:title") or title),
                            ("twitter:description",meta(raw,"property","og:description") or description),
                            ("twitter:image",image)]:
@@ -109,6 +140,10 @@ def main():
                         main = data.get("mainEntityOfPage")
                         if isinstance(main, dict):
                             main["@id"] = canonical
+                        schema_images = data.get("image")
+                        generic_image = (isinstance(schema_images, str) and schema_images.endswith("og-default.jpg")) or (isinstance(schema_images, list) and any(str(v).endswith("og-default.jpg") for v in schema_images))
+                        if hero_image and (not schema_images or generic_image):
+                            data["image"] = [hero_image]
                 except (ValueError, TypeError):
                     continue
             if not has_news_schema:
@@ -125,6 +160,24 @@ def main():
                                  json.dumps(schema, ensure_ascii=False) + '</script>\n</head>',
                                  raw, count=1, flags=re.I)
                     stats["schema_added"] += 1
+        # Persist any corrected NewsArticle JSON-LD blocks (not just the canonical URL).
+        if not noindex:
+            def update_schema(match):
+                try:
+                    data = json.loads(match.group(1))
+                except (ValueError, TypeError):
+                    return match.group(0)
+                if isinstance(data, dict) and data.get("@type") == "NewsArticle":
+                    main = data.get("mainEntityOfPage")
+                    if isinstance(main, dict):
+                        main["@id"] = canonical
+                    schema_images = data.get("image")
+                    generic_image = (isinstance(schema_images, str) and schema_images.endswith("og-default.jpg")) or (isinstance(schema_images, list) and any(str(v).endswith("og-default.jpg") for v in schema_images))
+                    if hero_image and (not schema_images or generic_image):
+                        data["image"] = [hero_image]
+                    return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + '</script>'
+                return match.group(0)
+            raw = re.sub(r"<script\s+type=['\"]application/ld\+json['\"]\s*>(.*?)</script>", update_schema, raw, flags=re.I | re.S)
         p.write_text(raw, encoding="utf-8")
         if noindex:
             continue
