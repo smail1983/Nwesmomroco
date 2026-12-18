@@ -2,6 +2,7 @@ import html, json, re, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from urllib.parse import urlparse
 
 SITE_URL = "https://www.nwesmomroco.com"
 MONTHS = {"يناير":1,"فبراير":2,"مارس":3,"أبريل":4,"ابريل":4,"مايو":5,"يونيو":6,"يوليو":7,
@@ -68,6 +69,14 @@ def main():
         file_url = f"{SITE_URL}/{p.name}"
         canonical_match = re.search(r'<link\b(?=[^>]*\brel=["\']canonical["\'])(?=[^>]*\bhref=["\']([^"\']+)["\'])[^>]*>', raw, re.I | re.S)
         canonical = html.unescape(canonical_match.group(1)) if canonical_match else file_url
+        # A sitemap must not advertise off-site canonical destinations or malformed URLs.
+        parsed_canonical = urlparse(canonical)
+        if parsed_canonical.scheme != \"https\" or parsed_canonical.netloc.lower() not in {\"www.nwesmomroco.com\", \"nwesmomroco.com\"}:
+            canonical = file_url
+        elif parsed_canonical.netloc.lower() == \"nwesmomroco.com\":
+            canonical = \"https://www.nwesmomroco.com\" + (parsed_canonical.path or \"/\")
+            if parsed_canonical.query or parsed_canonical.fragment:
+                canonical = file_url
         if not canonical_match:
             raw = insert_if_missing(raw, r'<link\b(?=[^>]*\brel=["\']canonical["\'])',
                                      f'<link rel="canonical" href="{file_url}">')
