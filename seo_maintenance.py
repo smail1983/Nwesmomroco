@@ -55,9 +55,9 @@ def insert_if_missing(raw, pattern, tag):
 
 def article_image(raw):
     """Return the page's own hero image, resolved to an absolute URL."""
-    match = re.search(r'<img\\b[^>]*class=["\\'][^"\\']*hero[^"\\']*["\\'][^>]*src=["\\']([^"\\']+)', raw, re.I | re.S)
+    match = re.search(r"<img\\b[^>]*class=['\"][^'\"]*hero[^'\"]*['\"][^>]*src=['\"]([^'\"]+)", raw, re.I | re.S)
     if not match:
-        match = re.search(r'<img\\b[^>]*src=["\\']([^"\\']+)["\\']', raw, re.I | re.S)
+        match = re.search(r"<img\\b[^>]*src=['\"]([^'\"]+)['\"]", raw, re.I | re.S)
     if not match:
         return ""
     value = html.unescape(match.group(1)).strip()
@@ -177,7 +177,7 @@ def main():
                         data["image"] = [hero_image]
                     return '<script type="application/ld+json">' + json.dumps(data, ensure_ascii=False) + '</script>'
                 return match.group(0)
-            raw = re.sub(r'<script\\s+type=["\\']application/ld\\+json["\\']\\s*>(.*?)</script>', update_schema, raw, flags=re.I | re.S)
+            raw = re.sub(r"<script\\s+type=['\"]application/ld\\+json['\"]\\s*>(.*?)</script>", update_schema, raw, flags=re.I | re.S)
         p.write_text(raw, encoding="utf-8")
         if noindex:
             continue
