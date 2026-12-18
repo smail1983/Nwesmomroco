@@ -1,6 +1,93 @@
 {
-  "updated_at": "2026-12-17T18:36:55.744853+00:00",
+  "updated_at": "2026-12-18T08:56:00+00:00",
   "articles": [
+    {
+      "category": "policy",
+      "title": "مجلس الحكومة يصادق على تعديل قانون مهنة التوثيق ويواصل مناقشة مراجعة القانون الجنائي",
+      "description": "صادق مجلس الحكومة يوم 17 دجنبر على مشروع قانون لتعديل قانون مهنة التوثيق، كما استمع إلى عرض حول مراجعة مجموعة القانون الجنائي دون الإعلان عن اعتماد الصيغة النهائية.",
+      "image": "/og-default.jpg",
+      "url": "/article-morocco-government-notary-law-penal-code-december-17-2026.html",
+      "local_url": "/article-morocco-government-notary-law-penal-code-december-17-2026.html",
+      "domain": "رئاسة الحكومة / 2M",
+      "source_url": "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+      "source_urls": [
+        "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+        "https://2m.ma/fr/news/R%C3%A9vision-du-Code-p%C3%A9nal-projets-de-textes-juridiques-Retour-sur-20261217"
+      ],
+      "date": "2026-12-17T14:00:00+00:00",
+      "content_type": "original",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
+    },
+    {
+      "category": "policy",
+      "title": "مراجعة القانون الجنائي على طاولة الحكومة المغربية ضمن ورش تحديث العدالة",
+      "description": "قدّم وزير العدل عرضاً أمام مجلس الحكومة يوم 17 دجنبر حول مرجعيات مراجعة مجموعة القانون الجنائي وتوجهاتها ومسارها التشريعي، من دون إعلان المصادقة النهائية عليها.",
+      "image": "/og-default.jpg",
+      "url": "/article-morocco-penal-code-review-government-december-17-2026.html",
+      "local_url": "/article-morocco-penal-code-review-government-december-17-2026.html",
+      "domain": "رئاسة الحكومة / 2M",
+      "source_url": "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+      "source_urls": [
+        "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+        "https://2m.ma/fr/news/R%C3%A9vision-du-Code-p%C3%A9nal-projets-de-textes-juridiques-Retour-sur-20261217"
+      ],
+      "date": "2026-12-17T15:00:00+00:00",
+      "content_type": "original",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
+    },
+    {
+      "category": "business",
+      "title": "المغرب يرفع دعم الإنتاج السينمائي الأجنبي إلى 40% لتعزيز الاستثمار",
+      "description": "صادق مجلس الحكومة على مشروع مرسوم يرفع نسبة الدعم المالي للإنتاجات السينمائية والسمعية البصرية الأجنبية من 30% إلى 40% من النفقات المؤهلة المنجزة في المغرب.",
+      "image": "/og-default.jpg",
+      "url": "/article-morocco-foreign-film-production-support-40-percent-december-17-2026.html",
+      "local_url": "/article-morocco-foreign-film-production-support-40-percent-december-17-2026.html",
+      "domain": "رئاسة الحكومة / Le Matin / 2M",
+      "source_url": "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+      "source_urls": [
+        "https://www.cg.gov.ma/ar/مجلس-الحكومة/اجتماع-مجلس-الحكومة-ليومه-الخميس-17-دجنبر-2026",
+        "https://lematin.ma/culture/audiovisuel-le-soutien-a-la-production-etrangere-porte-a-40/381651",
+        "https://2m.ma/fr/news/R%C3%A9vision-du-Code-p%C3%A9nal-projets-de-textes-juridiques-Retour-sur-20261217"
+      ],
+      "date": "2026-12-17T15:40:00+00:00",
+      "content_type": "original",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
+    },
+    {
+      "category": "sports",
+      "title": "أشرف حكيمي يبلغ 24 لقباً جماعياً بعد تتويج باريس سان جيرمان بكأس القارات",
+      "description": "رفع الدولي المغربي أشرف حكيمي رصيده إلى 24 لقباً جماعياً مع الأندية عقب فوز باريس سان جيرمان على ماميلودي صنداونز بهدفين دون رد في نهائي كأس القارات يوم 16 دجنبر.",
+      "image": "/og-default.jpg",
+      "url": "/article-achraf-hakimi-24-club-trophies-december-17-2026.html",
+      "local_url": "/article-achraf-hakimi-24-club-trophies-december-17-2026.html",
+      "domain": "FIFA / Le Matin / Hespress",
+      "source_url": "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/paris-saint-germain-mamelodi-sundowns-match-report",
+      "source_urls": [
+        "https://www.fifa.com/en/tournaments/mens/intercontinentalcup/2026/articles/paris-saint-germain-mamelodi-sundowns-match-report",
+        "https://lematin.ma/sports/achraf-hakimi-devient-le-joueur-africain-le-plus-titre-en-club/381637",
+        "https://en.hespress.com/151316-achraf-hakimi-reaches-24-career-trophies-after-psgs-intercontinental-cup-victory.html"
+      ],
+      "date": "2026-12-17T14:35:00+00:00",
+      "content_type": "original",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
+    },
+    {
+      "category": "international",
+      "title": "توتر مضيق هرمز يهدد حركة ناقلات النفط وسط تبادل الاتهامات بين إيران وواشنطن",
+      "description": "قالت طهران إن ناقلتين تعرضتا لانفجارات بعد اصطدامهما بألغام قرب مضيق هرمز، فيما أشارت مصادر أمن بحري إلى حوادث أوسع؛ ورويترز قالت إنها لم تتمكن من التحقق مستقلاً من الرواية الإيرانية.",
+      "image": "/og-default.jpg",
+      "url": "/article-hormuz-tanker-incidents-iran-december-17-2026.html",
+      "local_url": "/article-hormuz-tanker-incidents-iran-december-17-2026.html",
+      "domain": "Reuters / Anadolu",
+      "source_url": "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/",
+      "source_urls": [
+        "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/",
+        "https://aa.com.tr/en/world/morning-briefing-dec-18-2026/4163354"
+      ],
+      "date": "2026-12-17T17:30:00+00:00",
+      "content_type": "original",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة الحدث."
+    },
     {
       "category": "sports",
       "title": "المغرب يعرض ثلاثة ملاعب إضافية لمونديال 2030 وسط تحديات إسبانيا",
