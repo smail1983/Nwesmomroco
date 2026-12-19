@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">المغرب وكوريا الجنوبية</title><desc id="desc">رسم توضيحي للعلمين المغربي والكوري أمام أفق مدينة سيول.</desc>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#142b48"/><stop offset="1" stop-color="#e9a36d"/></linearGradient><linearGradient id="ground" x2="0" y2="1"><stop stop-color="#24384a"/><stop offset="1" stop-color="#101c2c"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#sky)"/><circle cx="940" cy="155" r="72" fill="#ffe0ad" opacity=".8"/>
+<path d="M0 390L90 330 150 375 230 290 310 375 390 320 470 390 560 280 640 380 720 315 800 390 900 270 980 380 1060 310 1200 385V630H0Z" fill="#25374b" opacity=".85"/>
+<g fill="#182b40"><path d="M0 420h120v210H0zM130 365h95v265h-95zM240 405h130v225H240zM385 350h105v280H385zM505 410h100v220H505zM620 370h125v260H620zM760 420h110v210H760zM885 345h110v285H885zM1010 400h90v230h-90zM1110 360h90v270h-90z"/></g>
+<g fill="#f5bd7d" opacity=".7"><path d="M20 445h10v12H20zm35 0h10v12H55zm100-45h10v12h-10zm35 0h10v12h-10zm110 35h10v12h-10zm40 0h10v12h-10zm80-55h10v12h-10zm40 0h10v12h-10zm105 55h10v12h-10zm40 0h10v12h-10zm115-35h10v12h-10zm40 0h10v12h-10zm100 40h10v12h-10zm40 0h10v12h-10zm110-65h10v12h-10zm40 0h10v12h-10z"/></g>
+<path d="M0 505Q300 470 600 505T1200 500V630H0Z" fill="url(#ground)"/>
+<g transform="translate(120 95)"><rect width="300" height="180" rx="8" fill="#c1272d"/><path d="M150 42l13 42 44 0-36 26 14 42-35-26-35 26 14-42-36-26 44 0z" fill="none" stroke="#006233" stroke-width="8" stroke-linejoin="round"/></g>
+<g transform="translate(780 95)"><rect width="300" height="180" rx="8" fill="#fff"/><g transform="translate(150 90)"><path d="M0-48a48 48 0 0 1 0 96a24 24 0 0 0 0-48a24 24 0 0 1 0-48" fill="#cd2e3a"/><path d="M0 48a48 48 0 0 1 0-96a24 24 0 0 0 0 48a24 24 0 0 1 0 48" fill="#0047a0"/></g><g stroke="#111" stroke-width="8"><path d="M38 35l45 20M38 145l45-20M218 55l45-20M218 125l45 20"/></g></g>
+<text x="600" y="555" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="bold" fill="#fff">المغرب وكوريا الجنوبية</text>
+<text x="600" y="598" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#f8e7d1">رسم توضيحي — NewsMorocco</text>
+</svg>
