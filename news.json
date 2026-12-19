@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:07:28.319323+00:00",
+  "updated_at": "2026-12-19T09:10:19.807324+00:00",
   "articles": [
     {
       "category": "policy",
@@ -422,6 +422,50 @@
       "content_type": "original"
     },
     {
+      "category": "business",
+      "title": "المغرب وكوريا الجنوبية.. من صفقة القطارات إلى آفاق الشراكة الصناعية والتكنولوجية",
+      "description": "تسلط زيارة الملك محمد السادس التي تحدثت عنها وسائل إعلام الضوء على آفاق التعاون المغربي الكوري، من صفقة 110 قطارات مع Hyundai Rotem إلى فرص التصنيع ونقل التكنولوجيا واتفاق الشراكة الاقتصادية الشاملة، دون تأكيد صفقات دفاعية جديدة.",
+      "image": "/king-korea-illustration.svg",
+      "url": "https://www.oncf.ma/fr/content/download/131264/3066662/file/RFA%202025-VF.pdf",
+      "local_url": "/article-morocco-south-korea-strategic-partnership-december-19-2026.html",
+      "domain": "ONCF / سفارة كوريا بالمغرب / وزارة التجارة الكورية / اليوم 24 / TelQuel",
+      "source_url": "https://www.oncf.ma/fr/content/download/131264/3066662/file/RFA%202025-VF.pdf",
+      "source_urls": [
+        "https://www.oncf.ma/fr/content/download/131264/3066662/file/RFA%202025-VF.pdf",
+        "https://mar.mofa.go.kr/ma-fr/brd/m_10911/view.do?seq=762024",
+        "https://www.motir.go.kr/attach/down/095a2dda9c864e1d90d751f7668a1117/3d2570182bc14d903534e9efed31061d/9a9db098b587ee18b321c826f3707a49",
+        "https://fr.alyaoum24.com/accueil/68313.html",
+        "https://telquel.ma/2026/12/17/maroc-coree-du-sud-les-promesses-et-les-limites-dun-rapprochement_2023407"
+      ],
+      "date": "2026-12-19T09:00:00+00:00",
+      "content_type": "aggregated",
+      "image_credit": "رسم توضيحي من NewsMorocco، وليس صورة فوتوغرافية للزيارة."
+    },
+    {
+      "category": "policy",
+      "title": "المغرب يعزز سياساته في إدماج المهاجرين بالتزامن مع اليوم العالمي للمهاجرين",
+      "description": "المغرب يعزز سياساته في إدماج المهاجرين بالتزامن مع اليوم العالمي للمهاجرين 2M.ma",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMiigRBVV95cUxObXNDdk03VDdCWXQ4VHJJenRGcHBkWF8yOV9vbmgySTI0d0V5dTh4Y1k5UWFobGhSWjF1VVdBSmxtNnJXMk9rYkFTXzNYWmZ1MUVBQ1RXZXI3YnY2dlVvM3dwMTJZQVVuYVFnZWpDMzFuZ2owTnZCbG1VYndxb21xaTktNEl6YlNlLXF6MTYyU0FnRlFld1BTeXZoUy02SXN2bFA4a1VhZktPQ3BOam1Pb09DRVM1dHotNVVGeng2WmQ3T2QxZkViYkFYRHJPbmZSb0RVanhkeS1teFM5RU5BWFdkUjBtcjJKZzR4cUJjX29DYk9wVXBlTFF0Z1VXUmFHNXpnRzMzU09lQWlOdi1PQ1VnN3FWbEViVGdpR2hsMzZjV1lZRnZ2Z0IyS2pCNmRaSHA0N0Zfa0UtdTl6cHhORDVXMk5fOHowSlJ3bm5VOTc5cDdpU01iLW9FdUVzci1qQTN6OEZGV2NKcWZnemZPT2lJNGJ4V2d5WjRET0RnaTVlak1ITWJoalFqSUExLW45Rm1JdVZQdUdTTHRwU0tXczNqZmRBTUhzWFVlRXQtSkhmYjRnVjA0eThGZW5DSEQ0TWQ0bHhyZTRkYjVvcHA3Mm1weTBlS1Z3OHRJU1lMcXpuUHlpbE9ZZHpkMWxERzdleU9sSHk0YzlmbzZIRmw4bE5vZ1hFcVNZa2c?oc=5",
+      "domain": "2M.ma",
+      "source_url": "https://2m.ma",
+      "date": "Sat, 19 Dec 2026 03:50:38 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-be6a18b4677d.html"
+    },
+    {
+      "category": "policy",
+      "title": "فاس.. شروط ضمان الحق في الصحة محور نقاش جامعي ثلاثي الأطراف",
+      "description": "فاس.. شروط ضمان الحق في الصحة محور نقاش جامعي ثلاثي الأطراف | MapNews",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxOSzFRSE0xVWQxVmZQSXNXUUdETmNUdS1aSjJzWWxYLVNIU2lyQ3l3a3BLZ1ZEaVRubkNwajJjR0E2VTBpOUhRSVZvdFFKVXc1RFRGM3A2cXdhcFA2UG1Ra2RlVmZmbDUzdFFpQTNMbElBdnFVeThkUWg1cHloNzF2WlBYRENyd20tZkpwYXcxbFFMWGZnRWw4TXZXTEtlOXNVZURmNkhURnc0eXZYYzZsa05DTEhiOXNFZ3hvYkYzMVF4SF85MEp2aDlXNWtrZnJLcUp5eV9yd01ua3E3X2EwVHNuYmRTcnNWV1BIYnFPNnQ1V01zYVRTY2hXWHFWZ1ZuUVRwT2xnVE11SXQtU0U4djNoNVpldi1jNFFGX1RoZ0R1OUstbnVLWVhtcWphM2FBNnc3S1NScTA0ZkMxMnpmMHRmcjVSS0IzVnNmaFhIRGhTTHNHZGctaTBlOUhfUDA3aDRJd0drT3lJSl9DeWRySFl4OEJQLWZfR19UUGR3RUJjbzRFQVFWcVJGYUR1QkZCZEJLcmhtbjlzTGNEVzFfZ09Qa0VRU0VnYk9XSnFDWkptdGltNkNENVA3MVhTUjhsdHV4Z0IzWE5ZZVhnNG1KODV4R004OFFodjVJb0s0QklvLTFsQnFzWHZrdmFsRkV6dDRUbQ?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Fri, 18 Dec 2026 23:30:11 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-b480512d52d3.html"
+    },
+    {
       "category": "international",
       "title": "تحرك عاجل لإصلاح الصحة بجهة درعة",
       "description": "تحرك عاجل لإصلاح الصحة بجهة درعة Hespress",
@@ -446,30 +490,6 @@
       "local_url": "/article-a7b626745fbd.html"
     },
     {
-      "category": "policy",
-      "title": "المغرب يتغير أسرع من النخب .. هل تأخرت السياسة عن مواكبة المجتمع؟",
-      "description": "المغرب يتغير أسرع من النخب .. هل تأخرت السياسة عن مواكبة المجتمع؟ Hespress",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNNWVyc011eldLLS1qSXkyNVI2T3IxdzlZU0xMclRwdm9OZGNUeFlFVHkwTENQWmdOUzB3SnJSMkVUVVI1dFYzMXpOUEF4WW9jT203THh1dERFUjhYT2NGRnJ1dzhNaHhtZFl1SWN3bFVOTTNiYVBoZFotWXN1MFpGbmQxbUNmQ01NSmxBU3lWaDBMOW1xSW1TN2F3c3NqaG9VS3BvRFNzNFZGdXFkcE42MTNyTlE4cEtuTnAwM3AtWkFTUnZMcGVHQ0poYnJYOGttdnZRMnMwZkt0c2cxZHNkMUhUeVVCZ0FxRDFCZ3lSN0owOFE5cXNmR1hDMU5OSWl0WWFvNmZhVWFBUHJqVklLVk5semJ2cDN2V1FoempJNTVSREtiMENwRzJFS0tsUldJSEo0cXNJRWU4V1JWVFZzQXF3ZzNDUUlMc1pxOWk5WHZzYXd2Z3c?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Fri, 18 Dec 2026 21:05:39 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-545962c59efd.html"
-    },
-    {
-      "category": "policy",
-      "title": "الرباط.. تسليم الشهادات لخريجي فوج 2026 للمعهد المغربي للتكوين والبحث والدراسات الدبلوماسية",
-      "description": "الرباط.. تسليم الشهادات لخريجي فوج 2026 للمعهد المغربي للتكوين والبحث والدراسات الدبلوماسية | MapNews",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxNbWNGWXcwVVBDM1ZjMV9IN2hUeVV2TDgxVlhaNGZiTVBxNkQ2TVN5NWUyNWlQYzktNk50VUpyMURHQlpQbDZhdmZjektCdzVTQ0VxZGlMdzZia2w2NG5SSk5fbVFieGgzYnAyUUJsbWZncDdTTTU4VXhJU2Vsb25DN3NGSVBZbDRfdmxycDVuVENQLVpLWHVKUDFDUHl0cjBpbWRIbUppQk50VUtmMjg5bWZKdjFCUmZuc2IwMWdOMTdiSENCek9pYXVxRVh2TlphRk13MFJWV2kxSkFNYUlmUVVzV0FUemNlSmU1WE81TC13SGQ0TGpxRkJSanVPNy1KWVhoTHA5eFV3M01OampDcENxazRHLVRNd0JoUnNXUmFYWFQ4WTh3SW9TTlVaQl9OWnJLN2RPcExfaG9DbURNQkpncHBiaDA0ZUs1SG9lWlVTM0xUbmE0SS1pTFhYUnF0NVlOMDNlU1VoM3h2b1hubmUzSTAxOHpraFJIZll5SW56dk1MeHlZLXprZDR2dGhsd2lCc1hUNlRpTmhDZ1hwUWZVUkJXZUlFaWxHUjhiZEJxcnpPSjFDbGhTbTN1NkZWa0VXdE8xQkpEUk5qNmx6eDhISHFhcWNqTV9TdGR0Y2pld3dNVjJiQzZiQ055eVhHUDFkRWJOZl9zX0I0eE1EYmJaNFhFU0s1M2c1S0FmNUdSU21yQmVwYk4tWC1PRFh5b3RNX2dlMlEwcHhKODc5bG9jMlpiaFhBZ3VTVDB1TnpQOXBMSDBJNTdnbTFERmF5X0hhYkNGeFdDcnI3dGZrZGZzYXdoRWp3OVg2Y1lKQUg3TUZMcmZoMndKOEdndDduQ0E?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Fri, 18 Dec 2026 20:44:09 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-67c42404dbc0.html"
-    },
-    {
       "category": "technology",
       "title": "عاجل: أزمة تهريب رقائق إنفيديا تشتعل.. قائمة أميركية سوداء بالكيانات المتورطة",
       "description": "عاجل: أزمة تهريب رقائق إنفيديا تشتعل.. قائمة أميركية سوداء بالكيانات المتورطة CNN الاقتصادية",
@@ -477,7 +497,7 @@
       "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxOcVdwdklhLWdCcms0YTJydG9FaVlWVjNXdWtJVHR3YzlYbkQ1TXdReC1NQVB0eUhoVmxncm00cXBhSXl3aFBmRUwta1c1dEFzTy1xWm5hLTVNTU8xTy02SldYc3Q5N1N0YXMzNU9ZeEhBOFdONFMwbU1sM2xOUGYzMENZaXM2SVQ0RjFXeHNYR3R1NzVqaE9hM3o3UmpZVHg2Nk1NaC0yQUdMZVZsOUVhOHVPSUxobjdTUEkzNkRWQVBFSHlIT1ZPR2h4aXBoM01jTGk0QVpPN05LN0RRSHZVOThaVVJTbExsSjdWdzFreVAzMC1PX2I1RzZCUWJjWlFydmRNSll0dmlzU3E3OUZ2ZG5mQWY1OWpVQlVzMUp0VzR0Q0E4aG5qRkdfTU5ScGhaT1FYN1pIQ0d3RTZGcjNmMW9fS1BtQWxxbzVnaE84UndzVUcyZHQ5V3l5WHJLLXY0Rjg0Uk1xUlRDZ1VXYXNsUmpneE5RVVpCMGVDRnZDVGFyM0R2T0h4T3hRMHEyWjVrdlFFUW4zNUdjbjZ3LXctOWV0M1RlREUzZ2dRT1NCRTRYUW0wcVI3amlzM3NiYUl4WERGbXhTTEtvREt0Q09QdzFGeDNxRWpQRkhTODVYaFpGNE5jdVI3MkVWRnVpWlNXNTN3SWNGa1VTb092WkRJLWZ2RGpFV1dSdnlfU2U0LXhsUlBIM3ZPWDJQRGpFcTZqUUNBWENhR2g5UFNQNHNlS3dfQWlxOEVKUVpxMFFrODlOa180VWRJdV9SRHp5X2dVMjJESHhSaDlUMDJGZmNaX05OdjBUaU0?oc=5",
       "domain": "CNN الاقتصادية",
       "source_url": "https://cnnbusinessarabic.com",
-      "date": "Fri, 18 Dec 2026 19:41:41 GMT",
+      "date": "Fri, 18 Dec 2026 19:11:41 GMT",
       "content_type": "aggregated",
       "local_url": "/article-1d13daf7f0a5.html"
     },
