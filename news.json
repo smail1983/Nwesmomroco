@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-18T16:54:20.199896+00:00",
+  "updated_at": "2026-12-19T00:07:00+00:00",
   "articles": [
+    {
+      "category": "policy",
+      "title": "تقارير إعلامية تتحدث عن رحلة خاصة للملك محمد السادس إلى كوريا الجنوبية",
+      "description": "تحدثت تقارير إعلامية مغربية ودولية عن وصول الملك محمد السادس إلى سيول يوم 16 دجنبر في رحلة وُصفت بأنها خاصة، بعد تحرك طائرة من الأسطول الملكي من المغرب. ولم يصدر بلاغ رسمي مغربي أو كوري يوضح طبيعة الزيارة أو برنامجها ومدتها. وتسلط التغطيات الضوء على فرص تطوير التعاون المغربي الكوري في الصناعة والنقل والتكنولوجيا، دون تأكيد توقيع اتفاقيات جديدة خلال الرحلة.",
+      "image": "/king-korea-illustration.svg",
+      "url": "/article-king-mohammed-vi-south-korea-reports-december-19-2026.html",
+      "local_url": "/article-king-mohammed-vi-south-korea-reports-december-19-2026.html",
+      "domain": "Afrik.com / Atlasinfo / Alyaoum24 / NewsMorocco",
+      "source_url": "https://www.afrik.com/mohammed-vi-en-coree-du-sud-ce-que-l-on-sait-du-mysterieux-voyage-du-roi-a-seoul",
+      "source_urls": [
+        "https://www.afrik.com/mohammed-vi-en-coree-du-sud-ce-que-l-on-sait-du-mysterieux-voyage-du-roi-a-seoul",
+        "https://atlasinfo.fr/le-boeing-747-cn-mbh-de-la-flotte-royale-marocaine-atterrit-a-seoul",
+        "https://fr.alyaoum24.com/accueil/68313.html"
+      ],
+      "date": "2026-12-19T00:02:00+00:00",
+      "content_type": "original",
+      "image_credit": "رسم توضيحي من NewsMorocco، وليس صورة فوتوغرافية للملك أو للزيارة."
+    },
     {
       "category": "sports",
       "title": "المغرب يعرض ثلاثة ملاعب إضافية لمونديال 2030 وسط تحديات إسبانيا",
