@@ -1,6 +1,57 @@
 {
-  "updated_at": "2026-12-20T13:22:53.174436+00:00",
+  "updated_at": "2026-12-20T19:10:37.262736+00:00",
   "articles": [
+    {
+      "category": "politics",
+      "title": "المينورسو تنهي استخدام المروحية التي كانت تربط مواقعها شرق وغرب الجدار الرملي",
+      "description": "تعتزم بعثة الأمم المتحدة في الصحراء وقف استخدام مروحية كانت تنقل أفرادها بين مواقع المراقبة على جانبي الجدار الرملي، بعد إخلاء المواقع الميدانية التي كانت تخدمها.",
+      "image": "/og-default.jpg",
+      "url": "https://en.hespress.com/151481-minurso-to-end-use-of-helicopter-that-connected-un-posts-east-and-west-of-sahara-berm.html",
+      "local_url": "/article-minurso-helicopter-berm-december-19-2026.html",
+      "domain": "NewsMorocco / هسبريس – تفاصيل قرار وقف استخدام المروحية",
+      "source_url": "https://en.hespress.com/151481-minurso-to-end-use-of-helicopter-that-connected-un-posts-east-and-west-of-sahara-berm.html",
+      "source_urls": [
+        "https://en.hespress.com/151481-minurso-to-end-use-of-helicopter-that-connected-un-posts-east-and-west-of-sahara-berm.html"
+      ],
+      "date": "2026-12-19T21:21:00+00:00",
+      "content_type": "original",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة فوتوغرافية للحدث."
+    },
+    {
+      "category": "business",
+      "title": "اتفاق مغربي بريطاني يرفع حصة الطماطم المغربية المعفاة من الرسوم إلى 140 ألف طن",
+      "description": "اتفاق مبدئي بين المغرب وبريطانيا ينص على رفع الحصة السنوية للطماطم المغربية المعفاة من الرسوم تدريجياً من 47,510 إلى 140 ألف طن خلال ثلاث سنوات، مع توسيع حصص منتجات زراعية أخرى.",
+      "image": "/og-default.jpg",
+      "url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco",
+      "local_url": "/article-uk-morocco-tomato-quota-december-19-2026.html",
+      "domain": "NewsMorocco / الحكومة البريطانية – تفاصيل الاتفاق الزراعي / الاتحاد العام لمقاولات المغرب – بيان حول الاتفاق",
+      "source_url": "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco",
+      "source_urls": [
+        "https://www.gov.uk/government/news/lower-tariffs-for-uk-following-new-deal-with-morocco",
+        "https://cgem.ma/activites/la-cgem-salue-laccord-de-principe-entre-le-maroc-et-le-royaume-uni-sur-la-revision-des-concessions-tarifaires-agricoles/"
+      ],
+      "date": "2026-12-19T15:11:00+00:00",
+      "content_type": "original",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة فوتوغرافية للحدث."
+    },
+    {
+      "category": "business",
+      "title": "قيود تصدير السردين المغربي تثير قلق المصبرين الإسبان مع اقتراب رمضان",
+      "description": "مصنعو المعلبات في إسبانيا يحذرون من اضطراب الإمدادات بسبب القيود المغربية على صادرات السردين، في وقت تعطي فيه السلطات الأولوية لتموين السوق المحلية قبل رمضان.",
+      "image": "/og-default.jpg",
+      "url": "https://en.hespress.com/151456-moroccos-sardine-export-restrictions-put-pressure-on-spanish-canning-industry.html",
+      "local_url": "/article-morocco-sardine-exports-spain-december-19-2026.html",
+      "domain": "NewsMorocco / هسبريس – تأثير القيود على المصبرين الإسبان / ميديا24 – تعليق تراخيص تصدير السردين استعداداً لرمضان / وزارة الصناعة والتجارة – إشعار تراخيص تصدير السردين",
+      "source_url": "https://en.hespress.com/151456-moroccos-sardine-export-restrictions-put-pressure-on-spanish-canning-industry.html",
+      "source_urls": [
+        "https://en.hespress.com/151456-moroccos-sardine-export-restrictions-put-pressure-on-spanish-canning-industry.html",
+        "https://medias24.com/2026/12/10/a-lapproche-du-ramadan-suspension-des-autorisations-dexportation-de-sardines-1801114/",
+        "https://www.mcinet.gov.ma/sites/default/files/documents/Avis%20DDRC%20N%C2%B04.PDF"
+      ],
+      "date": "2026-12-19T14:00:00+00:00",
+      "content_type": "original",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة فوتوغرافية للحدث."
+    },
     {
       "category": "policy",
       "title": "تقارير إعلامية تتحدث عن رحلة خاصة للملك محمد السادس إلى كوريا الجنوبية",
@@ -18,6 +69,22 @@
       "date": "Sat, 19 Dec 2026 00:02:00 +0000",
       "content_type": "original",
       "image_credit": "رسم توضيحي بالذكاء الاصطناعي من NewsMorocco، وليس صورة فوتوغرافية للملك أو للزيارة."
+    },
+    {
+      "category": "general",
+      "title": "ابتداءً من يناير 2027.. نارسـا تنقل إيداع ملفات تسجيل الدراجات إلى وكالات بريد بنك وبريد كاش",
+      "description": "إجراءات جديدة لتسجيل ونقل ملكية الدراجات بمحركات لا تتجاوز 50 سم³ والدراجات الكهربائية المحددة القدرة والسرعة، عبر وكالات بريد بنك وبريد كاش المعتمدة ابتداءً من 1 يناير 2027.",
+      "image": "/og-default.jpg",
+      "url": "https://www.narsa-securiteroutiere.ma/fr/motocycles-de-nouvelles-dispositions-reglementaires-pour-simplifier-les-procedures-dimmatriculation-et-de-mutation/",
+      "local_url": "/article-narsa-moped-registration-rules-january-2027.html",
+      "domain": "NewsMorocco / نارسـا – البلاغ الرسمي حول الإجراءات الجديدة",
+      "source_url": "https://www.narsa-securiteroutiere.ma/fr/motocycles-de-nouvelles-dispositions-reglementaires-pour-simplifier-les-procedures-dimmatriculation-et-de-mutation/",
+      "source_urls": [
+        "https://www.narsa-securiteroutiere.ma/fr/motocycles-de-nouvelles-dispositions-reglementaires-pour-simplifier-les-procedures-dimmatriculation-et-de-mutation/"
+      ],
+      "date": "2026-12-18T12:00:00+00:00",
+      "content_type": "original",
+      "image_credit": "الصورة التعريفية العامة للموقع وليست صورة فوتوغرافية للحدث."
     },
     {
       "category": "sports",
@@ -423,6 +490,42 @@
     },
     {
       "category": "policy",
+      "title": "السمارة.. ندوة وطنية حول حماية الطفولة بالمغرب وآليات تفعيل السياسات العمومية",
+      "description": "السمارة.. ندوة وطنية حول حماية الطفولة بالمغرب وآليات تفعيل السياسات العمومية MAP Express",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxOME1EY0xBNk51bUl4VGlNQmFxV2wzQWctaEpYS3ZxdTlPUVdGbnJOWWUzQU1aNXdHZF9iTnd3SHowV1dZWTV1cFZFT1BsQi1Jck5uYUdCR0l3SDFIbGNScjFJaGp3Nm9BczZSdmRZUFBlWm5xMXE0bHB6NmlSM2w2MXU4T3p6MV9RdXFqaHRvSnYtWTQxX211cXRwYkNRbENsaXNiME80eDk3TERDU08zMEJWbmlrMTNmYW9Ed1RjQWhoUXN3T1RuNG1WcmhERG5iS1lyNWFJM2hNYUNIUjZhczZBbE9sT0ZiUWRPVGd4SHZiN2xMU1ZCdnlaRmp1Z0pDNHZOdW16cVhjVVk5d2ZpVXVXNHRCU2JZeXlGWXNhUHlDR1ZqWDFLVDIyNUh1b05jTVFDRUFxSS0tbHVfZ2ZVZDJUZVJ5bS14eDBCNExHWWU2MjkwM2VjeFNYT3lmMm9mS0llMTUzS3ZmNk9mc3JtTjhBb0RVU1plWWFyQllIVFc1cm1sTTU0aVc5aUZxOG5kd3ZNWWptSHJITmNlTnRJZVAwWHVIalNmZzZlOQ?oc=5",
+      "domain": "MAP Express",
+      "source_url": "https://www.mapexpress.ma",
+      "date": "Sun, 20 Dec 2026 18:24:07 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-601331a2ad93.html"
+    },
+    {
+      "category": "policy",
+      "title": "مجلس الشيوخ يعرقل مشروع دفاع بتريليون دولار ويربك حسابات ترامب",
+      "description": "مجلس الشيوخ يعرقل مشروع دفاع بتريليون دولار ويربك حسابات ترامب Hespress",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPYlI0eWdjWmJudlNFcmptbmYxT3BINF9iSnhoNFpjTGY5ZDlMU0V6eG02eGVnaUM3NHo4VE1obUYtcEZDUnRDU2lCMXE3ZlJJTTE2U094ZUwtVGttTlNhVC1OUU5wdlNBWWpwWnVHWFNGSWpKZlVJdllnQ29lUHl5YUVvaVJXcWpIcmVGaW5DS2RjZjlWLWItd0FVYUNYeFBQMEFKQUd5RUFFaGNGQVhQVU1INlZOVy15cktoR2VFN0lXM1R1SWstc3MxbFJVYnpkc1dpQUxZbWszRWZQZGtrQXNpNUl5V1ZLRGpGQmdRSnpXVEZRRUQxaHhxRkNrcnE1Z2prV3FVeEdqeC1KYVp1OENENXUyd1JJVk5rTkZyS3Nlei1RVjMwSHk0THFOMnRsZm5rdFREcjlxMEJ1eEFMSVRkN184ejd5NUZIVm1JNGRWNDZiVFE?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "Sun, 20 Dec 2026 14:04:34 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-2d80442e6eab.html"
+    },
+    {
+      "category": "policy",
+      "title": "تحديات وآفاق تطوير منظومة التكنولوجيا المالية بالمغرب في صلب النقاش بمراكش",
+      "description": "تحديات وآفاق تطوير منظومة التكنولوجيا المالية بالمغرب في صلب النقاش بمراكش | MapNews",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMi_ARBVV95cUxQZ2ZJanVWd2gwN3RXQ0NnTnJZUUF6eDJhVTRSVWNYdlFQR1ZFTG1JNkhMeDdER180ekFTYmZ5N21XekRtQXhlNU5QeU44N1dVYnlGbE9fb3N0VUhmYXAybFZBZ3VCaGVxTHcyYkl2OVRCVEFnYTlnNl9JN1ptbmFraVlROHBXaFdXeVBJMzhqWHJ1bjJoMjhCVEFRaGNxQzRhYk1kUnpWWjl2VUMxakdvQzExRlc0SHdCSE8zSFhidjNWV1lkNkQ1VkpHT0lLVUtZUXpBMXktcEJEcVVFLS1vNDRaMWRGNktKMjg5M21UZ2JuUm9KaW9TcExBUzdZWFJUdFR5N2ZFRzdmRlJYS0dzcHZxa29mWWpWMFdhVXdFQ05zM0Z3c0diTlNsOE1ncTYyOVp2akJVR21rR29QbC0xblJBOWdmd0JJSVBxQk9nR0JvUEJEczNiSlhvSTBJYU41anozWUdUM0VUTDFHejU3ckM2VVNrVFkybExzcEgxX0hzWXRfbkZGRTMyRjlwVkdCMENfR05MTndQMzJsaFN5eWp1NmNGbzRPOGdLcE9WRUs1TmJfVEtNeVRLb2pyTGhabFN3XzhjWWJxLTJ4XzczaXlNVENsTkdabzJZTG9rVndxTTE1VFo1NDhXMXJtR2VqbkpVLTZlX2t3YWpzTUlJZHpteWlfdUZTT21GN3FBV0dqWFFTT2dkalBHNTR4SzZ6dTQwZ0JsVFhvZFJkOTg1Z1dyOEg0T255ZmM1aFpfT2NyUDJlbUNGemlLT0hOWkJwR3ZzNVk5SW9MNEIzYTF5U2thcTBXTy1YNGZGenVxYkRPZnJLd05LZW9SdTk?oc=5",
+      "domain": "| MapNews",
+      "source_url": "https://www.mapnews.ma",
+      "date": "Sun, 20 Dec 2026 14:00:42 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-07a38dcc055f.html"
+    },
+    {
+      "category": "policy",
       "title": "أوركسترا \"AlA’ndaluz\" تطرب الجمهور الباريسي بأنغام التراث العربي الأندلسي والفلامنكو",
       "description": "أوركسترا \"AlA’ndaluz\" تطرب الجمهور الباريسي بأنغام التراث العربي الأندلسي والفلامنكو | MapNews",
       "image": "",
@@ -432,42 +535,6 @@
       "date": "Sun, 20 Dec 2026 12:27:16 GMT",
       "content_type": "aggregated",
       "local_url": "/article-21cb4b3578a4.html"
-    },
-    {
-      "category": "policy",
-      "title": "إقصاء المغرب من الحوافز الصناعية يثير اعتراض المصنعين الأوروبيين",
-      "description": "إقصاء المغرب من الحوافز الصناعية يثير اعتراض المصنعين الأوروبيين Hespress",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPVHpIUGwwNGxDVHBuek5VSlhPMGVId0hBNmZWcDdNUk0yQ0wtendTRW9CaC1ROXJZMjhXckxsVzlpS05uVlVtSjg4UmtlSjFMYnk5ZnA2ZlBQT3RmeEdLUXpZaVBrUVNoZG5YTkptNDh1WS03eVJzc3J2cFdibmJTdmg0SE5kdDktWkg2UlVValA4dWFDb1NiMHlVdk54YjhUa1FoTWtpWFVkWDdLMDZTWVRYLXd5WmpRLXo1R1E0ZU1YTXpEMXVtREhIZmd1OGZPaXppSUlXb1VMRnUwdFZTZzRZcVh1cHJoOFVMeXFmNWZiYU1RdXpqWkJEM01ZMXNoV1AxbVdNZGNwTEczanJaY21DSVE2aDVnQzltaVFzMUN5VkhwbURybmVDek5IQlQxUzExd0JDN1ZwLW5EZFRfbXBEMkdoRWdGU0lOLXFKMm1UV0l4MHc?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Sun, 20 Dec 2026 11:03:51 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-1468f89164ba.html"
-    },
-    {
-      "category": "policy",
-      "title": "نيودلهي..السيد حجيرة يدعو إلى شراكات صناعية مغربية-هندية موجهة نحو التصدير",
-      "description": "نيودلهي..السيد حجيرة يدعو إلى شراكات صناعية مغربية-هندية موجهة نحو التصدير | MapNews",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxNRUxsYndwdHlpMzV3X0dhSjhBWTE4WDdVYU1RTDBfczZRVTgyODZicjk4ZzF3R0YxRG1JQXB5OTZKd2JwVnE1X3NKdk9aSjhqNDRzV3dicFJUZERFdlhER1lBbUdkUDhmbEtXdXpuTUJmdG5YR3g5Ymt2WmxZRDB1M0JoNmQ0SlBKNVlaYV83OEhBbVNPNHE2WkRETzAzUGhGODVVU0dDUG41aWxnMDFDdEN6aUxWaGl5Si1obmNUSkIzcXBKVTM2anRHM3A5WS0xUTFQU3VzMUlIYlVlLTU5UHM1WlNVQzNQZ3plLWdKb2sxS0FzLTZhOG1iUXI0NGVDR2hWaU1GZ2hieENTWF93LWp2MURqVUZFT3RBbVo5QzFWemE3TGxfeVhGcTRfd0taVmdEbnBFV3ZaYmVUMUJKeDg4djNjMGhNNWx2X2JZX0pjajN3aTU3RFJtNUpPbVdEczRJMW51dGphZzNkUWctT2pCSjB6ek43Nmc5dUxmMHI2SWp1bjFYOWFFdmJpelpqRW40dHI0ODdLeEd5cUtIVl93TlZiYWRWYUZkWlRWR0dmblBwLTVhNENsa3dUTU9kUnZfNllnMEt1LV9jZllKejBybWk2MUJ6aUJvWHVPZjlkZWZpMVhZSG1BRm0ySkIxZHJvbGp1ZlRlSlZIOVYyQUVma3JCQWNJMDVmU1prNk9jUkxHSXlqbkFrbmYtRUNqVGhKYTRIOUVRYmEwei1Uclo4V0FfYWVKblJEelZLRm1Ed2w1TjhpcERxbGR6MVhEeFdPeWFfeHd0NEFsWGhCX0FLNjU0SS01cGNzbg?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Sun, 20 Dec 2026 10:13:19 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-dc0cd1082c03.html"
-    },
-    {
-      "category": "policy",
-      "title": "الإفراج المبكر مدخل جوهري لتحديث السياسة العقابية (السيد وهبي)",
-      "description": "الإفراج المبكر مدخل جوهري لتحديث السياسة العقابية (السيد وهبي) | Page 5 | MAP | MapNews",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwRBVV95cUxOUXhBeTNGV2hXanR0TEpYMENkSlpQMWRMaFdNR3lPME9ETVdEeTlmODdrajlfekhKQ0pObnAweDR1QjlBVVNHOU15eG5ycGhHczZiOTFKVGN2T2NnaTFwR3FrOGN1Sm4zbkh4RTV3c0RnVTRKTFhFOVphOEx3M0JVSnhHQWVMVkRzYmNTS3BsY2ZxbU1PUTlsdzJuaEJNZ1NNQTZlbkJDNy1hbC1UY01ob0RhLUlQNnZhZ1JkeDlWck83STQ3eW05V1o3VUVSLXhMR1hGRnk4NzliR2FmWHlCUE1GYnFoR1JZVHRON2pwSzNWcS02YzBhV2Q3Sk9uVGY4V2xEdDBzdEg4RXpJRzZiNDdQMUhmZklSM3lpT2s1d1Y3X0oyNE83MTRaT1JZVG5LMHpwOEItOS1GT1JVdlpGcldYdGhwWk43NnFZdWc3ejl1MXV6amh0eWIwdm5lMjhBWVBIVGdmRWVaUDRVSW80VEY5TnV4OUg5LUZ5M21FNGRqUlVrMFl2ekNEaVJNem51dTlWOFBLWFJob3lQMTMtdnl5X2ZaOXlPVkRZZE02UGRMZGZKUzUteTMxVHEzUnByUVMtMThaWjE2eXU0a0xTNC02dkxHaTBFOS1nNno1c3Q3dmZjZmpLQ25LOFVIR294Y2k3aGFvc2lXMk5ycEtMazBtLVpMeHZsMDZGZWFHOUxJLVlYTFIxeGFUQWJSeWgwNkNhSzh0cWs2Mmc?oc=5",
-      "domain": "| MapNews",
-      "source_url": "https://www.mapnews.ma",
-      "date": "Sun, 20 Dec 2026 08:55:06 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-79ca14d19f5a.html"
     },
     {
       "category": "business",
