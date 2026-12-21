@@ -47,6 +47,7 @@ def article_schema(raw):
 def main():
     pages = sorted(Path(".").glob(ARTICLE_GLOB))
     sitemap_urls = set()
+    problems = []
     sitemap_path = Path("sitemap.xml")
     if sitemap_path.exists():
         root = ET.parse(sitemap_path).getroot()
@@ -74,7 +75,6 @@ def main():
 
     stats = Counter()
     duplicate_titles = Counter()
-    problems = []
     for path in pages:
         raw = path.read_text(encoding="utf-8", errors="ignore")
         title_match = re.search(r"<h1\b[^>]*>(.*?)</h1>", raw, re.I | re.S)
