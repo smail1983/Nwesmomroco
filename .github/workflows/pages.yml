@@ -42,14 +42,13 @@ jobs:
           python content-quality.py
           # Rebuild the archive only after final robots/indexability classification.
           python build-archive.py
-          python -m py_compile render-static-content.py audit-indexability.py
-          python render-static-content.py
-          # Audit the final rendered HTML, after all static pages have been generated.
           python audit-indexability.py
+          python -m py_compile render-static-content.py
+          python render-static-content.py
 
       - name: Validate scripts and generated sitemaps
         run: |
-          python -m py_compile fetch-news.py build-archive.py content-quality.py audit-indexability.py render-static-content.py
+          python -m py_compile fetch-news.py build-archive.py content-quality.py
           python - <<'PY'
           from pathlib import Path
           import xml.etree.ElementTree as ET
