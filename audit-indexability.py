@@ -50,11 +50,27 @@ def main():
     sitemap_path = Path("sitemap.xml")
     if sitemap_path.exists():
         root = ET.parse(sitemap_path).getroot()
-        sitemap_urls = {
+        sitemap_entries = [
             (node.text or "").strip()
             for node in root.iter()
             if node.tag.endswith("loc")
-        }
+        ]
+        sitemap_urls = set(sitemap_entries)
+        if len(sitemap_entries) != len(sitemap_urls):
+            problems.append("sitemap.xml: duplicate URL entries")
+        for sitemap_url in sitemap_entries:
+            if not sitemap_url.startswith(SITE + "/") and sitemap_url != SITE + "/":
+                problems.append(f"sitemap.xml: non-canonical host or URL: {sitemap_url}")
+            else:
+                path_part = sitemap_url[len(SITE):].split("?", 1)[0].split("#", 1)[0].lstrip("/")
+                target = Path(path_part) if path_part else Path("index.html")
+                if target.is_dir():
+                    target = target / "index.html"
+                if target.exists() and target.suffix.lower() in (".html", ""):
+                    target_html = target.read_text(encoding="utf-8", errors="ignore")
+                    target_robots = meta(target_html, "robots").lower()
+                    if "noindex" in target_robots:
+                        problems.append(f"sitemap.xml: noindex page listed: {sitemap_url}")
 
     stats = Counter()
     duplicate_titles = Counter()
