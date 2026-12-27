@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-27T14:37:01.496226+00:00",
+  "updated_at": "2026-12-27T17:56:00+00:00",
   "articles": [
+    {
+      "category": "technology",
+      "title": "حقيقة استعداد سامسونغ لمقاضاة تبون بسبب الطائرات المسيّرة الجزائرية",
+      "description": "تحقق NewsMorocco من الادعاء المتداول بشأن استعداد سامسونغ لمقاضاة الرئيس الجزائري عبد المجيد تبون بسبب طائرات مسيّرة عُرضت في الجزائر، وما تؤكده المصادر الرسمية.",
+      "image": "/og-default.jpg",
+      "url": "/article-samsung-algeria-drones-lawsuit-fact-check-december-27-2026.html",
+      "local_url": "/article-samsung-algeria-drones-lawsuit-fact-check-december-27-2026.html",
+      "domain": "وكالة الأنباء الجزائرية APS / CRTI / الخبر الجزائرية / NewsMorocco",
+      "source_url": "https://www.aps.dz/algerie/education-et-technologie/mxlv4uja-%D8%A7%D9%94%D9%88%D9%84-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%8A%D9%94%D8%B1%D8%A7%D8%AA-%D8%A8%D8%AF%D9%88%D9%86-%D8%B7%D9%8A%D8%A7%D8%B1",
+      "source_urls": [
+        "https://www.aps.dz/algerie/education-et-technologie/mxlv4uja-%D8%A7%D9%94%D9%88%D9%84-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%B5%D9%86%D8%A7%D8%B9%D8%A9-%D8%A7%D9%84%D8%B7%D8%A7%D9%8A%D9%94%D8%B1%D8%A7%D8%AA-%D8%A8%D8%AF%D9%88%D9%86-%D8%B7%D9%8A%D8%A7%D8%B1",
+        "https://crti.dz/fr/events/--------------",
+        "https://www.elkhabar.com/fr/nation/les-enjeux-derriere-les-instructions-du-president-tebboune-pour-developper-l-industrie-des-drones-266168"
+      ],
+      "date": "2026-12-27T17:56:00+00:00",
+      "content_type": "original",
+      "image_credit": "صورة تعريفية عامة من الموقع وليست صورة توثق الحدث."
+    },
     {
       "category": "politics",
       "title": "إشعار أمني مغربي يقود إلى إيداع 6 أشخاص السجن في تونس في قضية جوازات سفر",
