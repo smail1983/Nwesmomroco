@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:49:09.840567+00:00",
+  "updated_at": "2026-12-30T15:14:20.048524+00:00",
   "articles": [
     {
       "category": "business",
@@ -544,39 +544,51 @@
     },
     {
       "category": "policy",
-      "title": "يساريون مغاربة يرفضون إخضاع التضامن مع كوبا لحسابات قضية الصحراء",
-      "description": "يساريون مغاربة يرفضون إخضاع التضامن مع كوبا لحسابات قضية الصحراء Hespress",
+      "title": "رئيسة الحكومة تتباحث مع ولي عهد دولة الكويت",
+      "description": "رئيسة الحكومة تتباحث مع ولي عهد دولة الكويت Assabah",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQZFJ0cjJfdVpxb2VGdm83a2lRQVRYOU9iMmZHcjBzRFo1cEJRTHpLLVlrNnZyeGxra0EzaGRYc3dSTkMtZlg0clNVeGhIM0hUY0RBU1FaZWVDRG5hdFJoMGNLU0VvZkF6UWgtRGZsS0ZYNVNtTzBUSmp6ZUFPQ19sUEhfV2VxWVpqTnM1a256Rl9XX2haR09SdnU3TFJQZmxyQm5uRmlqSlJTR3U3bFNIZS1KWGR6aUJrQllMMXRpeWxUYUhkOG9kNThCamhzTEt2dHRPaS1TU0N4WHF0OGM1dFVJZk1fSmtzTzVCdVgtY2pHeVpNRjgtMHktcXF4WXFYV1FfRzAtMkRUYXgzT2ZVZVRTTktsRzNRSmNMWjVkU0E4cTFNRDJMTDJUNTFlUWQtWWVWa1JGeDBTMmpHTFJpU2RfZUVlT3JiU0ptb0FGSXd2czRtNHc?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Tue, 29 Dec 2026 14:05:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1kR282VGxHTkd2VmFUTHRqOC1XUWdBWTJSQzg3clBsQm1kT2w4eXpORkltOEk5QlFveUFvRXpmLUw4R2pP?oc=5",
+      "domain": "Assabah",
+      "source_url": "https://assabah.ma",
+      "date": "Wed, 30 Dec 2026 13:53:17 GMT",
       "content_type": "aggregated",
-      "local_url": "/article-04696ecfab33.html"
+      "local_url": "/article-40737ce36307.html"
     },
     {
       "category": "policy",
-      "title": "آخر اجتماع للحكومة في 2026 .. تضارب التصريحات وغياب البرمجة",
-      "description": "آخر اجتماع للحكومة في 2026 .. تضارب التصريحات وغياب البرمجة Hespress",
+      "title": "التجمع الوطني للأحرار يغير موعد مؤتمره الوطني الثامن",
+      "description": "التجمع الوطني للأحرار يغير موعد مؤتمره الوطني الثامن SNRTnews",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOLUJudkh0Ny1tbnFScGx6YnBqNVYzTU1MeXhyMnY5cUlfdUNzSTE3NWVrUVhyTGVheUFJQUpVY3ljUFVvcEg5bldsMXgzbDJXdUdyOEszci1YenR0NE1SWGxPS2xySnpHNlVpLTQyeVBzc3BfUUNqR1lJWUdTTGMwOGVfczh0WGtPbEh4N2NsbzY0ZTFqZHdJaVBkN2p6Q2RwLTlfT1hDTUNvcnRrY1pYTlZJbXd0U2hndUdzUjJxTHpRSHVPZXRCalpmeXhJaVNGTGRvQkY3Sm54SU5UVVlaYXhhOG42dFh5S3gwQ1JqQ01wNzFoYjRsa09Qa3hOdXBzb0ROZGZCRk9uTTBiTVh3YW8tUWhSWW95eUN5Z05EV0hfTWhHZjJOTXVzblMzYzUtU0NiYm1OV0JRRnNySTNhdm5IQjR1MlFSNjVIU0dKRnhkQllt?oc=5",
-      "domain": "Hespress",
-      "source_url": "https://www.hespress.com",
-      "date": "Tue, 29 Dec 2026 13:55:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hLWw0aGZ3SXRhaFRacjhCUXZsTkpIcG1nRXhaZ1diREZaSGZfaGxnWWlUbXY1dkc1QnkxQVd5aFN1TXZpVXkyTkppVzctRjA?oc=5",
+      "domain": "SNRTnews",
+      "source_url": "https://snrtnews.com",
+      "date": "Wed, 30 Dec 2026 12:28:28 GMT",
       "content_type": "aggregated",
-      "local_url": "/article-6bcfb694f688.html"
+      "local_url": "/article-95192d734b29.html"
+    },
+    {
+      "category": "international",
+      "title": "عاجل. - إعلام إيراني يتهم إسرائيل بالوقوف وراء اغتيال عالم قرب طهران",
+      "description": "عاجل. - إعلام إيراني يتهم إسرائيل بالوقوف وراء اغتيال عالم قرب طهران Euronews.com",
+      "image": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYnE5c0owbXFfWUhmNV9QaEZTUDNnVGRRUVpmNzhlZXFTNklyVGgxaWN6VHktdG1aUEpnWTZkR2dBM0dldng1YWtGNGkzWTFiZzU2Q0g4SWhHTm5hLVVSX3BuWjdfNkYzUUZIcjdiYjJ5MEVmMVVCVUd5RWhVSUxZbXFudGRUby03WlNFTTdlVGtGal9McmJfbld1WkJ3a0hfLVduVUZRbk1lTVZJOU5WcVB3?oc=5",
+      "domain": "Euronews.com",
+      "source_url": "https://arabic.euronews.com",
+      "date": "Wed, 30 Dec 2026 11:53:19 GMT",
+      "content_type": "aggregated",
+      "local_url": "/article-e31ded2839d9.html"
     },
     {
       "category": "policy",
-      "title": "ديربي لشبونة.. غريمان يتقاسمان ذاكرة مدينة",
-      "description": "ديربي لشبونة.. غريمان يتقاسمان ذاكرة مدينة | MapNews",
+      "title": "فاس: تتويج سبعة مشاريع وتكريم خمس شخصيات في إطار تحدي \"Smart Région 2026\"",
+      "description": "فاس: تتويج سبعة مشاريع وتكريم خمس شخصيات في إطار تحدي \"Smart Région 2026\" | MapNews",
       "image": "",
-      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOVkhoNkxxU1h3dURYUV90R0otSTJFSkphbWoyMHpNQ3g1T1RVb2lvNFA4OFlsVEh6OVY2WE43UFgycHhhZmhjZWNFc3lLLUFHMVJrMnVrWFN0SVM1S1Q5Y3plbjdUYXByTWNqQ2J5bHJzUnVITFBZeHpOcUMybTh0OVZFMUFKRmhRam9NOUhQdXlzbW9OOG1rck9zVXdnTnVuWEZLRkV6ZnZDZ2ZLcVJzWmNVaXM2d3NYd0hoM2pKZDlLS3FFTTBWQ3BiTC1GY0k1X0pfeTlXOXBnN1FzVjVwQlZrZDcwQXFLLVRoV3ZXQUIyaXlzbEg4c29ONHkwbnVOQURyZV9UU3FYQ3ZDN0lXTFBXNWVJdFhJczFxQngtYWdPN0U2U0F2ZTVPR3cydGlFb0F6T0NhekRpcXBlQW93Z3k2RHZsSWt3S3hhbG1KXzVoclMwVTJhTDJiUjZBWDBjeEJTcGlaSW0yd25UTTRWb1lOdXFYMk5TME54R3gyczJiUmZRVlA4czYxeEI4bzM4cDRYREt3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxPNDBQb0YwUHBXaGVhdWdCNGRkcU1hZmdXaGd0NTlDRkNnbXA1UjJ3T0xYakhKclVwSjFnUHlxS0pCNmlxNG85OFNWQ2FiTmN0dFkwWE1ieHc4ZkhWWUJzeTNHb3Z5MFo3TTJxenpTTkxqLU45cF94akctU3M3YjFIWldxV1VIZzlfeFRDdGtlQVc5dU5NOHpiU2RSM2J0QzJGUHAzTi12MGFTWHlyWmVSZFM5VXJLTmNod0lVOUJucDVZOUd0bHU5MG9aLU44QUxvWVYzUnVkR2NXaWZUbzRoaW9sRmpRVEExZ0NpSjM3NUhMXzhET25Ka0xmM1pfNTdEWlF6SWdXSFQtWXpjWUhPb2pyOVdNaXNHWldYejNfaTJPN3BmRUwzMUNITVl0M2NPaWFzVnhSa0NiTDdzdXk1bjNuQjB0S20zSnJyZnlKNGt6WG00X0MwYzloLVFFc1ZMWTZIelR2cm85VnA3VDNIT3Z1d3J1SDV0cEVzTXJ3cXpDWlpKelRfT2pZQU1PdVU5OTlicjJwcW5mZ1JDdEpaUGxJZnJmSGw5RDRHZ2hKSWdySkYwSzBpS3o1UHpQUzhHQ1hMUHhHT09sdmlLb3ZHZjNhbGpFTkZhRXQwSThlQ0JvaDEyeTVTNWpEX0QzTkRJckE?oc=5",
       "domain": "| MapNews",
       "source_url": "https://www.mapnews.ma",
-      "date": "Tue, 29 Dec 2026 12:13:13 GMT",
+      "date": "Wed, 30 Dec 2026 11:27:55 GMT",
       "content_type": "aggregated",
-      "local_url": "/article-7ef8a58b2912.html"
+      "local_url": "/article-658bc4aa5b54.html"
     },
     {
       "category": "policy",
@@ -586,21 +598,9 @@
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1fQkxrQnFNVjNkbmluU0l4Mnc4SnpWYWRPWm52VW1idHhFNmF4eXhXd2lPQ3FpX08xU1VlWGdOc05DMWJp?oc=5",
       "domain": "Assabah",
       "source_url": "https://assabah.ma",
-      "date": "Tue, 29 Dec 2026 11:32:18 GMT",
+      "date": "Wed, 30 Dec 2026 07:40:57 GMT",
       "content_type": "aggregated",
       "local_url": "/article-af2666b3adef.html"
-    },
-    {
-      "category": "policy",
-      "title": "العقوبات البديلة بالمغرب على طاولة التقييم بعد سنة من تطبيقها",
-      "description": "العقوبات البديلة بالمغرب على طاولة التقييم بعد سنة من تطبيقها Assabah",
-      "image": "",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE10VXBORk5XVVY5TnRuUFphWTdvVThNdF9iRkNKMEU2LWk4bE14MHc1VXAyVGdPRXVTVVBveHM3RlhyVUU5?oc=5",
-      "domain": "Assabah",
-      "source_url": "https://assabah.ma",
-      "date": "Tue, 29 Dec 2026 11:04:19 GMT",
-      "content_type": "aggregated",
-      "local_url": "/article-edf834f8a60c.html"
     },
     {
       "category": "business",
