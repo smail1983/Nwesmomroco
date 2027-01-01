@@ -42,7 +42,24 @@ def category(article):
 
 
 def article_url(article):
-    value = str(article.get("local_url") or article.get("url") or "#").strip()
+    local = str(article.get("local_url") or "").strip()
+    source = str(article.get("url") or "").strip()
+
+    # Do not send homepage/archive visitors or crawlers to thin noindex RSS pages.
+    # Link those cards directly to the publisher's original article instead.
+    if local and not local.startswith(("https://", "http://")):
+        local_path = Path(local.lstrip("/"))
+        if local_path.is_file():
+            page = local_path.read_text(encoding="utf-8", errors="ignore")
+            if re.search(
+                r'<meta\\s+name=["\\']robots["\\']\\s+content=["\\'][^"\\']*noindex',
+                page,
+                re.I,
+            ):
+                return source if source.startswith(("https://", "http://")) else "#"
+        return local if local.startswith("/") else "/" + local
+
+    value = source or local or "#"
     if not value or value == "#":
         return "#"
     if value.startswith(("https://", "http://")):
