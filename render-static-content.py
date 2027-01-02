@@ -3,7 +3,8 @@
 import html
 import json
 import re
-from datetime import datetime
+from datetime import datetime, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 SITE = "https://www.nwesmomroco.com"
@@ -16,6 +17,16 @@ LABELS = {
     "sports": "رياضة",
     "general": "أخبار المغرب",
 }
+AR_MONTHS = {
+    "يناير": 1, "فبراير": 2, "مارس": 3, "أبريل": 4, "ماي": 5, "مايو": 5,
+    "يونيو": 6, "يوليوز": 7, "يوليو": 7, "غشت": 8, "أغسطس": 8,
+    "شتنبر": 9, "سبتمبر": 9, "أكتوبر": 10, "نونبر": 11, "نوفمبر": 11,
+    "دجنبر": 12, "ديسمبر": 12,
+}
+MONTHS = [
+    "يناير", "فبراير", "مارس", "أبريل", "ماي", "يونيو",
+    "يوليوز", "غشت", "شتنبر", "أكتوبر", "نونبر", "دجنبر",
+]
 
 
 def read_json(path, default):
@@ -38,7 +49,20 @@ def article_list(value):
 
 def category(article):
     value = str(article.get("category") or "general").lower()
-    return "politics" if value == "policy" else value
+    if value == "policy":
+        return "politics"
+    if value in ("politics", "business", "technology", "sports"):
+        return value
+    text = f"{article.get('title') or ''} {article.get('description') or ''}"
+    if re.search(r"تكنولوجيا|تقنية|ذكاء اصطناعي|رقمي|معلوميات|هاتف|برمج|سيبراني|مسيّر|مسيرة|درون|technology|\bAI\b|cyber|drone", text, re.I):
+        return "technology"
+    if re.search(r"رياض|كرة|المنتخب|الوداد|الرجاء|كأس|مباراة|لاعب|فيفا|كاف|فوتسال|الطاس|futsal|football|pfl", text, re.I):
+        return "sports"
+    if re.search(r"اقتصاد|بنك|استثمار|أسعار|الأسواق|الدرهم|مالية|ميزانية|توظيف|مناصب|واردات|صادرات|أسمدة|فوسفاط|ضريب|business", text, re.I):
+        return "business"
+    if re.search(r"سياسة|حكومة|وزير|برلمان|انتخابات|حزب|الصحراء|الأمم المتحدة|الملك|دبلوماس|المينورسو|politic", text, re.I):
+        return "politics"
+    return "general"
 
 
 def article_url(article):
@@ -52,7 +76,7 @@ def article_url(article):
         if local_path.is_file():
             page = local_path.read_text(encoding="utf-8", errors="ignore")
             if re.search(
-                r'<meta\\s+name=["\\']robots["\\']\\s+content=["\\'][^"\\']*noindex',
+                r'<meta\s+name=["\']robots["\']\s+content=["\'][^"\']*noindex',
                 page,
                 re.I,
             ):
@@ -67,17 +91,59 @@ def article_url(article):
     return value if value.startswith("/") else "/" + value
 
 
+def parse_datetime(value):
+    if not value:
+        return None
+    raw = str(value).strip().split("·")[0].strip()
+    try:
+        parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.astimezone(timezone.utc)
+    except (ValueError, TypeError):
+        pass
+    try:
+        parsed = parsedate_to_datetime(raw)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=timezone.utc)
+        return parsed.astimezone(timezone.utc)
+    except (ValueError, TypeError, OverflowError):
+        pass
+    match = re.search(r"(\d{1,2})\s+([\u0600-\u06ff]+)\s+(\d{4})", raw)
+    if match and match.group(2) in AR_MONTHS:
+        try:
+            return datetime(int(match.group(3)), AR_MONTHS[match.group(2)], int(match.group(1)), tzinfo=timezone.utc)
+        except ValueError:
+            return None
+    return None
+
+
+def sortable_timestamp(value):
+    parsed = parse_datetime(value)
+    return parsed.timestamp() if parsed else 0.0
+
+
 def format_date(value):
     if not value:
         return "التاريخ غير متوفر"
-    raw = str(value).strip()
-    try:
-        parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
-        months = ["يناير", "فبراير", "مارس", "أبريل", "ماي", "يونيو",
-                  "يوليوز", "غشت", "شتنبر", "أكتوبر", "نونبر", "دجنبر"]
-        return f"{parsed.day} {months[parsed.month - 1]} {parsed.year}"
-    except (ValueError, TypeError):
-        return raw
+    parsed = parse_datetime(value)
+    if parsed:
+        return f"{parsed.day} {MONTHS[parsed.month - 1]} {parsed.year}"
+    return str(value).strip().split("·")[0].strip()
+
+
+def truncate_text(value, limit=190):
+    text = re.sub(r"\s+", " ", str(value or "")).strip()
+    return text[:limit].rstrip() + "…" if len(text) > limit else text
+
+
+def normalize_image(value):
+    raw = str(value or DEFAULT_IMAGE).strip()
+    if not raw:
+        return DEFAULT_IMAGE
+    if not raw.startswith(("https://", "http://", "/")):
+        return "/" + raw
+    return raw
 
 
 def esc(value):
@@ -86,44 +152,47 @@ def esc(value):
 
 def home_card(article):
     title = esc(article.get("title"))
-    url = esc(article_url(article))
-    image = esc(article.get("image") or DEFAULT_IMAGE)
-    desc = esc(article.get("description") or "")
+    url_raw = article_url(article)
+    url = esc(url_raw)
+    image = esc(normalize_image(article.get("image")))
+    desc = esc(truncate_text(article.get("description") or "", 190))
     label = esc(LABELS.get(category(article), "أخبار المغرب"))
     date = esc(format_date(article.get("date") or article.get("datePublished")))
     domain = esc(article.get("domain") or "NewsMorocco")
     original = '<span class="original-badge">أصلي</span>' if article.get("content_type") == "original" else ""
-    external = ' target="_blank" rel="noopener noreferrer"' if article_url(article).startswith(("http://", "https://")) else ""
+    external = (
+        ' target="_blank" rel="noopener noreferrer"'
+        if url_raw.startswith(("http://", "https://")) and not url_raw.startswith(SITE)
+        else ""
+    )
     return (
         f'<article class="news-card"><a href="{url}"{external}>'
-        f'<img src="{image}" alt="{title}" loading="lazy">'
+        f'<img src="{image}" alt="{title}" width="640" height="360" loading="lazy">'
         f'<div class="news-body">{original}'
         f'<div class="news-category">{label}</div>'
         f'<h2>{title}</h2><p>{desc}</p>'
-        f'<div class="news-meta"><time>{date}</time> · {domain}</div>'
+        f'<div class="news-meta"><span dir="auto" style="unicode-bidi:isolate">{domain}</span> · <time dir="rtl" style="unicode-bidi:isolate">{date}</time></div>'
         '</div></a></article>'
     )
+
 
 def archive_card(article):
     title = esc(article.get("title"))
     url = esc(article_url(article))
-    raw_image = str(article.get("image") or DEFAULT_IMAGE)
-    if not raw_image.startswith(("https://", "http://", "/")):
-        raw_image = "/" + raw_image
-    image = esc(raw_image)
-    desc = esc(article.get("description") or "")
+    image = esc(normalize_image(article.get("image")))
+    desc = esc(truncate_text(article.get("description") or "", 190))
     label = esc(LABELS.get(category(article), "أخبار المغرب"))
-    date = esc(article.get("date") or "")
+    date = esc(format_date(article.get("date") or ""))
     image_html = (
         '<img src="' + image + '" alt="' + title
-        + '" loading="lazy" onerror="this.style.display=\'none\'">'
+        + '" width="640" height="360" loading="lazy" onerror="this.style.display=\'none\'">'
         if article.get("image") else ""
     )
     return (
         '<article class="card">' + image_html
         + '<div class="card-body"><span class="tag">' + label + '</span>'
         + '<h2>' + title + '</h2><p>' + desc + '</p>'
-        + '<div class="date">' + date + '</div>'
+        + '<div class="date" dir="rtl" style="unicode-bidi:isolate">' + date + '</div>'
         + '<a class="read" href="' + url + '">اقرأ المقال</a>'
         + '</div></article>'
     )
@@ -142,9 +211,10 @@ def main():
     feed = article_list(read_json("news.json", {}))
     priority = article_list(read_json("priority-news.json", {}))
     manual = article_list(read_json("manual-news.json", {}))
+    archive = article_list(read_json("articles-index.json", []))
     combined = []
     seen = set()
-    for item in priority + feed + manual:
+    for item in priority + feed + manual + archive:
         if not isinstance(item, dict) or not item.get("title"):
             continue
         key = article_url(item)
@@ -156,7 +226,7 @@ def main():
     combined.sort(
         key=lambda item: (
             item.get("content_type") == "original",
-            str(item.get("date") or item.get("datePublished") or ""),
+            sortable_timestamp(item.get("date") or item.get("datePublished") or ""),
         ),
         reverse=True,
     )

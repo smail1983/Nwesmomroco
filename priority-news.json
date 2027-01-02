@@ -2,17 +2,6 @@
   "updated_at": "2026-11-28T16:46:00+00:00",
   "articles": [
     {
-      "category": "general",
-      "title": "طنجة.. العثور على جثة شرطي وفتح تحقيق قضائي لكشف ملابسات الوفاة",
-      "description": "فتحت ولاية أمن طنجة بحثاً قضائياً تحت إشراف النيابة العامة بعد العثور على جثة موظف شرطة بمنطقة خلاء، فيما تنتظر الأبحاث والتشريح الطبي تحديد ظروف الوفاة.",
-      "image": "/tangier-police-investigation-2026.svg",
-      "url": "article-tangier-police-investigation-november-28-2026.html",
-      "local_url": "/article-tangier-police-investigation-november-28-2026.html",
-      "domain": "هسبريس / أبابريس / Le360",
-      "source_url": "https://www.hespress.com/جثة-شرطي-تستنفر-المحققين-في-طنجة-1847266.html",
-      "date": "2026-11-28T16:46:00+00:00"
-    },
-    {
       "category": "sports",
       "title": "جدل حول اتصال مزعوم بين رئيس الاتحاد السنغالي ومحكم ألماني في قضية المغرب أمام الطاس",
       "description": "الجامعة الملكية المغربية لكرة القدم أثارت مسألة اتصال بين رئيس الاتحاد السنغالي عبد الله فال والمحكم الألماني أولريش هاس قبل قرار الطاس بشأن نهائي كأس إفريقيا 2025. رويترز لم تتمكن من التحقق بشكل مستقل من وقوع المكالمة أو مضمونها، فيما نفى الاتحاد السنغالي حصولها.",
@@ -21,7 +10,8 @@
       "local_url": "/article-cas-arbitrator-phone-call-senegal-president-november-24-2026.html",
       "domain": "Reuters / Seneweb / Hespress / NewsMorocco",
       "source_url": "https://www.reuters.com/sports/soccer/moroccan-federation-reports-incident-cas-during-senegal-afcon-appeal-source-says-2026-11-24/",
-      "date": "2026-11-24T21:15:00+00:00"
+      "date": "2026-11-24T21:15:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "sports",
@@ -32,7 +22,8 @@
       "local_url": "/article-frmf-reaction-cas-senegal-november-24-2026.html",
       "domain": "الجامعة الملكية المغربية لكرة القدم / TAS-CAS / Reuters / NewsMorocco",
       "source_url": "https://frmf.ma/",
-      "date": "2026-11-24T16:45:00+00:00"
+      "date": "2026-11-24T16:45:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "sports",
@@ -43,7 +34,8 @@
       "local_url": "/article-tas-morocco-senegal-verdict-november-24-2026.html",
       "domain": "The Guardian / TAS-CAS / NewsMorocco",
       "source_url": "https://www.theguardian.com/football/2026/nov/24/afcon-verdict-senegal-morocco-africa-cup-of-nations-champions-court-ruling-cas",
-      "date": "2026-11-24T14:30:00+00:00"
+      "date": "2026-11-24T14:30:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "sports",
@@ -54,18 +46,8 @@
       "local_url": "/article-morocco-amputee-football-world-cup-final-2026.html",
       "domain": "WAFF / Le360 / NewsMorocco",
       "source_url": "https://amputeefootball.org/2026/11/20/world-cup-2026-mexico-morocco-and-ghana-reach-the-final/",
-      "date": "Sun, 22 Nov 2026 21:40:00 GMT"
-    },
-    {
-      "category": "policy",
-      "title": "الملك محمد السادس يترأس جلسة عمل حول تطوير الصناعة الدفاعية المغربية",
-      "description": "بلاغ الديوان الملكي: خارطة طريق لتطوير صناعة الدفاع والأمن، بمساهمة 4 مليارات درهم من صندوق الحسن الثاني وأهداف في أفق 2035.",
-      "image": "/morocco-defense-industry-roadmap-november-18-2026.svg",
-      "url": "article-morocco-defense-industry-roadmap-november-18-2026.html",
-      "local_url": "/article-morocco-defense-industry-roadmap-november-18-2026.html",
-      "domain": "بلاغ الديوان الملكي / MAP / Le360 / Hespress",
-      "source_url": "https://fr.le360.ma/politique/industrie-de-defense-le-roi-mohammed-vi-lance-la-feuille-de-route-de-loffre-maroc_CZFV3OSFABD3FPUJYOISXOMLBE/",
-      "date": "Wed, 18 Nov 2026 18:00:00 GMT"
+      "date": "2026-11-22T21:40:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "sports",
@@ -76,7 +58,8 @@
       "local_url": "/morocco-fifa-ranking-fifth-november-15-2026.html",
       "domain": "Le360 Sport / Morocco World News / UOL / NewsMorocco",
       "source_url": "https://sport.le360.ma/football/lions-atlas/classement-fifa-le-maroc-retrouve-la-5e-place-mondiale-apres-la-defaite-du-portugal_YBH4Y4IRGJEHVF3RHXBCK2D5U4/",
-      "date": "Sun, 15 Nov 2026 13:00:00 GMT"
+      "date": "2026-11-15T13:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -87,7 +70,8 @@
       "local_url": "/article-france-reaffirms-morocco-sahara-sovereignty-november-2026.html",
       "domain": "وزارة الخارجية الفرنسية / SNRT News / MAP / NewsMorocco",
       "source_url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/entretien-du-ministre-avec-nasser-bourita-ministre-marocain-des-affaires-etrangeres-de-la",
-      "date": "Sat, 14 Nov 2026 19:00:00 GMT"
+      "date": "2026-11-14T19:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -98,7 +82,8 @@
       "local_url": "/article-morocco-second-airbus-c295w-november-2026.html",
       "domain": "Infodefensa / Barlamane / Morocco World News / NewsMorocco",
       "source_url": "https://www.infodefensa.com/texto-diario/mostrar/6085483/marruecos-recibe-segundo-avion-transporte-militar-c295-fabricado-airbus-sevilla",
-      "date": "Sat, 14 Nov 2026 19:00:00 GMT"
+      "date": "2026-11-14T19:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -109,7 +94,8 @@
       "local_url": "/article-mansouri-first-100-days-november-11-2026.html",
       "domain": "الصحراء المغربية / إفادة / 7نيوز المغرب / NewsMorocco",
       "source_url": "https://assahraa.ma/web/2026/188499",
-      "date": "Wed, 11 Nov 2026 21:15:00 GMT"
+      "date": "2026-11-11T21:15:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -120,7 +106,8 @@
       "local_url": "/article-reports-drone-mejick-november-11-2026.html",
       "domain": "هسبريس / الجريدة / Yabiladi / مصادر موريتانية / NewsMorocco",
       "source_url": "https://www.hespress.com/",
-      "date": "Wed, 11 Nov 2026 18:55:00 GMT"
+      "date": "2026-11-11T18:55:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -131,7 +118,8 @@
       "local_url": "/article-jean-pierre-lacroix-minurso-liquidation-november-8-2026.html",
       "domain": "الأمم المتحدة / Médias24 / NewsMorocco",
       "source_url": "https://peacekeeping.un.org/en/news/un-peacekeeping-chief-warns-of-security-vacuum-as-blue-helmets-leave-lebanon-and",
-      "date": "Sun, 08 Nov 2026 00:20:00 GMT"
+      "date": "2026-11-08T00:20:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -142,7 +130,8 @@
       "local_url": "/article-minurso-mandate-expiry-november-2026.html",
       "domain": "الأمم المتحدة / رويترز / NewsMorocco",
       "source_url": "https://press.un.org/en/2026/sc16498",
-      "date": "Sun, 08 Nov 2026 00:00:00 GMT"
+      "date": "2026-11-08T00:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "business",
@@ -153,7 +142,8 @@
       "local_url": "/article-morocco-tomato-export-pause-algeria-tindouf-free-zone-november-7-2026.html",
       "domain": "Reuters / وكالة الأنباء الجزائرية / التلفزيون الجزائري / NewsMorocco",
       "source_url": "https://www.reuters.com/world/africa/morocco-pauses-tomato-exports-african-markets-amid-high-prices-home-2026-11-05/",
-      "date": "Sat, 07 Nov 2026 21:08:00 GMT"
+      "date": "2026-11-07T21:08:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -164,7 +154,8 @@
       "local_url": "/article-zuma-mk-party-morocco-autonomy-november-7-2026.html",
       "domain": "SNRT News / MAP / Eyewitness News / NewsMorocco",
       "source_url": "https://snrtnews.com/fr/article/le-parti-mk-dafrique-du-sud-soutient-la-proposition-marocaine-dautonomie-et-estime-quelle",
-      "date": "Sat, 07 Nov 2026 15:00:00 GMT"
+      "date": "2026-11-07T15:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "business",
@@ -175,7 +166,8 @@
       "local_url": "/article-karkarat-truck-movement-november-6-2026.html",
       "domain": "هنا الصحراء / اليوم 24 / NewsMorocco",
       "source_url": "https://alyaoum24.com/2055807.html",
-      "date": "Fri, 06 Nov 2026 07:12:00 GMT"
+      "date": "2026-11-06T07:12:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -186,7 +178,8 @@
       "local_url": "/article-king-mohammed-vi-post-minurso-november-4-2026.html",
       "domain": "الديوان الملكي / وكالة المغرب العربي للأنباء / SNRT News / NewsMorocco",
       "source_url": "https://snrtnews.com/article/161745",
-      "date": "Wed, 04 Nov 2026 15:13:00 GMT"
+      "date": "2026-11-04T15:13:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -197,7 +190,8 @@
       "local_url": "/article-morocco-ethiopia-military-cooperation-november-3-2026.html",
       "domain": "وكالة الأنباء الإثيوبية / هسبريس / NewsMorocco",
       "source_url": "https://www.ena.et/web/ara/w/ara_8128761",
-      "date": "Tue, 03 Nov 2026 19:30:00 GMT"
+      "date": "2026-11-03T19:30:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -207,7 +201,8 @@
       "url": "article-drone-sahara-november-3-2026.html",
       "local_url": "/article-drone-sahara-november-3-2026.html",
       "domain": "مصادر متداولة / NewsMorocco",
-      "date": "3 نونبر 2026 · NewsMorocco"
+      "date": "2026-11-03T00:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -218,7 +213,8 @@
       "local_url": "/article-dujaric-minurso-november-1-2026.html",
       "domain": "الأمم المتحدة / NewsMorocco",
       "source_url": "https://www.un.org/en/node/249761",
-      "date": "1 نونبر 2026 · NewsMorocco"
+      "date": "2026-11-01T00:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -229,7 +225,8 @@
       "local_url": "/article-bourita-sahara-new-phase-november-1-2026.html",
       "domain": "2M / وزارة الخارجية المغربية / NewsMorocco",
       "source_url": "https://2m.ma/ar/news/%D8%A8%D9%88%D8%B1%D9%8A%D8%B7%D8%A9-%D9%84%D9%80-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AE%D8%A7%D8%B5-%D9%84%D8%A7-%D8%B9%D9%88%D8%AF%D8%A9-%D8%A5%D9%84%D9%89-%D9%86%D9%82%D8%B7%D8%A9-%D8%A7%D9%84%D8%B5%D9%81%D8%B1-%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9-%D8%AF%D8%AE%D9%84-%D9%85%D8%B1%D8%AD%D9%84%D8%A9-20261031",
-      "date": "1 نونبر 2026 · NewsMorocco"
+      "date": "2026-11-01T00:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -240,7 +237,8 @@
       "local_url": "/article-royal-cabinet-minurso-october-30-2026.html",
       "domain": "الديوان الملكي / الأمم المتحدة / هسبريس / NewsMorocco",
       "source_url": "https://www.mre.gov.ma/ar/%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D9%84%D8%A7%D8%BA-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%83%D9%8A",
-      "date": "30 أكتوبر 2026 · NewsMorocco"
+      "date": "2026-10-30T00:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -251,7 +249,8 @@
       "local_url": "/article-minurso-security-council-veto-october-30-2026.html",
       "domain": "مجلس الأمن / Reuters / Security Council Report / NewsMorocco",
       "source_url": "https://main.un.org/securitycouncil/en/events/10259th-meeting-minurso",
-      "date": "30 أكتوبر 2026 · NewsMorocco"
+      "date": "2026-10-30T00:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -262,7 +261,8 @@
       "local_url": "/article-russia-un-sahara-october-30-2026.html",
       "domain": "Security Council Report / الأمم المتحدة / NewsMorocco",
       "source_url": "https://www.securitycouncilreport.org/whatsinblue/2026/10/western-sahara-vote-on-a-draft-resolution-renewing-minursos-mandate-4.php",
-      "date": "30 أكتوبر 2026 · NewsMorocco"
+      "date": "2026-10-30T00:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "policy",
@@ -273,7 +273,8 @@
       "local_url": "/article-mansouri-russia-africa-summit-october-28-2026.html",
       "domain": "رئاسة الحكومة المغربية / SNRT / NewsMorocco",
       "source_url": "https://www.cg.gov.ma/ar/node/13068",
-      "date": "29 أكتوبر 2026 · NewsMorocco"
+      "date": "2026-10-29T00:00:00+00:00",
+      "content_type": "original"
     },
     {
       "category": "sports",
@@ -284,7 +285,32 @@
       "local_url": "/article-caf-afcon-schedule-october-25-2026.html",
       "domain": "البطولة / NewsMorocco",
       "source_url": "https://www.elbotola.com/article/2026-10-24-20-29-108.html",
-      "date": "25 أكتوبر 2026 · NewsMorocco"
+      "date": "2026-10-25T00:00:00+00:00",
+      "content_type": "original"
+    },
+    {
+      "category": "general",
+      "title": "طنجة.. العثور على جثة شرطي وفتح تحقيق قضائي لكشف ملابسات الوفاة",
+      "description": "فتحت ولاية أمن طنجة بحثاً قضائياً تحت إشراف النيابة العامة بعد العثور على جثة موظف شرطة بمنطقة خلاء، فيما تنتظر الأبحاث والتشريح الطبي تحديد ظروف الوفاة.",
+      "image": "/tangier-police-investigation-2026.svg",
+      "url": "article-tangier-police-investigation-november-28-2026.html",
+      "local_url": "/article-tangier-police-investigation-november-28-2026.html",
+      "domain": "هسبريس / أبابريس / Le360",
+      "source_url": "https://www.hespress.com/جثة-شرطي-تستنفر-المحققين-في-طنجة-1847266.html",
+      "date": "2026-11-28T16:46:00+00:00",
+      "content_type": "aggregated"
+    },
+    {
+      "category": "policy",
+      "title": "الملك محمد السادس يترأس جلسة عمل حول تطوير الصناعة الدفاعية المغربية",
+      "description": "بلاغ الديوان الملكي: خارطة طريق لتطوير صناعة الدفاع والأمن، بمساهمة 4 مليارات درهم من صندوق الحسن الثاني وأهداف في أفق 2035.",
+      "image": "/morocco-defense-industry-roadmap-november-18-2026.svg",
+      "url": "article-morocco-defense-industry-roadmap-november-18-2026.html",
+      "local_url": "/article-morocco-defense-industry-roadmap-november-18-2026.html",
+      "domain": "بلاغ الديوان الملكي / MAP / Le360 / Hespress",
+      "source_url": "https://fr.le360.ma/politique/industrie-de-defense-le-roi-mohammed-vi-lance-la-feuille-de-route-de-loffre-maroc_CZFV3OSFABD3FPUJYOISXOMLBE/",
+      "date": "2026-11-18T18:00:00+00:00",
+      "content_type": "aggregated"
     }
   ]
 }
