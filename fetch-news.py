@@ -42,7 +42,8 @@ FEEDS = {
 }
 
 SITE_URL = "https://www.nwesmomroco.com"
-FALLBACK_IMAGE = ""
+FALLBACK_IMAGE = "/og-default.jpg"
+GEMINI_QUOTA_EXHAUSTED = False
 RECENT_DAYS = 2
 
 # Prefer established news agencies and reputable Moroccan/international outlets.
@@ -114,6 +115,9 @@ def item_image(item):
 
 def generate_news_image(article):
     """Generate one editorial image for a new article that has no source image."""
+    global GEMINI_QUOTA_EXHAUSTED
+    if GEMINI_QUOTA_EXHAUSTED:
+        return ""
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         return ""
@@ -174,8 +178,12 @@ def generate_news_image(article):
                 return f"{SITE_URL}/{image_path.as_posix()}"
         print("Gemini image generation returned no image for:", title[:100])
     except Exception as exc:
-        # Keep the feed working even when image generation is unavailable or quota is exhausted.
-        print("Gemini image generation skipped:", type(exc).__name__, str(exc)[:240])
+        # A 429 means the free quota is exhausted; stop further image calls this run.
+        if getattr(exc, "code", None) == 429:
+            GEMINI_QUOTA_EXHAUSTED = True
+            print("Gemini image quota reached (HTTP 429); using the site fallback image for remaining articles.")
+        else:
+            print("Gemini image generation skipped:", type(exc).__name__, str(exc)[:240])
     return ""
 
 
@@ -432,6 +440,8 @@ for article in articles:
                 if generated:
                     article["image"] = generated
                     generated_image_count += 1
+            if not article.get("image"):
+                article["image"] = f"{SITE_URL}{FALLBACK_IMAGE}"
         write_article_page(article)
 
 print(f"Gemini generated {generated_image_count} new article images this run.")
