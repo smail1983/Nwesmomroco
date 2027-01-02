@@ -1,71 +1,65 @@
 {
-  "updated_at": "2027-01-02T07:21:34.644069+00:00",
+  "updated_at": "2027-01-02T08:17:08.950451+00:00",
   "articles": [
     {
-      "category": "business",
-      "title": "الأسمدة المغربية تعزز حضورها في أستراليا.. واردات بقيمة 492 مليون دولار خلال 2025",
-      "description": "بيانات التجارة الدولية تظهر أن أستراليا استوردت أسمدة من المغرب بنحو 492.5 مليون دولار في 2025، فيما وفر المغرب 46% من واردات MAP الأسترالية، وسط تحولات في الصناعة المحلية.",
-      "image": "/og-default.jpg",
-      "url": "/article-morocco-australia-fertilizer-map-exports-december-28-2026.html",
-      "local_url": "/article-morocco-australia-fertilizer-map-exports-december-28-2026.html",
-      "domain": "NewsMorocco",
-      "date": "2026-12-28T00:00:00+00:00",
-      "content_type": "original"
+      "category": "technology",
+      "title": "مواقيت الصلاة وحالة الطقس في المغرب",
+      "description": "مواقيت الصلاة وحالة الطقس في المغرب SNRTnews",
+      "image": "https://www.nwesmomroco.com/og-default.jpg",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84MUQzV2h0LU9RUnhBUXBGd1EwdzNzNDRiN1dpWWtSUnQzQTdma21PSTBDNG9NQ3RrRVVncVBYTXRkMmxhWEd6cUxMRXhnQUE?oc=5",
+      "domain": "SNRTnews",
+      "source_url": "https://snrtnews.com",
+      "date": "2027-01-02T06:40:53+00:00",
+      "content_type": "aggregated",
+      "local_url": "/article-5748bda9a762.html"
+    },
+    {
+      "category": "international",
+      "title": "هجمات أمريكية-إسرائيلية على إيران في تصعيد كبير للصراع",
+      "description": "هجمات أمريكية-إسرائيلية على إيران في تصعيد كبير للصراع Reuters",
+      "image": "https://www.nwesmomroco.com/og-default.jpg",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NQmhaek1aZ3pYdVI2QzUzNkdmU0xIZ2swZ0FxR3Fod215WWhaTWdVX1dWY29iNWRNTDNvcUhEcGFBTXJid1RYUnFDQUhjUnpuRnhDZjc3cERYQkh1dUwtdXBDZUlFbzIzaU1IUEowS01YSnhOd0ppdXBPYw?oc=5",
+      "domain": "Reuters",
+      "source_url": "https://www.reuters.com",
+      "date": "2027-01-02T03:08:20+00:00",
+      "content_type": "aggregated",
+      "local_url": "/article-71d480bfe074.html"
+    },
+    {
+      "category": "international",
+      "title": "جدول لايف | Jadwal Live - نتائج مباشرة وترتيب الدوريات وأخبار الكرة",
+      "description": "جدول لايف | Jadwal Live - نتائج مباشرة وترتيب الدوريات وأخبار الكرة jadwallive.com",
+      "image": "https://www.nwesmomroco.com/og-default.jpg",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE04Qnp4eWxFbkhCTU5kWmMxajFsRHhqNnQxbTd1cVR4SHBzMllZWjZ6YUk3OTNPejNBckNR?oc=5",
+      "domain": "jadwallive.com",
+      "source_url": "https://jadwallive.com",
+      "date": "2027-01-02T00:32:34+00:00",
+      "content_type": "aggregated",
+      "local_url": "/article-68bc55bc897b.html"
+    },
+    {
+      "category": "policy",
+      "title": "القضاء الهولندي يرفض إلزام الحكومة بإعادة مغربية وطفلين من سوريا",
+      "description": "القضاء الهولندي يرفض إلزام الحكومة بإعادة مغربية وطفلين من سوريا Hespress",
+      "image": "https://www.nwesmomroco.com/og-default.jpg",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOMm92VUp1T3paejZvY3VDbUdqOGNCcGFIMTVWN3M3c2ZvcHZxOHkwcm9ZcERJYl9jVUhsM3RmYW1rbUlueGpsbndJLUNEMmE1ZV9XVnI3aXhiOFBiYlVWTllRN2tMaGlmdkFFaFpEMmlSeHhCdExqWFhGU2UyNGg0WmRocDVZaVo5ald2X1p2cHJyQUh0SktYYV8wSkkzTG4xOGtnRThYWFN4bHo2U29NWGRaTUpuX1BmTC14dnh5TDh4a1gzMHF5dkZqa2NiUVJDM2M3M0psb2xGUVRZcHFlUVZ5WU9WSlBFWEZ3ek9VT3hXb0RxMDBndk9aakRzY1dxWlNkTzd6andsWEJsYnpSeDNodDdLRDgzdjlaRUpoeUJORTBrbjRHRmdxZGhUNHpRMmFOSVJ6enU5YW5FcEloaEZZM0QtZ25HbW1OTmFYemFPODF5ZFE?oc=5",
+      "domain": "Hespress",
+      "source_url": "https://www.hespress.com",
+      "date": "2027-01-02T00:05:13+00:00",
+      "content_type": "aggregated",
+      "local_url": "/article-0eb5cc12c047.html"
     },
     {
       "category": "technology",
-      "title": "حقيقة استعداد سامسونغ لمقاضاة تبون بسبب الطائرات المسيّرة الجزائرية",
-      "description": "تحقق NewsMorocco من الادعاء المتداول بشأن استعداد سامسونغ لمقاضاة الرئيس الجزائري عبد المجيد تبون بسبب طائرات مسيّرة عُرضت في الجزائر، وما تؤكده المصادر الرسمية.",
-      "image": "/og-default.jpg",
-      "url": "/article-samsung-algeria-drones-lawsuit-fact-check-december-27-2026.html",
-      "local_url": "/article-samsung-algeria-drones-lawsuit-fact-check-december-27-2026.html",
-      "domain": "NewsMorocco",
-      "date": "2026-12-27T00:00:00+00:00",
-      "content_type": "original"
-    },
-    {
-      "category": "policy",
-      "title": "إشعار أمني مغربي يقود إلى إيداع 6 أشخاص السجن في تونس في قضية جوازات سفر",
-      "description": "تقارير إعلامية مغربية وتونسية تفيد بإيداع ستة أشخاص السجن في تونس، بينهم ثلاثة موظفين عموميين، على ذمة التحقيق في قضية جوازات سفر تونسية مشتبه في استخراجها بهويات مفتعلة لفائدة مواطنين جزائريين.",
-      "image": "/a_detailed_cinematic_news_illustration_scene_in.png",
-      "url": "/article-tunisia-forged-passports-algerians-december-26-2026.html",
-      "local_url": "/article-tunisia-forged-passports-algerians-december-26-2026.html",
-      "domain": "NewsMorocco",
-      "date": "2026-12-26T00:00:00+00:00",
-      "content_type": "original"
-    },
-    {
-      "category": "business",
-      "title": "تعثر «صُنع في أوروبا».. ماذا يعني فشل الدول الـ27 في التوافق بالنسبة لصناعة السيارات المغربية؟",
-      "description": "فشلت الدول الأعضاء في الاتحاد الأوروبي في التوصل إلى اتفاق بشأن قواعد «صُنع في أوروبا» يوم 21 دجنبر 2026، ما يؤجل الحسم في شروط الدعم والصفقات العمومية ويُبقي مستقبل استفادة الصناعة المغربية من بعض الامتيازات مفتوحاً.",
-      "image": "https://assets.renaultgroup.com/uploads/2026/06/R-DAM_1794084-big-slider-desktop.jpg?format=webp&width=3840",
-      "url": "/article-europe-made-in-europe-morocco-december-23-2026.html",
-      "local_url": "/article-europe-made-in-europe-morocco-december-23-2026.html",
-      "domain": "NewsMorocco",
-      "date": "2026-12-23T00:00:00+00:00",
-      "content_type": "original"
-    },
-    {
-      "category": "policy",
-      "title": "المينورسو تنهي استخدام المروحية التي كانت تربط مواقعها شرق وغرب الجدار الرملي",
-      "description": "تعتزم بعثة الأمم المتحدة في الصحراء وقف استخدام مروحية كانت تنقل أفرادها بين مواقع المراقبة على جانبي الجدار الرملي، بعد إخلاء المواقع الميدانية التي كانت تخدمها.",
+      "title": "دوري أبطال أوروبا .. المغربي حمزة إيغمان ضمن قائمة ليل لخوض المباراتين المقبلتين",
+      "description": "دوري أبطال أوروبا .. المغربي حمزة إيغمان ضمن قائمة ليل لخوض المباراتين المقبلتين SNRTnews",
       "image": "https://www.nwesmomroco.com/og-default.jpg",
-      "url": "/article-minurso-helicopter-berm-december-19-2026.html",
-      "local_url": "/article-minurso-helicopter-berm-december-19-2026.html",
-      "domain": "NewsMorocco",
-      "date": "2026-12-19T00:00:00+00:00",
-      "content_type": "original"
-    },
-    {
-      "category": "business",
-      "title": "اتفاق مغربي بريطاني يرفع حصة الطماطم المغربية المعفاة من الرسوم إلى 140 ألف طن",
-      "description": "اتفاق مبدئي بين المغرب وبريطانيا ينص على رفع الحصة السنوية للطماطم المغربية المعفاة من الرسوم تدريجياً من 47,510 إلى 140 ألف طن خلال ثلاث سنوات، مع توسيع حصص منتجات زراعية أخرى.",
-      "image": "https://www.nwesmomroco.com/og-default.jpg",
-      "url": "/article-uk-morocco-tomato-quota-december-19-2026.html",
-      "local_url": "/article-uk-morocco-tomato-quota-december-19-2026.html",
-      "domain": "NewsMorocco",
-      "date": "2026-12-19T00:00:00+00:00",
-      "content_type": "original"
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB1dnc4eVg3aEl1N2pwNkZWN25LMDlUYmY0eUJBR0lvM29xcE1wRkNLSkVnRXBvdGFOczR5SjZyVFkwSVZyalhENjg4TllfT2s?oc=5",
+      "domain": "SNRTnews",
+      "source_url": "https://snrtnews.com",
+      "date": "2027-01-01T17:23:54+00:00",
+      "content_type": "aggregated",
+      "local_url": "/article-7233e5374d6f.html"
     }
   ]
 }
