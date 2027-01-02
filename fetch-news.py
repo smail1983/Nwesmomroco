@@ -400,20 +400,28 @@ except FileNotFoundError:
     pass
 
 manual_urls = {item.get("url") for item in manual_articles}
-# Keep the daily publication concise: select only the five strongest new stories.
-# Importance score is the primary sort; publication time breaks ties.
+# Build a concise current-news feed from manual and automatically fetched stories.
+# Sort by publication time first so older manual stories cannot bury fresh news.
 generated_articles = [
     item
     for category_items in articles_by_category.values()
     for item in category_items
     if item.get("url") not in manual_urls
 ]
-generated_articles.sort(
-    key=lambda x: (article_score(x), date_value(x.get("date", ""))),
+candidates = manual_articles + generated_articles
+deduplicated = []
+seen_urls = set()
+for item in candidates:
+    url = item.get("url") or item.get("local_url") or item.get("title")
+    if not url or url in seen_urls:
+        continue
+    seen_urls.add(url)
+    deduplicated.append(item)
+deduplicated.sort(
+    key=lambda item: (date_value(item.get("date") or item.get("datePublished") or ""), article_score(item)),
     reverse=True
 )
-articles = manual_articles + generated_articles[:max(0, 5)]
-articles.sort(key=lambda x: (date_value(x.get("date", "")), article_score(x)), reverse=True)
+articles = deduplicated[:5]
 
 if not articles:
     raise SystemExit("No trusted news was fetched; deployment stopped to avoid an empty feed.")
@@ -446,8 +454,13 @@ for article in articles:
 
 print(f"Gemini generated {generated_image_count} new article images this run.")
 
+feed_updated_at = datetime.now(timezone.utc).isoformat()
 with open("news.json", "w", encoding="utf-8") as f:
-    json.dump({"updated_at": datetime.now(timezone.utc).isoformat(), "articles": articles}, f, ensure_ascii=False, indent=2)
+    json.dump({"updated_at": feed_updated_at, "articles": articles}, f, ensure_ascii=False, indent=2)
+
+# Keep the homepage priority panel synchronized with the newest published stories.
+with open("priority-news.json", "w", encoding="utf-8") as f:
+    json.dump({"updated_at": feed_updated_at, "articles": articles[:6]}, f, ensure_ascii=False, indent=2)
 
 
 def build_sitemap():
